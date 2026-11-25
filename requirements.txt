@@ -1,0 +1,20 @@
+# Install a compatible CUDA-enabled torch/torchvision pair first.
+# These are direct dependencies, not a fully resolved environment lock.
+torch
+torchvision
+transformers
+huggingface-hub
+numpy
+scipy
+Pillow
+pandas
+scikit-learn
+metric-learn
+opencv-contrib-python
+pycocotools
+pydensecrf
+wandb
+loguru
+tqdm
+matplotlib
+requests

@@ -1,0 +1,7 @@
+# Optional dependencies for prompt generation and image synthesis.
+-r requirements.txt
+openai
+httpx
+diffusers
+accelerate
+# Image synthesis requires diffusers.Flux2KleinPipeline.

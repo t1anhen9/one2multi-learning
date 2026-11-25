@@ -1,2 +1,4 @@
-export HF_ENDPOINT=https://hf-mirror.com
-python TestFlux.py
+#!/usr/bin/env bash
+set -euo pipefail
+cd -- "$(dirname -- "${BASH_SOURCE[0]}")"
+python download_models.py "$@"

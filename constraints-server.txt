@@ -1,0 +1,24 @@
+# Selected installed versions observed on the experiment server, 2026-11-25.
+# Not a complete lockfile or a guarantee of fresh-install compatibility.
+# CUDA wheels on that server: torch 2.13.0+cu126, torchvision 0.28.0+cu126.
+torch==2.13.0
+torchvision==0.28.0
+transformers==5.14.1
+diffusers==0.39.0
+accelerate==1.14.0
+numpy==2.2.6
+scipy==1.15.3
+Pillow==12.2.0
+pandas==2.3.3
+scikit-learn==1.7.2
+metric-learn==0.7.0
+opencv-contrib-python==5.0.0.93
+pycocotools==2.0.11
+pydensecrf==1.0
+wandb==0.29.0
+openai==2.53.0
+loguru==0.7.3
+tqdm==4.70.0
+matplotlib==3.10.9
+httpx==0.28.1
+requests==2.34.2

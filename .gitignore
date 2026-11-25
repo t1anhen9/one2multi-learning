@@ -1,0 +1,40 @@
+# Local credentials and private configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+/config/api/
+/config/private/
+*.local.json
+
+# Datasets, downloaded weights, and experiment outputs
+/data/
+/logs/
+/cache/
+/outputs/
+/results/
+/roi_output/
+/wandb/
+/models/
+/checkpoints/
+/backups/
+
+# Python and local environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Keep config/prompt/ and prompt_results/ versioned for reproducibility.

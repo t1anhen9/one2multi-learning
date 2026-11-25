@@ -48,7 +48,15 @@ requests
 
 Prompt generation additionally uses `openai` and `httpx`. Image synthesis uses `diffusers` and `accelerate`, with a Diffusers version exposing `Flux2KleinPipeline`. Selective Search requires the OpenCV contrib modules. DenseCRF may require a platform-specific build.
 
-The server environment inspected for this release contains PyTorch `2.13.0+cu126`, torchvision `0.28.0+cu126`, Transformers `5.14.1`, Diffusers `0.39.0`, and Accelerate `1.14.0`. These are an environment snapshot, not a verified clean-install recipe or minimum-version specification. A fully pinned installation specification is not yet included.
+Install a compatible CUDA-enabled PyTorch/torchvision pair for your platform first, then install the remaining dependencies in an isolated Python 3.10 environment:
+
+```bash
+python -m pip install -r requirements.txt
+# Optional prompt generation and image synthesis:
+python -m pip install -r requirements-generation.txt
+```
+
+`constraints-server.txt` records selected versions observed on the experiment server, including PyTorch `2.13.0+cu126`, torchvision `0.28.0+cu126`, Transformers `5.14.1`, Diffusers `0.39.0`, and Accelerate `1.14.0`. To request these package versions, add `-c constraints-server.txt` to the installation command. The CUDA build must be selected separately through your PyTorch installation source. The constraints are a reference snapshot, not a complete environment lock or a verified fresh-install recipe. DenseCRF and CUDA dependencies may require platform-specific installation steps.
 
 ## Repository layout
 
@@ -133,6 +141,12 @@ python text2image.py --config /absolute/path/to/private-voc-config.json
 
 Use the **same configuration** for both steps. The current prompt generator reads `api_key` from JSON and uses the DeepSeek API endpoint. Setting an environment variable alone does not override this field. Never commit a populated private configuration. API calls may incur charges.
 
+The wrapper runs both steps sequentially with the same configuration and stops if prompt generation fails:
+
+```bash
+bash generate_prompt_and_generate_image.sh /absolute/path/to/private-voc-config.json
+```
+
 For example, to synthesize plain-background VOC images from the saved prompts:
 
 ```bash
@@ -140,6 +154,15 @@ python text2image.py --config config/prompt/VocPrompterWithoutBackground.json
 ```
 
 Image generation uses the configured model, 1024-by-1024 resolution, four inference steps, guidance scale 1.0, and BF16. A compatible GPU and access to the model weights are required. Valid existing images are skipped. Prompts request a single target instance, but the script verifies file integrity rather than category correctness or object count.
+
+To download model files without running inference:
+
+```bash
+bash download.sh --model facebook/dino-vits8
+# Optional: --revision COMMIT_ID --local-dir /path/to/model
+```
+
+This downloads a Hugging Face repository snapshot. Authentication, cache location, and endpoint follow `huggingface_hub` settings. Downloads may be large and require accepting the model provider's access conditions separately.
 
 ## Run the baseline
 
@@ -205,16 +228,16 @@ python -B -m unittest discover -s tests -p 'test_*.py'
 
 These tests exercise components such as feature extraction, metrics, and logging. They do not replace complete benchmark evaluation or verify a new environment's full compatibility.
 
-Release-directory check on 2026-11-25: 10 of 11 tests passed in the existing server environment. `test_four_task_entry_points` in `test_wandb_logging.py` raised a `TypeError` because its mock `val()` accepts no arguments, whereas the MLIC entry point calls `val(top_p_values)`. This test fixture still needs updating. The full benchmark was not rerun for this README update.
+The entry-point tests cover joint 1/5/10-shot outputs, per-shot validation selection, and forwarding selected thresholds to testing. Helper-script tests mock generation and model downloads, so they do not make API calls or download weights. The full benchmark is not rerun by these component tests.
 
 ## Known release-preparation limitations
 
 - Exact processed manifests, local COCO partitions, synthetic images, and model weights are not bundled here.
-- There is no fully pinned environment file yet.
+- Dependency lists and a server-version reference are included, but clean installation on a new machine has not yet been validated.
 - `main_*_all.sh` files contain manually selected or commented-out experiments. They do not all launch the complete benchmark.
-- `generate_prompt_and_generate_image.sh` currently uses different dataset configurations for its two commands. Use the explicit matching commands above instead.
-- `download.sh` references `TestFlux.py`, which is not included. It is not a supported setup entry point.
 - The existing source tree also contains exploratory LDA/RCA and Open Images code/configurations. These are not the four-task prototype baseline reported here.
 - API credentials have been removed from the release configurations. A repository-wide security and dependency review is still advisable before public release.
+
+`.gitignore` excludes common credential files, `config/private/`, local JSON configurations ending in `.local.json`, datasets, weights, logs, and caches. It does not protect credentials inserted into already tracked files such as `config/prompt/*.json`. Keep those `api_key` values empty and use a separate private configuration. Ignore rules also do not remove files from existing Git history.
 
 Existing datasets and pretrained models remain subject to their respective terms. They are not redistributed by this source-only directory. This snapshot does not yet include a project license or a finalized paper citation.
