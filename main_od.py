@@ -21,7 +21,7 @@ def log_detection_results(logger, split, metrics):
             return "N/A"
         return f"{value:.2%}"
 
-    # 当前 COCO 评估器返回 AP75，VOC 评估器没有该字段。
+    # The COCO evaluator returns AP75, whereas the VOC evaluator does not.
     is_coco = "AP75" in metrics
 
     logger.info(f"========== {split} ==========")
@@ -69,7 +69,7 @@ def log_detection_results(logger, split, metrics):
 
 
 def load_config(config_path):
-    # 从配置文件中加载设置
+    # Load settings from the configuration file
     with open(config_path, "r") as file:
         config = json.load(file)
     return config

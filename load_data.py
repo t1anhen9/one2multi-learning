@@ -235,17 +235,17 @@ if __name__ == "__main__":
         if mid > valid_max_len:
             valid_max_len = mid
     print(
-        "一个图片训练集最大的标签量：", train_max_len
-    )  # 比如，[1, 0 , 0, 1] 最大标签量为2
+        "Maximum labels per training image: ", train_max_len
+    )  # For example, [1, 0, 0, 1] contains two labels
 
-    print("训练集token数量 ", train_token_num)
+    print("Training-set token count ", train_token_num)
 
-    print("训练集图片数量 ", train_img_num)
+    print("Training-set image count ", train_img_num)
 
     print(
-        "一个图片验证集最大的标签量：", valid_max_len
-    )  # 比如，[1, 0 , 0, 1] 最大标签量为2
+        "Maximum labels per validation image: ", valid_max_len
+    )  # For example, [1, 0, 0, 1] contains two labels
 
-    print("验证集token数量 ", valid_token_num)
+    print("Validation-set token count ", valid_token_num)
 
-    print("验证集图片数量 ", valid_img_num)
+    print("Validation-set image count ", valid_img_num)

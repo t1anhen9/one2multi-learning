@@ -204,32 +204,32 @@ def read_object_labels_csv(
     object_categories,
     save_path,
 ):
-    # 读取 CSV 数据
+    # Read CSV data
     df = pd.read_csv(file)
     
-    # 只保留符合条件的行
+    # Keep only rows that meet the criteria
     df = df[df.iloc[:, 2] == Set] # nus
     
     # df = df[df.iloc[:, 3] == Set] # open image v6
 
-    # 优化标签转换：批量操作
+    # Convert labels in batches
     def map_labels(label_str):
         label_str_list = label_str[1:-1].split(", ")
         return [object_categories_map[l[1:-1]] for l in label_str_list]
     
-    # 使用 apply 批量处理标签列
+    # Apply the conversion to the label column
     df['Labels'] = df.iloc[:, 1].apply(map_labels)
     
-    # 将 labels 转换为整数
+    # Convert labels to integers
     df['Labels'] = df['Labels'].apply(lambda labels: np.asarray(labels, dtype=np.int32))
     
-    # 将 labels 转换为字符串，便于保存
+    # Convert labels to strings for saving
     df['LabelsStr'] = df['Labels'].apply(lambda labels: ",".join(map(str, labels)))
 
-    # 生成最终的图像路径和标签字符串数据
+    # Build the final image paths and label strings
     images = list(zip(df.iloc[:, 0], df['LabelsStr']))
     
-    # 保存到 CSV
+    # Save to CSV
     df_images = pd.DataFrame(images, columns=['ImagePath', 'Labels'])
     df_images.to_csv(save_path, index=False)
 
@@ -247,7 +247,7 @@ class NusWideDataset(data.Dataset):
         # define filename of csv file
         file_csv = os.path.join(root, "nus_wid_data.csv")
 
-        # 保存图片，下次不用重复导入
+        # Save image records to avoid importing them again
         save_path = os.path.join(root, f"{set}_processed_images.csv")
 
         self.classes = object_categories
@@ -287,10 +287,10 @@ if __name__ == "__main__":
     transform = transforms.Compose(
         [
             transforms.Resize((448, 448)),
-            transforms.ToTensor(),  # 将 PIL.Image 转换为 Tensor
+            transforms.ToTensor(),  # Convert PIL.Image to a tensor
             transforms.Normalize(
                 mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]
-            ),  # 标准化
+            ),  # Normalize
         ]
     )
 
@@ -312,10 +312,10 @@ if __name__ == "__main__":
         print(f"Batch {i+1}:")
         print(images)
         print(labels)
-        break  # 只打印第一个批次作为示例
+        break  # Print only the first batch as an example
 
     for i, (images, labels) in enumerate(val_dataloader):
         print(f"Batch {i+1}:")
         print(images)
         print(labels)
-        break  # 只打印第一个批次作为示例
+        break  # Print only the first batch as an example

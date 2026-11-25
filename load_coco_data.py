@@ -18,11 +18,11 @@ def get_coco_data(config, task):
 
     class_mapping_file = cfg["train"]["class_to_idx"]
 
-    # data_root 是 coco 文件夹的父目录。
+    # data_root is the parent directory of the coco folder.
     val_root = Path(cfg["val"]["data_root"]).expanduser() / "coco"
     test_root = Path(cfg["test"]["data_root"]).expanduser() / "coco"
 
-    # 本地验证集。  refer to 
+    # Local validation partition. Refer to
     # Feedback-prop: Convolutional Neural Network Inference under Partial Evidence
     val_dataset = COCODataset(
         image_dir=val_root / "val2014",
@@ -33,7 +33,7 @@ def get_coco_data(config, task):
         task=task,
     )
 
-    # 本地测试集。
+    # Local test partition.
     test_dataset = COCODataset(
         image_dir=test_root / "val2014",
         annotation_files=[

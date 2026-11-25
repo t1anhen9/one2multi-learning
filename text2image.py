@@ -8,14 +8,14 @@ from PIL import Image
 
 
 def load_config(config_path):
-    # 从配置文件中加载设置
+    # Load settings from the configuration file
     with open(config_path, "r") as file:
         config = json.load(file)
     return config
 
 
 def is_valid_image(path: Path) -> bool:
-    """检查图片是否存在且完整。"""
+    """Check that the image exists and can be opened successfully."""
     if not path.is_file():
         return False
 
@@ -28,7 +28,7 @@ def is_valid_image(path: Path) -> bool:
 
 
 def main(config):
-    # 加载模型
+    # Load the model
     gpu_id = config.get("gpu", 0)
     device = f"cuda:{gpu_id}"
     dtype = torch.bfloat16
@@ -44,7 +44,7 @@ def main(config):
     )
     pipe.enable_model_cpu_offload(gpu_id=gpu_id)
 
-    # 读取目标数据集提示词
+    # Read prompts for the target dataset
     suffix = (
         "_with_background"
         if config.get("background", False)
@@ -68,14 +68,14 @@ def main(config):
     global_index = 0
 
     for label, prompt_result in target_dataset.items():
-        print(f"开始生成标签 {label} 的图像...")
+        print(f"Generating images for category {label}...")
 
         prompts = prompt_result.get("prompts", [])
 
         for i, prompt in enumerate(prompts):
             seed = base_seed + global_index
 
-            # 即使图片已经生成，也需要递增，以保持原有 seed 顺序
+            # Increment even for existing images to preserve the seed sequence
             global_index += 1
 
             save_path = (
@@ -86,16 +86,16 @@ def main(config):
             )
             save_path.parent.mkdir(parents=True, exist_ok=True)
 
-            # 图片已经成功生成，直接跳过
+            # Skip an image that has already been generated successfully
             if is_valid_image(save_path):
-                print(f"图片已存在，跳过：{save_path}")
+                print(f"Image already exists, skipping: {save_path}")
                 continue
 
-            # 文件存在但无法正常打开，视为未完成并覆盖
+            # Treat an unreadable existing file as incomplete and overwrite it
             if save_path.exists():
-                print(f"发现损坏图片，重新生成：{save_path}")
+                print(f"Found an invalid image, regenerating: {save_path}")
 
-            print(f"根据这个提示生成图像：{prompt}")
+            print(f"Generating an image with prompt: {prompt}")
 
             image = pipe(
                 prompt=prompt,
@@ -118,8 +118,8 @@ def main(config):
             for key, value in metadata.items():
                 png_info.add_text(key, str(value))
 
-            # 先写入临时文件，写完后再变成正式文件。
-            # 如果保存途中程序中断，不会留下看似完成的 PNG。
+            # Write to a temporary file before moving it to the final path.
+            # An interrupted save will not leave an apparently complete PNG.
             temp_path = save_path.with_suffix(".tmp.png")
 
             image.save(
@@ -129,7 +129,7 @@ def main(config):
             )
             temp_path.replace(save_path)
 
-            print(f"图像已保存至：{save_path}")
+            print(f"Image saved to: {save_path}")
 
 
 if __name__ == "__main__":
@@ -146,14 +146,14 @@ if __name__ == "__main__":
     args = parser.parse_args()
     config = load_config(args.config)
 
-    # 指定GPU
+    # Select the GPU
     gpu_id = config["gpu"]
-    # 检查系统中是否存在指定的 GPU
+    # Check whether the specified GPU is available
     if gpu_id >= torch.cuda.device_count():
         print(f"GPU {gpu_id} not available. Defaulting to GPU 0.")
         gpu_id = 0
 
-    # 设置设备
+    # Set the device
     config["gpu"] = gpu_id
     print(f"Using GPU {gpu_id} for image generation.")
     torch.cuda.set_device(gpu_id)

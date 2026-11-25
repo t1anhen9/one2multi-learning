@@ -12,8 +12,8 @@ def detection_collate_fn(
     batch,
 ):
     """
-    目标检测不能直接使用 default collate
-    因为每张图片的 bbox 数量不同。
+    Object detection cannot directly use default collation
+    because the number of bounding boxes varies across images.
 
     batch:
 

@@ -59,7 +59,7 @@ class VOCDataset(Dataset):
 
         Args:
             root:
-                VOC2007 根目录。
+                VOC2007 root directory.
 
                 Example:
                 /home/tianheng/datasets/voc/VOCdevkit/VOC2007
@@ -74,7 +74,7 @@ class VOCDataset(Dataset):
                 detection transforms
 
             keep_difficult:
-                是否保留 difficult objects
+                Whether to retain difficult objects
         """
 
         super().__init__()
@@ -480,10 +480,10 @@ class COCODataset(Dataset):
             semantic_segmentation
             instance_segmentation
 
-        标签:
+        Labels:
             0: background
-            1–80: 按合成训练集类别顺序排列
-            255: 语义分割忽略区域
+            1-80: Ordered according to the synthetic training categories
+            255: Ignored semantic segmentation pixels
         """
         valid_tasks = {
             "object_detection",
@@ -507,7 +507,7 @@ class COCODataset(Dataset):
         if not annotation_files:
             raise ValueError("annotation_files cannot be empty.")
 
-        # 在内存中合并标注，不写入服务器文件。
+        # Merge annotations in memory without writing server files.
         images = {}
         annotations = {}
         categories = None
@@ -559,7 +559,7 @@ class COCODataset(Dataset):
         self.coco.createIndex()
         self.ids = sorted(images)
 
-        # 使用与你的合成训练集完全相同的类别顺序。
+        # Use exactly the same category order as the synthetic training set.
         with open(class_mapping_file, encoding="utf-8") as file:
             training_mapping = json.load(file)
 
@@ -642,7 +642,7 @@ class COCODataset(Dataset):
                     annotation["category_id"]
                 ]
 
-                # 同类别重叠合并，不同类别重叠设为忽略。
+                # Merge same-category overlaps and ignore cross-category overlaps.
                 conflict |= (
                     mask & (semantic != 0) & (semantic != label)
                 )
@@ -683,7 +683,7 @@ class COCODataset(Dataset):
                     continue
                 masks.append(mask)
 
-            # COCO: 0-based xywh -> xyxy，不需要减 1。
+            # COCO: zero-based xywh -> xyxy, with no subtraction of 1.
             boxes.append([x, y, x + w, y + h])
             labels.append(
                 self.category_id_to_label[annotation["category_id"]]

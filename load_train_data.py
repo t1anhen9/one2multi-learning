@@ -8,7 +8,7 @@ import torch
 
 
 def load_config(config_path):
-    # 从配置文件中加载设置
+    # Load settings from the configuration file
     with open(config_path, "r") as file:
         config = json.load(file)
     return config

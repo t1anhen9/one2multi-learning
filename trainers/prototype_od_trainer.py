@@ -150,11 +150,11 @@ class Prototype_OD_Trainer(BaseTrainer):
     @torch.no_grad()
     def classify_rois(self, image, rois, roi_batch_size=32):
         """
-        image: 原始 BGR 图像
+        image: Original BGR image
         rois: [(x, y, w, h), ...]
         """
         if roi_batch_size <= 0:
-            raise ValueError("roi_batch_size 必须大于 0")
+            raise ValueError("roi_batch_size must be greater than zero")
 
         if len(rois) == 0:
             return {shots: [] for shots in self.SHOTS}
@@ -168,7 +168,7 @@ class Prototype_OD_Trainer(BaseTrainer):
         results = {shots: [] for shots in self.SHOTS}
 
         for start in range(0, len(rois), roi_batch_size):
-            # 不足 roi_batch_size 时，自动取剩余候选框。
+            # Use the remaining proposals when fewer than roi_batch_size remain.
             batch_rois = rois[start:start + roi_batch_size]
 
             crops = [
@@ -181,7 +181,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                 return_tensors="pt",
             )["pixel_values"].to(self.prototypes.device)
 
-            # 复用你已有的特征提取方法。
+            # Reuse the existing feature extraction method.
             features = self.extract_features(pixels)
 
             if self.config["val"]["normalize"]:
@@ -233,7 +233,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                         )
 
                         for shots, shot_results in results.items():
-                            # xywh -> xyxy；没有预测时保持形状为 [0, 4]。
+                            # xywh -> xyxy. Preserve shape [0, 4] when there are no predictions.
                             boxes = torch.tensor(
                                 [
                                     [x, y, x + w, y + h]
@@ -249,7 +249,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                                 dtype=torch.float32,
                             )
 
-                            # 原型索引 0～19 -> VOC 标签 1～20。
+                            # Prototype indices 0-19 -> VOC labels 1-20.
                             labels = torch.tensor(
                                 [result["label"] for result in shot_results],
                                 dtype=torch.long,
@@ -270,7 +270,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                                 iou_threshold=0.5,
                             )
 
-                            # 每张图片独立地有 0.1% 的概率被保存。
+                            # Save each image independently with probability 0.1%.
                             if random.random() < 0.01:
                                 preview = image.copy()
                                 for idx in keep[:10].tolist():
@@ -280,7 +280,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                                     class_id = labels[idx].item()
                                     score = scores[idx].item()
 
-                                    # 按类别分配固定颜色，HSV 转为 OpenCV 使用的 BGR。
+                                    # Assign fixed colors by category and convert HSV to OpenCV BGR.
                                     hue = int((class_id - 1) * 180 / num_classes)
                                     color = cv2.cvtColor(
                                         np.array([[[hue, 220, 255]]], dtype=np.uint8),
@@ -322,7 +322,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                                     x1, y1, x2, y2 = [int(v) for v in box.tolist()]
                                     class_id = label.item()
 
-                                    # 与预测框使用相同的类别颜色。
+                                    # Use the same category colors as the predicted boxes.
                                     hue = int((class_id - 1) * 180 / num_classes)
                                     color = cv2.cvtColor(
                                         np.array([[[hue, 220, 255]]], dtype=np.uint8),
@@ -410,8 +410,8 @@ class Prototype_OD_Trainer(BaseTrainer):
                             scores = scores[valid]
                             labels = labels[valid]
 
-                            # 不执行 NMS，保留所有通过分数过滤的预测。
-                            # 兼容下面公共代码中的 boxes[keep] 等操作。
+                            # Do not apply NMS. Keep all predictions passing the score threshold.
+                            # Support operations such as boxes[keep] in the shared code below.
                             keep = torch.arange(
                                 boxes.shape[0], dtype=torch.long
                             )
@@ -427,12 +427,12 @@ class Prototype_OD_Trainer(BaseTrainer):
                         )
 
                     if self.config["dataset"]["name"].lower() == "coco":
-                        # 当前 COCO evaluator 只需图片 ID，真实标注来自 dataset.coco。
+                        # The COCO evaluator only needs image IDs. Ground truth comes from dataset.coco.
                         all_targets.append({
                             "image_id": int(target["image_id"]),
                         })
                     else:
-                        # 复制张量，避免长期保留 DataLoader 的共享内存映射。
+                        # Clone tensors to avoid retaining DataLoader shared-memory mappings.
                         all_targets.append({
                             key: value.detach().cpu().clone()
                             if isinstance(value, torch.Tensor) else value
@@ -440,7 +440,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                         })
 
         if not all_targets:
-            raise ValueError(f"{split} 数据集为空，无法计算评价指标。")
+            raise ValueError(f"{split} dataset is empty. Cannot compute evaluation metrics.")
 
         def compute_metrics(predictions):
             dataset_name = self.config["dataset"]["name"].lower()
@@ -492,7 +492,7 @@ class Prototype_OD_Trainer(BaseTrainer):
 
         workers = min(workers, len(images))
 
-        # 在启动任务前设置，避免每个任务再创建大量 OpenCV 内部线程。
+        # Configure before launching tasks to avoid excessive OpenCV threads per task.
         previous_threads = cv2.getNumThreads()
         cv2.setNumThreads(1)
 
@@ -508,10 +508,10 @@ class Prototype_OD_Trainer(BaseTrainer):
                     for image, target in zip(images, targets)
                 ]
 
-                # 按提交顺序取结果，确保图片与 target 一一对应。
+                # Retrieve results in submission order to preserve image-target alignment.
                 return [future.result() for future in futures]
         finally:
-            # 此时线程池中的任务已结束。
+            # All thread-pool tasks have completed at this point.
             cv2.setNumThreads(previous_threads)
 
     def val(self):
@@ -613,7 +613,7 @@ class Prototype_OD_Trainer(BaseTrainer):
         return rois
 
     def _mask_cache_context(self, image, image_id, split):
-        """返回 bool ndarray [N, H, W]，包括合法的空结果 [0, H, W]。"""
+        """Return a bool ndarray [N, H, W], including valid empty results [0, H, W]."""
         if not isinstance(image, Image.Image):
             raise TypeError("Expected a PIL image.")
 
@@ -624,7 +624,7 @@ class Prototype_OD_Trainer(BaseTrainer):
         image_shape = list(rgb.shape[:2])
         image_id = str(image_id)
 
-        # 使用生成器实际生效的参数，而不是另写一份默认值。
+        # Use the generator's effective parameters rather than separate defaults.
         params = {
             "encoder": generator.encoder_name,
             "fixed_size": generator.fixed_size,
@@ -674,7 +674,7 @@ class Prototype_OD_Trainer(BaseTrainer):
         )
         cache_dir.mkdir(parents=True, exist_ok=True)
 
-        # 同一 ID 对应的图片内容改变时，也使用新的缓存文件。
+        # Use a new cache file if the image content changes for the same ID.
         image_hash = hashlib.sha256(rgb.tobytes()).hexdigest()
         image_key = hashlib.sha256(
             json.dumps([image_id, image_shape, image_hash]).encode("utf-8")
@@ -824,24 +824,24 @@ class Prototype_OD_Trainer(BaseTrainer):
     def classify_masks(self, image, masks, mask_batch_size=32):
         """
         image:
-            原始 RGB PIL 图像，或 OpenCV BGR NumPy 图像。
+            Original RGB PIL image or OpenCV BGR NumPy image.
 
         masks:
-            二值 mask 形状 [N, H, W]，与原图尺寸一致。
+            Binary masks of shape [N, H, W], matching the original image size.
 
         returns:
             [
                 {
-                    "mask_index": 原始 mask 索引,
+                    "mask_index": Original mask index,
                     "box": (x, y, w, h),
-                    "label": 原型对应的类别索引,
-                    "score": 相似度,
+                    "label": Category index corresponding to the prototype,
+                    "score": Similarity,
                 },
                 ...
             ]
         """
         if mask_batch_size <= 0:
-            raise ValueError("mask_batch_size 必须大于 0")
+            raise ValueError("mask_batch_size must be greater than zero")
 
         if len(masks) == 0:
             return {shots: [] for shots in self.SHOTS}
@@ -862,7 +862,7 @@ class Prototype_OD_Trainer(BaseTrainer):
         rgb = np.array(image)
 
         if masks.ndim != 3 or masks.shape[1:] != rgb.shape[:2]:
-            raise ValueError("masks 必须是 [N, H, W]，且与原图尺寸一致")
+            raise ValueError("masks must have shape [N, H, W] and match the original image size")
 
         results = {shots: [] for shots in self.SHOTS}
 
@@ -876,7 +876,7 @@ class Prototype_OD_Trainer(BaseTrainer):
             for offset, mask in enumerate(batch_masks):
                 ys, xs = np.where(mask)
 
-                # 跳过空 mask。
+                # Skip empty masks.
                 if len(xs) == 0:
                     continue
 
@@ -885,11 +885,11 @@ class Prototype_OD_Trainer(BaseTrainer):
                 x2 = int(xs.max()) + 1
                 y2 = int(ys.max()) + 1
 
-                # 裁剪 mask 的外接矩形。
+                # Crop the bounding rectangle of the mask.
                 crop = rgb[y1:y2, x1:x2].copy()
                 crop_mask = mask[y1:y2, x1:x2]
 
-                # 保留 mask 内的原图像素，外部填充黑色。
+                # Keep original pixels inside the mask and fill the outside with black.
                 crop[~crop_mask] = 0
 
                 crops.append(Image.fromarray(crop))
@@ -904,7 +904,7 @@ class Prototype_OD_Trainer(BaseTrainer):
                 return_tensors="pt",
             )["pixel_values"].to(self.prototypes.device)
 
-            # 复用已有的特征提取方法。
+            # Reuse the existing feature extraction method.
             features = self.extract_features(pixels)
 
             if self.config["val"]["normalize"]:

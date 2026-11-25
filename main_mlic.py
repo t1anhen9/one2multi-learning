@@ -20,11 +20,11 @@ def str_to_bool(value):
         return True
     if value in ("false", "0", "no"):
         return False
-    raise argparse.ArgumentTypeError("请输入 true 或 false")
+    raise argparse.ArgumentTypeError("Expected true or false")
 
 
 def load_config(config_path):
-    # 从配置文件中加载设置
+    # Load settings from the configuration file
     with open(config_path, "r") as file:
         config = json.load(file)
     return config
@@ -209,11 +209,11 @@ if __name__ == "__main__":
 
     gpu_count = torch.cuda.device_count()
     if gpu_count == 0:
-        raise RuntimeError("没有检测到可用的 CUDA GPU。")
+        raise RuntimeError("No CUDA GPU is available.")
 
     gpu_id = int(config["train"]["gpu"])
     if not 0 <= gpu_id < gpu_count:
-        print(f"GPU {gpu_id} 不可用，改用 GPU 0。")
+        print(f"GPU {gpu_id} is unavailable. Falling back to GPU 0.")
         gpu_id = 0
 
     config["train"]["gpu"] = gpu_id

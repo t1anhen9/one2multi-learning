@@ -22,7 +22,7 @@ TASK_NAMES = {
 
 
 def safe_name(value, max_length=40):
-    """将模型名称等转换为安全的文件名片段。"""
+    """Convert model names and similar strings to safe filename components."""
     value = re.sub(r"[^A-Za-z0-9._-]+", "-", str(value))
     value = value.strip("._-")
     return (value or "unknown")[:max_length]
@@ -30,11 +30,11 @@ def safe_name(value, max_length=40):
 
 def setup_logger(config, *, task, config_path=None):
     """
-    每个主进程、每次运行调用一次。
+    Call once per run in each main process.
 
-    返回：
-        logger: 配置好的 Loguru logger
-        run_info: 本次运行的名称、ID 和文件路径
+    Returns:
+        logger: Configured Loguru logger
+        run_info: Name, ID, and file paths for the current run
     """
     task = str(task).lower()
     if task not in TASK_NAMES:
@@ -42,7 +42,7 @@ def setup_logger(config, *, task, config_path=None):
 
     task = TASK_NAMES[task]
 
-    # 配置声明了任务时，检查它与入口是否一致。
+    # Check that the configured task matches the entry point.
     configured_task = config["model"].get("task")
     if configured_task is not None:
         configured_task = str(configured_task).lower()
@@ -80,7 +80,7 @@ def setup_logger(config, *, task, config_path=None):
         "with-bg" if train_config["background"] else "without-bg"
     )
 
-    # 使用 UTC，避免服务器时区不同导致时间含义不一致。
+    # Use UTC to avoid inconsistent timestamps across server time zones.
     timestamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
     run_id = uuid4().hex[:12]
 
@@ -129,7 +129,7 @@ def setup_logger(config, *, task, config_path=None):
         ),
     }
 
-    # 每次运行保存独立配置和元信息。
+    # Save separate configuration and metadata for each run.
     (run_dir / "config.json").write_text(
         json.dumps(config, indent=2, ensure_ascii=False),
         encoding="utf-8",
@@ -139,7 +139,7 @@ def setup_logger(config, *, task, config_path=None):
         encoding="utf-8",
     )
 
-    # 当前程序每个进程只管理一次实验，清除默认或旧的输出配置。
+    # Each process manages one experiment. Remove default or previous logging sinks.
     logger.remove()
     logger.configure(extra={
         "task": task,
@@ -184,7 +184,7 @@ def setup_logger(config, *, task, config_path=None):
 
 
 def init_wandb(config, run_info):
-    """与本地日志使用相同的实验名称。"""
+    """Use the same experiment name as the local logs."""
     wandb_config = config.get("wandb", {})
 
     if not wandb_config.get("enabled", False):

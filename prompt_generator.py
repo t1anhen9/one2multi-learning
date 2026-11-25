@@ -24,7 +24,7 @@ def parse_model_json(content: str) -> dict:
 
 
 def save_json(data: dict, output_path: str) -> None:
-    """保存为 JSON 文件。"""
+    """Save to a JSON file."""
     path = Path(output_path)
 
     with path.open("w", encoding="utf-8") as file:
@@ -37,14 +37,14 @@ def save_json(data: dict, output_path: str) -> None:
 
 
 def load_config(config_path):
-    # 从配置文件中加载设置
+    # Load settings from the configuration file
     with open(config_path, "r") as file:
         config = json.load(file)
     return config
 
 
 def generate_prompt(client, system, user):
-    # 使用配置文件中的设置生成提示
+    # Generate prompts using the configuration settings
     response = client.chat.completions.create(
         model=config.get("language_model", "deepseek-v4-flash"),
         messages=[
@@ -80,11 +80,11 @@ def main(client, config):
         f"{dataset}.json"
     )
 
-    # 断点续传
+    # Resume from saved results
     if os.path.exists(output_path):
-        print(f"发现已有结果文件：{output_path}")
+        print(f"Found existing results: {output_path}")
         prompt_results = load_config(output_path)
-        print(f"已经完成 {len(prompt_results)} 个标签")
+        print(f"Completed {len(prompt_results)} categories")
     else:
         prompt_results = {}
 
@@ -92,9 +92,9 @@ def main(client, config):
 
     for i, label in enumerate(label_list, 1):
 
-        # 已生成则跳过
+        # Skip categories that have already been generated
         if label in prompt_results:
-            print(f"[{i}/{total}] {label} 已存在，跳过")
+            print(f"[{i}/{total}] {label} already exists, skipping")
             continue
 
         user_prompt = (
@@ -106,9 +106,9 @@ def main(client, config):
             .replace("{{background}}", background)
         )
 
-        print(f"[{i}/{total}] 正在生成：{label}")
+        print(f"[{i}/{total}] Generating: {label}")
 
-        # 网络失败自动重试
+        # Retry automatically after network failures
         while True:
             try:
                 prompt_result = generate_prompt(
@@ -121,18 +121,18 @@ def main(client, config):
 
                 prompt_results[label] = result_json
 
-                # 每生成成功一个标签立即保存
+                # Save immediately after successfully generating each category
                 save_json(prompt_results, output_path)
 
-                print(f"[{i}/{total}] {label} 生成成功")
+                print(f"[{i}/{total}] {label} generated successfully")
                 break
 
             except Exception as e:
-                print(f"{label} 生成失败：{e}")
-                print("5 秒后重新尝试...")
+                print(f"{label} generation failed: {e}")
+                print("Retrying in 5 seconds...")
                 time.sleep(5)
 
-    print(f"全部完成，结果保存在：{output_path}")
+    print(f"Completed. Results saved to: {output_path}")
 
 
 if __name__ == "__main__":
@@ -155,9 +155,9 @@ if __name__ == "__main__":
         api_key=api_key,
         base_url="https://api.deepseek.com",
         timeout=httpx.Timeout(
-            timeout=300.0,   # 默认总超时
-            connect=60.0,   # SSL 建连最多等待 60 秒
-            read=300.0,     # 等待模型返回最多 300 秒
+            timeout=300.0,   # Default overall timeout
+            connect=60.0,   # Allow up to 60 seconds to establish the SSL connection
+            read=300.0,     # Allow up to 300 seconds for the model response
             write=60.0,
             pool=60.0,
         ),

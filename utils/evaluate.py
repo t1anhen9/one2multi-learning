@@ -32,27 +32,27 @@ def compute_iou_precision_recall(
     skip_first_token=False,
 ):
     """
-    计算单张图片的 Precision、Recall 和 IoU。
+    Compute precision, recall, and IoU for one image.
 
     Args:
         ground_truth:
-            一维真实类别索引，例如 tensor([1, 3, 7])
+            One-dimensional ground-truth category indices, e.g. tensor([1, 3, 7])
 
         predicted_values:
-            一维预测类别索引，例如 tensor([1, 2, 7])
+            One-dimensional predicted category indices, e.g. tensor([1, 2, 7])
 
         num_classes:
-            类别总数。有效类别范围为
+            Total number of categories. The valid category range is
             [0, num_classes - 1]
 
         cls_num_pre:
-            可选，最多保留多少个预测类别
+            Optional maximum number of predicted categories to retain
 
         end_token:
-            可选，预测序列的结束 token
+            Optional end token for the predicted sequence
 
         skip_first_token:
-            如果预测序列包含 BOS token，则设为 True
+            Set to True if the predicted sequence contains a BOS token
 
     Returns:
         iou, precision, recall
@@ -72,19 +72,19 @@ def compute_iou_precision_recall(
 
     predicted_values = predicted_values.reshape(-1)
 
-    # 只有自回归序列存在 BOS token 时才跳过第一个
+    # Skip the first token only when an autoregressive sequence has a BOS token
     if skip_first_token:
         predicted_values = (
             predicted_values[1:]
         )
 
-    # 限制预测类别数量
+    # Limit the number of predicted categories
     if cls_num_pre is not None:
         predicted_values = predicted_values[
             :int(cls_num_pre)
         ]
 
-    # 遇到结束 token 后停止
+    # Stop at the end token
     if end_token is not None:
         end_positions = torch.where(
             predicted_values == end_token
@@ -95,7 +95,7 @@ def compute_iou_precision_recall(
                 :end_positions[0].item()
             ]
 
-    # 只保留有效类别
+    # Keep only valid categories
     ground_truth_mask = (
         (ground_truth >= 0)
         & (ground_truth < num_classes)
@@ -245,11 +245,11 @@ class SemanticSegmentationEvaluator:
 class InstanceSegmentationEvaluator:
     def __init__(self, num_classes, mask_threshold=0.5):
         """
-        num_classes: 包括背景 VOC 为 21。
-        mask_threshold: 将预测概率掩码转换为二值掩码的阈值。
+        num_classes: Including background, 21 for VOC.
+        mask_threshold: Threshold for converting predicted probability masks to binary masks.
 
-        类别编号沿用你的 VOC loader 1 20 背景 0 不作为实例。
-        使用 COCO 风格 mask AP 不是 VOC2007 的 11-point AP。
+        Use VOC loader category IDs 1-20. Background ID 0 is not an instance.
+        Use COCO-style mask AP, not VOC2007 11-point AP.
         """
         self.num_classes = num_classes
         self.mask_threshold = mask_threshold
@@ -268,7 +268,7 @@ class InstanceSegmentationEvaluator:
     def _prepare(self, sample, is_prediction):
         masks = self._to_tensor(sample["masks"])
 
-        # 支持 [N, 1, H, W]，例如 Mask R-CNN 的输出。
+        # Support [N, 1, H, W], such as Mask R-CNN outputs.
         if masks.ndim == 4 and masks.shape[1] == 1:
             masks = masks[:, 0]
 
@@ -281,7 +281,7 @@ class InstanceSegmentationEvaluator:
             raise ValueError("Masks contain NaN or infinity.")
 
         if is_prediction:
-            # 输入应为二值掩码或概率；logits 请先执行 sigmoid()。
+            # Inputs must be binary masks or probabilities. Apply sigmoid() to logits first.
             masks = masks > self.mask_threshold
         else:
             if not ((masks == 0) | (masks == 1)).all():
@@ -304,7 +304,7 @@ class InstanceSegmentationEvaluator:
 
         result = {
             "masks": masks,
-            # 内部使用从 0 开始的类别编号。
+            # Use zero-based category IDs internally.
             "labels": labels - 1,
         }
 
@@ -338,21 +338,21 @@ class InstanceSegmentationEvaluator:
 
     def update(self, prediction, target):
         """
-        支持单张图片的字典，或一批图片的字典列表。
+        Support one image dictionary or a list of dictionaries for a batch.
 
         prediction:
-            masks:  [N, H, W] 或 [N, 1, H, W]
-            labels: [N]，VOC 类别编号 1–20
-            scores: [N]，每个预测实例的置信度
+            masks:  [N, H, W] or [N, 1, H, W]
+            labels: [N], VOC category IDs 1-20
+            scores: [N], confidence score for each predicted instance
 
         target:
-            masks:       [M, H, W]，二值真实实例掩码
-            labels:      [M]，VOC 类别编号 1–20
-            ignore_mask: [H, W]，可选，True 表示忽略区域
-            iscrowd:     [M]，可选
+            masks:       [M, H, W], binary ground-truth instance masks
+            labels:      [M], VOC category IDs 1-20
+            ignore_mask: [H, W], optional, True indicates ignored pixels
+            iscrowd:     [M], optional
 
-        N 和 M 可以不同，包括 0。
-        空掩码仍需保持 [0, H, W] 的形状。
+        N and M may differ and may be zero.
+        Empty mask arrays must still have shape [0, H, W].
         """
         predictions = (
             [prediction] if isinstance(prediction, dict) else list(prediction)
@@ -380,12 +380,12 @@ class InstanceSegmentationEvaluator:
                 if ignore.shape != gt["masks"].shape[1:]:
                     raise ValueError("ignore_mask must have shape [H, W].")
 
-                # 自定义 VOC void 处理：两侧均排除忽略像素。
+                # Custom VOC void handling: exclude ignored pixels from both sides.
                 pred["masks"] = pred["masks"] & ~ignore.unsqueeze(0)
                 gt["masks"] = gt["masks"] & ~ignore.unsqueeze(0)
                 gt["area"] = gt["masks"].flatten(1).sum(1).float()
 
-                # 完全位于忽略区域的预测不计入评估。
+                # Exclude predictions lying entirely within ignored regions from evaluation.
                 original_masks = self._prepare(
                     pred_sample, is_prediction=True
                 )["masks"]
@@ -394,7 +394,7 @@ class InstanceSegmentationEvaluator:
                 keep = ~originally_nonempty | still_nonempty
                 pred = {key: value[keep] for key, value in pred.items()}
 
-            # 去掉没有有效像素的 GT，例如缩放后消失的实例。
+            # Remove ground-truth instances without valid pixels, e.g. after resizing.
             keep_gt = gt["masks"].flatten(1).any(1)
             gt = {key: value[keep_gt] for key, value in gt.items()}
 

@@ -8,7 +8,7 @@ from dataloaders.instance_segmentation_dataset import (
 
 
 def instance_segmentation_collate_fn(batch):
-    """实例数量和图像尺寸可以不同，因此使用列表组织批次。"""
+    """Use lists to batch images with different sizes and instance counts."""
     images = []
     targets = []
 
@@ -36,7 +36,7 @@ def get_voc_instance_segmentation_data(config):
     def make_loader(split):
         split_config = dataset_config[split]
 
-        # test 未单独配置 data_root 时，使用 val 的路径。
+        # Use the validation data_root if no separate test data_root is configured.
         data_root = split_config.get(
             "data_root",
             dataset_config["val"]["data_root"],

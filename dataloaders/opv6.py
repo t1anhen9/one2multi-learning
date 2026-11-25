@@ -26,24 +26,24 @@ class OpenImageV6(Dataset):
         return len(self.img_labels)
 
     def __getitem__(self, idx):
-        # 获取图像路径
+        # Get the image path
         img_name = os.path.join(self.img_dir, self.img_labels.iloc[idx, 0])
         image = Image.open(img_name).convert("RGB")
         
-        # 获取多标签
+        # Get the category labels
         labels_str = self.img_labels.iloc[idx, 1]
-        labels = list(map(int, labels_str.split(',')))  # 转换为整数列表
+        labels = list(map(int, labels_str.split(',')))  # Convert to a list of integers
         
-        # 创建一个全为 0 的 multi-hot 向量
+        # Create an all-zero multi-hot vector
         multi_hot = np.zeros(self.num_labels, dtype=np.int64)
         
-        # 对应标签位置设置为 1
+        # Set entries for the corresponding labels to 1
         for label in labels:
             multi_hot[label] = 1
 
-        # 如果存在 transform，则应用于图片
+        # Apply the transform to the image if provided
         if self.transform:
             image = self.transform(image)
 
-        # 返回包含图像、标签和路径的字典
+        # Return a dictionary containing the image, labels, and path
         return {"image": image, "labels": multi_hot, "imageIDs": img_name}

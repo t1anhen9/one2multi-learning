@@ -563,20 +563,20 @@ def compute_coco_map(predictions, targets, dataset):
     COCO bounding-box evaluation.
 
     predictions:
-        每张图片一个字典:
-        boxes:  [N, 4],原图坐标 xyxy
-        labels: [N],项目内部标签,从 1 开始
-        scores: [N],有限分数,可以是原始余弦相似度
+        One dictionary per image:
+        boxes:  [N, 4], xyxy coordinates in the original image
+        labels: [N], internal one-based category labels
+        scores: [N], finite scores, which may be raw cosine similarities
 
     targets:
-        与 predictions 一一对应,包含 image_id。
+        Aligned one-to-one with predictions and containing image_id.
 
     dataset:
-        当前 dataloader.dataset,提供:
+        Current dataloader.dataset, providing:
         coco、label_to_category_id
 
-    使用原始 COCO 标注评估,正确处理 iscrowd 和 area。
-    不执行 NMS,不额外过滤分数。
+    Evaluate with original COCO annotations, handling iscrowd and area.
+    Do not apply NMS or additional score filtering.
     """
     import numpy as np
     from pycocotools.coco import COCO
@@ -660,7 +660,7 @@ def compute_coco_map(predictions, targets, dataset):
                 "iscrowd": 0,
             })
 
-    # 手动构建预测 COCO 对象,支持所有图片都没有预测的情况。
+    # Build the prediction COCO object manually to support empty predictions for all images.
     coco_dt = COCO()
     coco_dt.dataset = {
         "images": [coco_gt.imgs[image_id] for image_id in image_ids],
@@ -671,16 +671,16 @@ def compute_coco_map(predictions, targets, dataset):
 
     evaluator = COCOeval(coco_gt, coco_dt, iouType="bbox")
 
-    # 只评估本次实际处理的图片,包括没有预测的图片。
+    # Evaluate only the processed images, including images without predictions.
     evaluator.params.imgIds = sorted(image_ids)
     evaluator.params.catIds = sorted(coco_gt.getCatIds())
 
-    # 保持官方默认 IoU 阈值和 maxDets。
+    # Keep the official default IoU thresholds and maxDets.
     evaluator.evaluate()
     evaluator.accumulate()
     evaluator.summarize()
 
-    # precision 维度:[IoU, Recall, Category, Area, MaxDets]
+    # precision dimensions: [IoU, Recall, Category, Area, MaxDets]
     precision = evaluator.eval["precision"]
     area_index = evaluator.params.areaRngLbl.index("all")
     max_dets_index = len(evaluator.params.maxDets) - 1
