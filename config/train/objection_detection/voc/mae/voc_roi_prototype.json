@@ -1,0 +1,78 @@
+{
+    "model": {
+        "name": "prototype",
+        "encoder": "facebook/vit-mae-base",
+        "task": "object_detection",
+        "encoder_type": "mae",
+        "pooling": "cls"
+    },
+    "dataset": {
+        "name": "voc",
+        "num_labels": 20,
+        "scale_size": 256,
+        "crop_size": 224,
+        "workers": 16,
+        "transform_type": "NONE",
+        "transform_type_list": [
+            "default",
+            "NONE"
+        ],
+        "train": {
+            "data_root": "data",
+            "background": true,
+            "class_to_idx": "config/datasets/voc.json",
+            "batch_size": 20,
+            "shots": 10,
+            "shots_list": [
+                1,
+                5,
+                10
+            ]
+        },
+        "val": {
+            "data_root": "/home/tianheng/datasets/",
+            "val_batch_size": 32,
+            "max_label_length": 6
+        },
+        "test": {
+            "data_root": "/home/tianheng/datasets/",
+            "test_batch_size": 32,
+            "max_label_length": 5
+        }
+    },
+    "wandb": {
+        "project": "O2M",
+        "enabled": false
+    },
+    "train": {
+        "epoch": 1,
+        "gpu": 0
+    },
+    "roi": {
+        "cache_dir": "cache/rois",
+        "mode": "quality",
+        "mode_list": [
+            "fast",
+            "quality"
+        ],
+        "parall_num_workers": 8,
+        "max_side": 400,
+        "max_rois": 100,
+        "min_area_ratio": 0.005,
+        "max_area_ratio": 0.8,
+        "max_aspect_ratio": 5.0,
+        "iou_threshold": 0.5,
+        "roi_batch_size": 64
+    },
+    "val": {
+        "method": "roi",
+        "method_list": [
+            "roi",
+            "mask"
+        ],
+        "normalize": true,
+        "prototype": "mean",
+        "score_threshold": 0.2
+    },
+    "test": {}
+}

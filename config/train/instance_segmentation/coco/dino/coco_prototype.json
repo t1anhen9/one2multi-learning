@@ -1,0 +1,83 @@
+{
+    "model": {
+        "name": "prototype",
+        "encoder": "facebook/dino-vits8",
+        "task": "instance_segmentation",
+        "encoder_type": "dino",
+        "pooling": "cls"
+    },
+    "dataset": {
+        "name": "coco",
+        "num_labels": 80,
+        "scale_size": 512,
+        "crop_size": 224,
+        "workers": 8,
+        "transform_type": "NONE",
+        "transform_type_list": [
+            "default",
+            "NONE"
+        ],
+        "train": {
+            "data_root": "data",
+            "background": true,
+            "class_to_idx": "config/datasets/coco.json",
+            "batch_size": 20,
+            "shots": 10,
+            "shots_list": [
+                1,
+                5,
+                10
+            ]
+        },
+        "val": {
+            "data_root": "/home/tianheng/datasets/",
+            "val_batch_size": 32,
+            "max_label_length": 6
+        },
+        "test": {
+            "data_root": "/home/tianheng/datasets/",
+            "test_batch_size": 32,
+            "max_label_length": 5
+        }
+    },
+    "wandb": {
+        "project": "O2M",
+        "enabled": false
+    },
+    "train": {
+        "epoch": 1,
+        "gpu": 1
+    },
+    "maskcut": {
+        "cache_dir": "cache/maskcut",
+        "min_area_ratio": 0.01,
+        "feature_type": "key",
+        "fixed_size": 480,
+        "tau": 0.2,
+        "tau_discribe": "threshold for similarity between two patches",
+        "feature_type_list": [
+            "key",
+            "query",
+            "value",
+            "output"
+        ],
+        "feature_batch_size": 2,
+        "cpu_workers": 8,
+        "cpu_threads": 1,
+        "max_pending": 16,
+        "encoder": "facebook/dino-vits8",
+        "encoder_type": "dino",
+        "epsilon": 1e-05,
+        "use_crf": true,
+        "crf_iterations": 10,
+        "crf_foreground_prob": 0.9,
+        "crf_min_iou": 0.5,
+        "mask_batch_size": 32
+    },
+    "val": {
+        "normalize": true,
+        "prototype": "mean",
+        "score_threshold": 0.2
+    },
+    "test": {}
+}

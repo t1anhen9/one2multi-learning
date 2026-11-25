@@ -1,0 +1,17 @@
+{
+    "enable": true,
+    "encoder_list": [
+        "facebook/vit-mae-base",
+        "facebook/vit-mae-large",
+        "facebook/vit-mae-huge"
+    ],
+    "shots_list": [
+        1,
+        5,
+        10
+    ],
+    "background_list": [
+        true,
+        false
+    ]
+}

@@ -1,0 +1,302 @@
+{
+  "aeroplane": {
+    "label": "aeroplane",
+    "prompts": [
+      "A single white commercial aeroplane with twin turbofan engines and retracted landing gear, photographed from a three-quarter front view against a seamless light-grey studio backdrop, with soft daylight illumination, subtle metal reflections, and a soft shadow beneath the fuselage.",
+      "A red-and-white tailwheel aeroplane with one propeller and fixed landing gear, seen in full left side profile on a plain pale-blue cyclorama background, with gentle even lighting and a faint contact shadow under its wheels.",
+      "A small yellow high-wing aeroplane with struts and a fixed tailwheel, viewed from a low front angle and centered on a clean off-white seamless background, with crisp directional lighting and a soft elliptical shadow underneath.",
+      "A dark green military transport aeroplane with a high T-tail and four turboprop engines, captured from a slightly elevated rear three-quarter view on a smooth neutral-grey studio floor, with matte weathered surfaces and soft overhead lighting.",
+      "A vintage silver aeroplane with a corrugated metal fuselage and a single radial engine, angled to the right against a warm beige seamless studio wall, with late-afternoon side lighting that creates a long subtle shadow.",
+      "A large wide-body aeroplane in white and pale-grey livery, seen dead-on from directly in front against a smooth dark-charcoal studio backdrop, lit by one overhead spotlight with a soft pool of shadow beneath the nose and wings.",
+      "A blue-and-white amphibious aeroplane with floats and retractable landing gear, shown from a high three-quarter angle over a plain soft-beige seamless background, with diffuse natural light and a gentle gradient shadow beneath the floats.",
+      "A sleek business aeroplane with swept wings and rear-mounted engines, captured in a three-quarter rear view against a bright white studio infinity wall, with even lighting and a slight camera blur on the background to enhance depth.",
+      "A small green-and-white agricultural aeroplane with a low wing and a spray boom attached beneath, parked facing left on a plain light-grey concrete studio floor, with cool overcast-style lighting and a soft shadow under the fuselage.",
+      "A modern passenger aeroplane with winglets and polished metal accents, photographed from a low side angle on a smooth seamless cream-coloured studio floor, with soft shadow and shallow depth of field keeping only the aeroplane in sharp focus."
+    ]
+  },
+  "bicycle": {
+    "label": "bicycle",
+    "prompts": [
+      "A full side view of a blue road bicycle with slim tires and drop handlebars standing upright on a seamless white studio background, with a soft natural shadow beneath the wheels and crisp photorealistic lighting.",
+      "A three-quarter front view of a black mountain bicycle with thick knobby tires and orange suspension fork, positioned on a smooth gray concrete floor in front of a plain light gray wall, under bright even lighting that casts a distinct shadow.",
+      "A close-up photograph of the front wheel, fork, and handlebars of a vintage steel bicycle with a leather saddle blurred in the background, set against a plain beige studio backdrop with soft diffused light.",
+      "A rear view of a commuter bicycle with fenders and a rear rack, standing upright on a clean matte black studio floor with a plain dark gray backdrop, lit by dramatic side lighting that creates a long shadow to the right.",
+      "A top-down overhead view of a red folding bicycle lying on its side on a seamless white background, with compact wheels and folded frame clearly visible, illuminated by bright flat studio light.",
+      "A low-angle front view of a chrome BMX bicycle with small wheels and black peg bars, placed in an empty white studio space with a subtle gray gradient background, sharp and realistic lighting.",
+      "A side view of a pastel yellow children's bicycle with training wheels, stationary on a plain light blue studio backdrop, gentle soft lighting and a faint shadow on the floor, with no people present.",
+      "A three-quarter rear angle of a carbon fiber road bicycle resting on a smooth polished concrete floor in front of a plain white wall, with shallow depth of field blurring the background while keeping the frame texture sharply detailed.",
+      "An extreme close-up of the chainring, pedal, and crank arm of a green mountain bicycle, with the bicycle frame softly blurred in the background, against a plain neutral gray studio background, highlighting the metallic texture and dust particles.",
+      "A full side view of a pastel green cruiser bicycle with wide tires, fenders, and upright handlebars, placed on a seamless off-white studio background, with natural daylight-style illumination and a soft realistic shadow."
+    ]
+  },
+  "bird": {
+    "label": "bird",
+    "prompts": [
+      "A single adult robin bird standing in side profile on a seamless light gray studio floor, round orange breast, brownish-gray wings, softly lit by diffused daylight from the left, with a faint soft shadow beneath its feet and no other objects or background details.",
+      "A single house sparrow bird in mid-flight with both wings fully extended against a clean, plain pale blue seamless wall, photographed from a slightly low angle with fast shutter sharpness, natural side light, and a subtle soft shadow floating below.",
+      "A single bright yellow canary bird standing upright on a smooth, plain cream seamless surface, facing slightly right, with neat feathers and a small sharp beak, illuminated by soft overhead studio lighting and a gentle shadow under the body.",
+      "A single glossy black crow bird walking across a plain warm gray seamless background in perfect side view, its dark feathers catching a bright directional light with a soft blue iridescent sheen and a crisp shadow on the empty floor.",
+      "A single white dove bird in flight seen from directly below against a plain dark gray backdrop, wings lifted in a strong upstroke, tail feathers fanned, lit by soft natural light that produces smooth gradients around the bird.",
+      "A close-up photograph of a single blue tit bird facing the camera on a clean pale green studio sweep, showing its yellow chest, blue cap, and white cheek, with soft window light, shallow depth of field, and a soft shadow on the plain surface.",
+      "A single brown pelican bird standing at a three-quarter angle on a seamless white studio background, massive orange bill and throat pouch clearly visible, lit by even studio lighting with a soft shadow below and no props or background clutter.",
+      "A single bright red cardinal bird flying directly toward the camera against a neutral medium-gray seamless background, wings spread wide and tail feathers trailing, lit by warm natural side light with crisp feather texture and no other elements.",
+      "A single herring gull bird standing on a smooth, plain sandy-beige studio floor in left profile, head turned slightly toward the camera, white body and gray wings clearly defined, with diffused daylight and a soft grounding shadow.",
+      "A single ruby-throated hummingbird bird hovering in midair against a clean plain soft-teal studio background, wings blurred in fast motion, long slender beak pointed forward, lit by bright natural light with a softly shadowed underside."
+    ]
+  },
+  "boat": {
+    "label": "boat",
+    "prompts": [
+      "A white fiberglass motorboat floating on an empty light-gray studio floor against a plain white seamless backdrop, photographed from a three-quarter front angle, with soft diffused studio lighting casting a gentle shadow beneath the hull.",
+      "A weathered wooden fishing boat with peeling blue paint resting on a seamless beige paper backdrop, shot from a low side angle, lit by warm directional lighting that emphasizes its textured planks and rusted metal fittings.",
+      "A red kayak positioned upright on a smooth concrete surface in front of a featureless gray wall, captured from a high overhead angle with even ambient lighting and a subtle reflection on the polished floor.",
+      "A modern luxury yacht with a polished white hull and glossy dark trim, displayed in a showroom under bright ceiling lights, with a blank off-white wall behind it and a soft shadow spreading from the keel.",
+      "A small inflatable rubber boat lying flat on a clean light-blue studio cyclorama, photographed from directly above, with crisp studio lights and minimal shadows, the textured fabric and air valves clearly visible.",
+      "An antique wooden rowboat with curved gunwales and a weathered patina, placed on a plain gray studio podium against a dark charcoal seamless background, lit by a single spotlight creating dramatic highlights.",
+      "A rusty metal flat-bottomed barge standing on a dry, spotless concrete floor in front of a large empty gray wall, viewed from a wide-angle perspective, with cool fluorescent lighting and a faint shadow.",
+      "A green canvas canoe resting on its side on a white glossy surface, photographed at a 45-degree angle against a clean pale background, with soft daylight-like illumination and a clear reflection beneath.",
+      "A streamlined racing rowing boat with a long slender hull, positioned on a neutral tan mat in a photo studio, captured from the rear quarter view, with high-key lighting and a blank cream-colored backdrop.",
+      "A traditional wooden sailboat with a bare mast and furled sail, placed on a smooth polished dark-gray floor in an empty photography space, with a plain light-gray wall in the background and gentle diffused lighting."
+    ]
+  },
+  "bottle": {
+    "label": "bottle",
+    "prompts": [
+      "A clear empty glass bottle standing upright on a light gray seamless studio background, photographed at eye level with soft diffused lighting, a faint reflection on the floor, and a subtle drop shadow beneath the bottle.",
+      "A tall dark green wine bottle on a clean white seamless backdrop, illuminated by a single directional light from the left, creating a long soft shadow, with the glass surface showing subtle highlights and no label on the body.",
+      "A clear plastic water bottle with a crinkled transparent label and a blue ribbed cap, placed on a plain beige studio surface, captured from a high angle with soft natural-looking daylight and a gentle shadow.",
+      "An amber glass medicine bottle with a white child-resistant cap standing on a neutral gray tabletop, photographed close-up at a slight low angle with warm studio lighting, the glass giving off a soft golden glow.",
+      "A deep blue tinted glass perfume bottle with a minimalist design and black cap, centered on a matte black reflective surface against a dark neutral background, lit with a spotlight from above to emphasize its silhouette.",
+      "A matte aluminum sports bottle with a dark gray powder-coated finish and a black flip-top lid, standing on a plain light gray background, photographed from a three-quarter angle under bright studio lights, showing subtle surface texture and a soft shadow.",
+      "A large clear glass bottle filled with golden honey-colored liquid, placed on a white seamless surface against a soft neutral background, illuminated by warm window light from the side, creating a gentle backlight glow through the glass.",
+      "A small clear glass juice bottle with a bright orange liquid and a metal cap, sitting on a plain blue studio background, captured in extreme close-up with a shallow depth of field, the bottle in sharp focus and the background softly blurred.",
+      "A white frosted lotion bottle with a black pump dispenser, positioned on a smooth gray studio surface, photographed at eye level with even diffused lighting, the bottle's surface showing fine matte texture and a delicate shadow.",
+      "An empty clear glass bottle lying on its side on a plain warm gray fabric surface, shot from a low angle with a macro lens, the glass catching a streak of cool natural light, background completely out of focus and free of any other objects."
+    ]
+  },
+  "bus": {
+    "label": "bus",
+    "prompts": [
+      "A photorealistic white city transit bus with blue horizontal stripes is parked facing slightly left, shown complete from the front-three-quarter view on a polished light gray studio floor, with a soft natural shadow under the vehicle and a plain seamless pale gray studio background, illuminated by bright diffused studio lighting.",
+      "A photorealistic red double-decker bus in full side profile is centered against a plain warm beige studio wall, standing on a smooth concrete-toned studio floor with a subtle realistic shadow, lit by soft even lighting that emphasizes its curbside doors and two levels.",
+      "A photorealistic yellow school bus is shown from a front-right three-quarter angle on a clean white cyclorama studio background, with the complete vehicle in sharp focus, a gentle shadow on the seamless white floor, and cool natural window light creating soft reflections.",
+      "A photorealistic modern electric city bus with dark blue and gray panels is photographed from a direct rear three-quarter view, complete and unobstructed, against a plain light gray studio backdrop, with soft overhead lighting casting a mild shadow beneath the bus.",
+      "A photorealistic silver intercity coach bus with dark tinted windows is captured from a low front-left angle on a plain dark gray studio floor, with a smooth neutral charcoal background, dramatic soft side lighting, and a crisp reflection on the glossy floor.",
+      "A photorealistic vintage cream-and-orange retro bus with rounded edges is parked at a slight angle on a clean pale beige studio floor, complete body visible from the side-front view, against a minimal soft ivory backdrop, with gentle warm studio lighting and a subtle shadow.",
+      "A photorealistic articulated city bus, painted green and white, is shown from the left side with both sections fully visible on a smooth light slate studio floor, against a plain neutral blue-gray studio background, with soft daylight-like studio illumination and a realistic shadow beneath the vehicle.",
+      "A photorealistic white airport shuttle bus with wide windows and a boxy body is photographed from a front-right high angle, complete and centered, on a smooth light gray studio floor with a gentle shadow, in front of a clean plain off-white studio background with soft, shadowless lighting.",
+      "A photorealistic old-fashioned yellow-and-white school bus with weathered roof details is shown from the rear side angle, complete, against a plain dark teal studio backdrop, standing on a textured gray studio floor with soft spotlighting creating realistic highlights and a clear ground shadow.",
+      "A photorealistic new luxury coach bus in metallic black with subtle red striping is parked at a steep three-quarter front angle on a seamless medium gray studio cyclorama, with the full body in view, soft studio key light, fill light, and a natural soft shadow below, with no other objects present."
+    ]
+  },
+  "car": {
+    "label": "car",
+    "prompts": [
+      "A bright red compact car shown in perfect side profile on a seamless light gray studio background, with soft diffused overhead lighting, glossy paint, a sharp shadow under the body, and the entire car in sharp focus.",
+      "A white midsize SUV car photographed from a front three-quarter angle on a plain pale beige studio floor, warm directional light from the left, a clean white wall behind, subtle floor reflection, and visible windshield, grille, and alloy wheels.",
+      "A silver sedan car viewed from directly behind on a matte dark gray studio cyclorama, cool even lighting, glowing red taillights, centered rear bumper and trunk, with a soft ambient shadow underneath.",
+      "A glossy black sports car photographed from a low front angle against a plain white seamless studio backdrop, bright key light creating elegant reflections on the curved hood and windshield, with a faint mirrored floor surface.",
+      "A blue four-door family car seen from a high overhead three-quarter angle on a smooth warm gray concrete studio floor, soft daylight illumination from the side, crisp shadows, and clear body contours.",
+      "A yellow compact car shown in three-quarter rear view on a minimalist warm beige studio backdrop, subtle gradient lighting, visible rear wiper and tailgate detail, and a soft shadow beneath the rear bumper.",
+      "A dark green luxury car captured from a front three-quarter angle on a plain charcoal studio background, low-contrast lighting, polished chrome grille, a gentle reflection on the dark glossy floor, and slight motion blur on the wheels suggesting slow movement.",
+      "A beige older sedan car with visible rust spots on the lower doors, photographed in direct side view against a clean light gray studio wall, harsh top lighting, pronounced body lines, and a deep shadow stretching under the car.",
+      "A compact white car covered with fine raindrops on its paint, photographed from a low rear three-quarter angle on a neutral dark studio floor, cool blue-toned lighting, wet reflection on the floor, and clear detail of the rear hatch.",
+      "A red convertible car with the soft top up, shot from a high side angle on a seamless pale gray studio background, bright even lighting, lightly textured paint, and crisp reflection on the glossy floor."
+    ]
+  },
+  "cat": {
+    "label": "cat",
+    "prompts": [
+      "A close-up photograph of a white cat with blue eyes and a slightly tilted head, facing the camera, against a seamless pale beige studio backdrop, soft natural daylight from the left casting a subtle shadow on the right side of its face.",
+      "A full-body side profile of a slender black cat standing on a plain light gray floor with a deep gray studio wall behind it, illuminated by dramatic side lighting that creates a distinct shadow on the wall.",
+      "A three-quarter view of an orange tabby cat sitting upright with its front paws close together, positioned against a plain cream-colored textured background with a gentle overhead light gradient and soft floor shadow.",
+      "A low-angle shot of a fluffy Maine Coon cat lying down on a clean warm off-white studio surface, lifting its head toward the camera, with soft diffused lighting and shallow depth of field against a plain neutral background.",
+      "A top-down view of a curled-up calico cat sleeping on a plain soft beige studio mat, with the cat's body forming a circle and a neutral minimally textured background providing subtle depth and shadows.",
+      "A young gray-and-white kitten standing on its hind legs and reaching upward with its front paws, against a smooth blue-gray studio backdrop, bright even lighting and a faint cast shadow beneath its paws.",
+      "A chest-up view of a brown Bengal cat with a spotted coat and alert ears, looking slightly off-camera, set against a warm gray seamless studio background with soft key lighting and gentle fill light.",
+      "An elderly gray cat with scruffy fur sitting in profile and facing left, on a plain dark charcoal studio background, moody low-key lighting emphasizing the texture of its fur and the curve of its back.",
+      "A front-facing photograph of a tortoiseshell cat with golden eyes and a calm expression, sitting on a minimal pale peach studio backdrop, with natural lighting producing a soft shadow on the floor behind it.",
+      "A sleek Siamese cat with a cream body and dark ears, stretching forward with one paw extended, against a plain light neutral background, crisp daylight-like lighting and a subtle reflection on the glossy studio floor."
+    ]
+  },
+  "chair": {
+    "label": "chair",
+    "prompts": [
+      "A single wooden dining chair with a natural oak finish and a woven seat, photographed from a slightly low three-quarter angle against a plain light gray studio backdrop, with soft diffused lighting and a subtle shadow beneath the chair.",
+      "One modern ergonomic office chair made of black mesh and dark plastic, viewed from the side against a seamless white studio background, with bright even lighting and a faint cast shadow on the floor.",
+      "A single rustic wooden chair with chipped white paint and visible wood grain, centered in front of a matte beige wall, lit by warm directional light from the left creating a long soft shadow on the plain floor.",
+      "A single classic armchair upholstered in tan leather with a wooden frame, photographed straight-on from eye level against a solid dark gray background, with soft studio lighting emphasizing the texture of the leather.",
+      "One vintage metal folding chair with a dark green frame and a slightly scratched seat, placed upright in front of a plain off-white wall, with cool natural daylight and a soft shadow on the floor.",
+      "A single upholstered accent chair in deep blue velvet with gold metal legs, photographed from a three-quarter front view on a smooth concrete studio floor with a plain medium-gray seamless backdrop, lit by one soft key light.",
+      "One minimalist Scandinavian wooden chair with light birch arms and a curved backrest, photographed from behind at a slight angle against a plain warm ivory wall, with gentle ambient lighting and a subtle natural shadow.",
+      "A single plastic stackable chair in bright orange with a textured seat and square legs, placed on a clean pale gray floor in front of a plain white studio wall, with crisp diffuse lighting and a sharp but unobtrusive shadow.",
+      "One child-sized wooden chair with a painted yellow finish and rounded edges, photographed at a low camera angle against a neutral light-blue studio background, with soft overhead lighting and a delicate shadow underneath.",
+      "A single rocking chair made of dark walnut wood with curved runners and a woven cane back, shown in profile against a plain charcoal gray backdrop, with dramatic side lighting that reveals the wood grain and casts a long shadow on the floor."
+    ]
+  },
+  "cow": {
+    "label": "cow",
+    "prompts": [
+      "A full-body photograph of a black-and-white Holstein cow standing sideways on a plain light gray studio floor with a smooth seamless gray backdrop, soft natural window light casting a gentle shadow beneath it.",
+      "A close-up photo of a brown cow's head and neck turned slightly toward the camera against a plain off-white wall, with soft directional lighting highlighting the texture of its fur and a subtle shadow on the wall.",
+      "A three-quarter-view photograph of a tan cow lying down on a smooth neutral beige studio surface with a plain matching backdrop, its front legs tucked under, lit by diffused daylight with soft shadow.",
+      "An overhead photograph of a black cow standing on a plain light concrete studio floor, viewed from directly above, with the surrounding empty floor fading into soft shadow.",
+      "A rear three-quarter view photograph of a white cow standing on a plain medium-gray seamless background, its head turned slightly to show one eye, with rim lighting outlining its body and a soft shadow under its hooves.",
+      "A low-angle photograph of a reddish-brown cow walking toward the camera on a plain dark gray studio floor, with a clean untextured background and a gentle spotlight creating depth.",
+      "A tight crop photograph of a cow's face with a white coat and black patches, filling the frame, against a plain pale gray background, with side lighting emphasizing skin wrinkles and ear fur.",
+      "A full-body photograph of a long-haired Highland cow standing on a plain sandy-beige studio backdrop, its shaggy brown coat catching soft sunlight, with a faint shadow on the seamless floor.",
+      "A side-view photograph of a gray cow standing still on a plain white seamless studio background, with soft ambient light, clear focus on the body silhouette, and a subtle reflected glow on the floor.",
+      "A close-up photograph of a cow's muzzle and nostrils, photographed at eye level against a smooth neutral charcoal background, with fine fur detail and soft natural shadows."
+    ]
+  },
+  "diningtable": {
+    "label": "diningtable",
+    "prompts": [
+      "A close-up photograph of a rectangular oak dining table seen from a 45-degree angle, with visible wood grain and shallow scratches on the surface, warm side window light casting a soft shadow under the edge, plain light gray studio cyclorama background, no other objects.",
+      "A modern round white marble dining table with a single central metal pedestal base, photographed directly from above on a seamless beige studio backdrop, soft diffuse skylight creating subtle reflections on the polished stone, no chairs or decoration.",
+      "A wide shot of a rustic walnut dining table with thick trestle legs standing on a polished concrete floor against a plain white wall, dim ambient lighting with gentle shadows, the surface slightly weathered and uneven, no other furniture.",
+      "A low-angle view of a small square bistro dining table with a matte black metal frame and a textured ceramic tile top, placed against a soft neutral light-blue studio backdrop, lit by a single warm spotlight casting a defined shadow to the right.",
+      "A close-up eye-level photograph of a glass-top dining table with brushed steel legs, set against a plain charcoal gray studio background, cool overhead light producing clear reflections on the glass surface and a subtle shadow beneath the frame.",
+      "A long rectangular dining table made of reclaimed barn wood, photographed from one end with shallow depth of field, the table receding toward a plain off-white studio background, soft morning window light from the left emphasizing its worn planks and visible nail holes.",
+      "A three-quarter view of a foldable rectangular dining table with a light oak laminate surface and collapsible steel legs, placed on a seamless pale gray studio backdrop, bright even lighting and a small soft shadow beneath the frame.",
+      "A high-angle photograph of a rustic round dining table with a natural live-edge wood top and a central carved column base, plain matte ivory background, soft dusk lighting with warm highlights on the organic wood curves.",
+      "A minimalist Scandinavian-style light wood dining table with slim tapered legs, photographed from the side at knee height against a clean pale warm gray studio background, diffused natural daylight revealing fine grain detail and a soft shadow stretching left.",
+      "An ornate vintage dining table with dark polished mahogany top and carved cabriole legs, photographed in three-quarter view in front of a plain deep taupe studio wall, dramatic chiaroscuro lighting glinting off the polished surface and casting a long soft shadow."
+    ]
+  },
+  "dog": {
+    "label": "dog",
+    "prompts": [
+      "A golden retriever dog sitting attentively on a seamless light gray studio background, photographed from a three-quarter front angle with soft diffused lighting and a natural shadow under its body.",
+      "A black Labrador retriever dog standing in side profile on a plain beige concrete floor against a smooth white wall, lit by soft window light from the left, with sharp fur texture and a subtle shadow.",
+      "A close-up portrait of a brown and white Border Collie dog lying down on a neutral warm gray surface, alert ears, soft overhead studio light, plain out-of-focus background, shallow depth of field.",
+      "A small tan Chihuahua dog standing on a clean white seamless photography background, captured from a high angle with full body visible, glossy coat, catchlights in the eyes, and a soft minimal shadow.",
+      "A Dalmatian dog walking directly toward the camera on a smooth light brown studio floor, plain off-white backdrop, slight motion blur in the paws, balanced strobe lighting, and a distinct spotted coat.",
+      "A fluffy white Samoyed dog sitting calmly in a plain cream-colored studio setting, facing the camera with a cheerful open-mouth expression, detailed fur texture, gentle rim lighting, and a soft shadow.",
+      "A brindle-coated Boxer dog lying on its side on a matte gray seamless background, photographed at eye level with even studio lighting, showing muscular build, wrinkles, and a relaxed expression.",
+      "An elderly beagle dog with a graying muzzle standing on a plain pale yellow wall backdrop, low-angle camera view, soft daylight illumination, drooping ears, and a subtle floor shadow.",
+      "A large German Shepherd dog leaping horizontally in mid-air against a plain dark gray studio background, frozen action pose, dramatic side lighting, clear fur detail, and only the dog visible in the frame.",
+      "A young brindle puppy dog sitting on a plain light blue seamless backdrop with its head turned slightly to one side, soft studio lighting, gentle shadow beneath, and a photorealistic shallow depth of field."
+    ]
+  },
+  "horse": {
+    "label": "horse",
+    "prompts": [
+      "A full-body photograph of a bay horse standing in right side profile on a smooth light gray studio floor, clean seamless off-white background, soft overhead lighting, natural shadow pooled under the hooves, glossy brown coat, dark mane and tail, ears pricked, head turned slightly toward the camera, photorealistic and sharp.",
+      "A full-body front view of a black horse standing squarely on a plain pale gray cyclorama, symmetrical composition, even diffused lighting, complete horse visible from nose to tail, subtle shadow beneath the belly, alert ears, sleek black coat, clean neutral background.",
+      "A full-body three-quarter view of a chestnut horse walking across a minimalist beige studio backdrop, plain warm gray floor, soft directional lighting from the left, visible muscle definition, one front hoof lifted, natural shadow moving with the legs, photorealistic.",
+      "A full-body side view of a dapple gray horse standing calmly on a smooth concrete-textured floor against a plain off-white wall, the horse's entire body in frame, soft daylight-like lighting, dappled coat pattern clearly visible, tail hanging naturally.",
+      "A full-body rear three-quarter view of a palomino horse standing on a plain dark charcoal studio floor, clean medium-gray backdrop, rim lighting highlighting the golden coat and pale mane, horse looking back over its shoulder, complete body visible.",
+      "A full-body low-angle shot of a dark brown horse standing on a plain light beige studio surface, blank wall background, horse's head high and ears forward, strong vertical composition, soft shadow on the floor, entire horse included in frame.",
+      "A full-body photograph of a roan horse in a dynamic walking pose against a clean ivory cyclorama, left side view, front legs extended, natural movement blur on the legs, bright soft light, minimal shadow, complete horse in frame.",
+      "A full-body view of a piebald horse standing at a slight angle on a plain gray seamless background, smooth matte floor, soft studio lighting, black-and-white patches clearly visible, whole horse in frame, gentle natural shadow beneath.",
+      "A full-body shot of a buckskin horse rearing on its hind legs in a spacious studio with a plain pale blue-gray backdrop, uniform floor, dramatic overhead lighting, entire horse from nose to tail in focus, photorealistic.",
+      "A full-body side profile of a white horse standing on a plain warm gray concrete floor, blank light gray wall behind, soft natural window light from the right, bright coat with subtle muscle shading, entire horse visible."
+    ]
+  },
+  "motorbike": {
+    "label": "motorbike",
+    "prompts": [
+      "A red sport motorbike parked in left side profile on a smooth light grey cyclorama studio background, photographed at eye level with soft diffused overhead lighting and a subtle shadow beneath the tires.",
+      "A matte black cruiser-style motorbike seen from a front three-quarter angle against a plain off-white seamless studio backdrop, with low-key dramatic side lighting highlighting the chrome exhaust and fuel tank.",
+      "A green off-road motorbike photographed directly from behind on a seamless charcoal grey studio background, centered composition, bright even lighting, knobby tires and upright rear suspension clearly visible, with no other objects present.",
+      "A silver naked motorbike with an orange fuel tank captured in close-up from a low front angle on a neutral beige studio floor, warm tungsten lighting creating gentle reflections on the metal surfaces and a shallow depth of field blurring the plain backdrop.",
+      "A blue touring motorbike with matching side cases shown in full side view against a plain white studio background, daylight-balanced soft lighting casting a long, soft shadow on the floor and making the saddle and windscreen clearly readable.",
+      "A vintage cafe racer motorbike with a tan leather seat and wire-spoked wheels angled dynamically toward the camera on a seamless cream studio background, cool daylight illumination, polished chrome details, and natural shadows.",
+      "A yellow motorbike with slight motion blur captured in a three-quarter rear view on a clean grey studio cyclorama, the background completely empty and softly lit, with spinning wheel spokes and textured tread suggesting movement.",
+      "An ice-white custom motorbike seen from a high-angle top-down perspective on a matte black studio floor, dramatic spotlighting from the left, front and rear wheels clearly separated, and the plain dark background isolating the vehicle.",
+      "A mud-splattered adventure motorbike photographed from a low side angle against a seamless warm grey paper backdrop, soft directional daylight creating gentle shadows and subtle dust particles in the air around the dirty bodywork.",
+      "A minimalist bobber motorbike with a low-slung black frame and chrome details, front wheel turned toward the camera, set in a plain light blue studio space with a smooth floor, soft gradient lighting, and a crisp reflection beneath the bike."
+    ]
+  },
+  "person": {
+    "label": "person",
+    "prompts": [
+      "A full-length photograph of a person standing upright against a white seamless studio background, wearing a bright orange hoodie and dark trousers, facing the camera with hands in pockets, soft neutral lighting and a faint shadow under the feet.",
+      "A close-up head-and-shoulders shot of a person with dark skin and short dreadlocks smiling gently, posed against a plain charcoal gray wall, lit by a large softbox creating a catchlight in the eyes and a subtle falloff on the background.",
+      "A side view of a person walking across a clean pale beige floor in a flowing light-blue dress, in front of a smooth blank wall, with warm natural side lighting and a distinct shadow cast along the floor.",
+      "An elderly person with silver hair and glasses sits on a plain matte gray floor, back straight and hands in lap, facing a smooth cream wall, with gentle diffused daylight revealing every wrinkle.",
+      "A person in a dark business suit kneeling on a solid medium gray studio floor to tie one shoelace, in three-quarter view, with bright overhead lighting and a crisp shadow beneath.",
+      "Back view of a person in a yellow raincoat walking away from the camera across a smooth light gray floor, everything enclosed by a blank light tan wall, with soft ambient light and a faint echo of footsteps in the shadow.",
+      "A young person wearing a denim jacket and a beanie leans one shoulder against a blank lavender wall, facing the camera with a slight head tilt, with vivid overhead light and a soft pool of shadow on the floor.",
+      "A person jogging in place in a dynamic three-quarter pose, wearing black athletic leggings and a white t-shirt, against a seamless pale cyan studio backdrop, with motion blur on the hands and sharp focus on the face.",
+      "A person crouches down on a clean dark brown studio floor and looks up at the camera, arms resting on knees, with a relaxed smile, surrounded by a smooth neutral beige wall and warm low-key lighting.",
+      "A top-down aerial view of a person lying on a plain white studio floor with arms stretched overhead, the body centered and fully isolated, lit by a soft flat light with only a faint shadow contour."
+    ]
+  },
+  "pottedplant": {
+    "label": "pottedplant",
+    "prompts": [
+      "A close-up photo of a leafy green potted plant with a variety of foliage textures, sitting in a terracotta pot on a neutral gray studio backdrop, lit by soft diffused light with a gentle shadow underneath.",
+      "A tall potted plant with large fiddle-shaped leaves in a white ceramic pot, placed on a clean white concrete floor, illuminated by bright natural window light from the left, with subtle shadows and a plain white wall behind.",
+      "A blooming potted plant with delicate purple flowers in a clear glass pot, centered against a seamless beige studio background, with soft flash lighting and a slight reflection on the glossy floor.",
+      "A small potted plant with plump green succulent leaves in a light gray concrete planter, photographed from a slightly high angle, against a warm beige wall with soft overhead illumination.",
+      "A potted plant with long upright striped leaves in a black matte pot, standing on a plain wooden floor, lit by moody side lighting that casts a dramatic shadow, with a dark untextured wall in the background.",
+      "A lush, overgrown potted plant with feathery fern fronds in a rustic ceramic pot, placed on a neutral beige studio cove, with soft daylight from above and a subtle shadow beneath the pot.",
+      "A flowering potted plant with bright pink blooms in a white porcelain pot, set against a smooth pale blue seamless background, lit by a soft ring light, with clean and minimalist composition.",
+      "A potted plant with spiky green cactus in a small clay pot with exposed soil, placed on a warm gray floor, in direct sunlight that creates a clear shadow cast to the right, against a plain neutral wall.",
+      "A potted plant with glossy white peace lily flowers and dark green leaves in a green ceramic pot, resting on a clean matte floor, with gentle ambient lighting and a plain taupe background with soft vignette.",
+      "A miniature potted plant with a twisted trunk and dense small leaves in a shallow rectangular bonsai pot, placed on a dark slate surface, lit by a spotlight from above, with a faint reflection on the slate and a black background."
+    ]
+  },
+  "sheep": {
+    "label": "sheep",
+    "prompts": [
+      "A single adult sheep standing in three-quarter view on a smooth light gray studio floor, facing left, with thick creamy wool and a dark face, photographed under soft diffused daylight with a faint shadow beneath, against a clean plain pale gray backdrop.",
+      "A close-up photograph of one sheep's head and neck, centered against a plain matte white studio background, showing dense off-white wool, upright ears, amber eyes, and a slightly open mouth, lit by a single soft key light with gentle shadows.",
+      "A full-length side profile of one black-faced sheep standing on a seamless beige studio backdrop, its fleece slightly muddy and uneven, with one ear tag visible, captured in sharp focus with natural window light and a soft shadow on the floor.",
+      "One sheep lying down on a plain light brown studio floor in front of a neutral off-white wall, facing the camera with its front legs folded, woolly body filling the lower frame, photographed with warm side lighting and shallow depth of field.",
+      "A rear three-quarter view of a single sheep standing on a clean charcoal gray studio background, its long wool heavy and dingy, tail area visible, head turned slightly toward the camera, illuminated by cool overhead studio light with a clear cast shadow.",
+      "A photorealistic medium shot of one young sheep with a light brown fleece standing against a plain smooth pale blue-gray studio backdrop, head tilted upward, ears out, photographed from a low angle with bright even lighting and a soft shadow.",
+      "One sheep with shorn short wool walking across a plain white studio floor toward the left, showing a side angle with visible pink skin and loose wool patches, against a seamless pale gray background, lit by crisp daylight from a large softbox.",
+      "A close-up vertical photograph of a single sheep's face looking directly into the camera, with dark brown wool on the head and around the muzzle, against a plain dark taupe studio backdrop, using soft dramatic lighting that highlights the wool texture.",
+      "One adult horned sheep standing in a calm pose in the center of a minimalist studio set, its pale cream fleece brushed clean, facing the camera head-on, with curved horns visible on both sides, over a plain warm gray background and even natural-shadow lighting.",
+      "A high-angle photograph of a single sheep standing diagonally on a plain textured concrete studio floor, viewed from above, its woolly back broad and rectangular, against an empty matte white wall, with cool ambient light and a soft contact shadow."
+    ]
+  },
+  "sofa": {
+    "label": "sofa",
+    "prompts": [
+      "A modern gray fabric sofa photographed from a three-quarter front angle in a bright studio, centered against a seamless white backdrop, with soft natural shadow beneath the cushions and a subtle gradient on the wall behind, no other furniture or objects visible.",
+      "Close-up photograph of a dark brown leather sofa, one armrest and seat cushion filling the frame, illuminated by warm directional light against a plain charcoal studio wall, highlighting the leather texture and stitching, with a gentle shadow falling across the cushion, no other objects present.",
+      "A cream-colored linen sofa viewed directly from the front, perfectly centered in front of a smooth beige studio backdrop, evenly lit by diffused daylight, with slight fabric wrinkles and realistic padding, floor shadow softly visible below, no other furnishings in scene.",
+      "An L-shaped sectional sofa in olive green fabric photographed from a low side angle, isolated on a clean light gray studio floor with a plain matching wall, cool ambient lighting with crisp shadow under the chaise, emphasizing the curved backrest, no other objects included.",
+      "A spacious blue velvet sofa photographed from above at a 45-degree perspective, against a plain soft gray studio background, glossy fabric sheen and tufted backrest clearly visible, natural light and soft shadow, showing complete sofa silhouette, minimal blank space around.",
+      "A white fabric sofa photographed at an angle in a minimalist studio, placed on a pale concrete floor with a plain off-white wall, bright overcast-like lighting creating soft shadows, one side of backrest partially visible, no pillows or accessories, no other objects.",
+      "A mustard yellow corduroy sofa shot from the side, showing two seat cushions and the armrest, against a plain dusty pink studio backdrop, warm directional lighting with visible texture stripes and slight wear on the cushion edge, floor shadow grounding it, no other items.",
+      "A compact beige sofa with exposed wooden legs, photographed from a rear three-quarter angle in a neutral studio, clean light brown wall, soft shadow beneath, subtle highlight on upholstery, showing the back and side of the sofa, no other furniture.",
+      "A dark gray fabric sofa with tufted back and rolled arms, photographed head-on in a spacious white photo studio with polished light gray floor, high-key lighting, gentle reflection on the floor, crisp details, no decorative objects or people in frame.",
+      "A petal pink velvet sofa with a curved silhouette, photographed from a three-quarter back view against a plain light neutral backdrop, soft daylight modeling the fabric curves, realistic depth with a soft shadow underneath, no other objects visible."
+    ]
+  },
+  "train": {
+    "label": "train",
+    "prompts": [
+      "A complete modern electric passenger train with a white and red streamlined body, photographed from a low front three-quarter view, standing on polished steel rails in a bright studio with a seamless light gray cyclorama background, soft diffused key light, and a gentle shadow beneath the undercarriage.",
+      "A vintage steam locomotive with a black boiler, copper and brass accents, and red driving wheels, pulling a matching tender, viewed from the left side on level tracks against a plain cream-colored studio wall, warm tungsten lighting creating a soft gradient, with slight steam haze around the wheels without obscuring the train.",
+      "A dark green and yellow diesel freight locomotive hauling two open hopper cars, captured from a rear three-quarter angle on a straight railway in a large minimal studio space with a smooth concrete floor and a neutral beige background, cool daylight from above, showing dusty surface textures and painted metal panels.",
+      "A close-up front view of a steel-blue passenger train locomotive with a large round headlamp and glossy paint, the camera at a slight angle, placed on a short rail segment in a studio with a plain matte dark-gray backdrop, a single spotlight from the upper right highlighting the contours and a soft reflection on the dark floor.",
+      "An entire three-car suburban electric multiple-unit train in gray and burgundy livery, seen directly from the side and facing right, parked on rails over a seamless white cyclorama floor, even overhead light, no shadows except a slight contact shadow, crisp details of windows and doors.",
+      "A top-down high-angle view of a single streamlined high-speed train with a long pointed nose, silver-blue body and an orange stripe, stopping on a straight track aligned diagonally across a smooth black studio floor, illuminated by a cool rim light from the left, the plain dark background keeping the train fully emphasized.",
+      "A low-angle front view of a modern bullet train with a rounded nose, glossy yellow and white paint, positioned on a flat rail track in a minimalist studio with a plain pale blue background, bright front lighting produced by softboxes, with depth-of-field blurring the distant background into a smooth texture.",
+      "A nighttime studio photograph of a freight train locomotive in dark navy and orange, one headlight switched on casting a warm beam forward, standing on rails over a subtly wet black concrete floor, the background a plain dark charcoal wall, with the headlight creating a soft glow and natural reflections on the floor.",
+      "A full side profile of an old-fashioned green passenger train with a rounded clerestory roof and rectangular windows, consisting of a locomotive and one coach, positioned on a straight track over a smooth gray podium, set in a minimal white room with daylight entering from above, leaving soft shadows on the floor.",
+      "A three-quarter front view of a small yellow diesel shunter locomotive with a short hood and black buffer beams, parked on rails in a museum-like studio with a plain warm gray wall, a single overhead spotlight, and a textured concrete floor, emphasizing the rivets and slightly faded paint."
+    ]
+  },
+  "tvmonitor": {
+    "label": "tvmonitor",
+    "prompts": [
+      "A modern flat-screen tvmonitor mounted on a plain light-gray wall, screen off with subtle window reflections, photographed straight-on from a slight low angle with soft natural lighting and a gentle shadow on the wall.",
+      "An old CRT tvmonitor with a beige plastic casing and a deep slightly curved glass screen, sitting on a neutral beige studio floor, centered composition, warm tungsten overhead lighting, and a faint reflection across the glass.",
+      "A close-up of a large curved-screen tvmonitor from a three-quarter front angle, black screen showing a soft glare, matte black bezel with a small red standby light, against a plain dark gray studio background with dramatic side lighting.",
+      "A wall-mounted tvmonitor viewed from an extreme left angle, very thin profile, silver metal frame, dark screen reflecting a soft bright highlight, clean white seamless studio backdrop, and a shallow depth of field.",
+      "A vintage wooden-cabinet tvmonitor with a small square CRT screen, captured from a high angle, earthy brown neutral background, diffused overcast daylight, and subtle wood grain texture visible on the cabinet.",
+      "A slim OLED tvmonitor displaying a completely black screen, mounted on a plain concrete-textured wall, straight-on composition with soft even lighting and a faint shadow beneath the display.",
+      "A tvmonitor with a barely visible screen reflection, placed in a dim room with a plain dark wall, viewed from a high downward angle with a slight motion blur from a gentle camera pan.",
+      "A compact portable tvmonitor with a small built-in stand, resting on a plain off-white surface in front of a pale blue wall, angled to the right, bright daylight, and a small visible scratch on the plastic bezel.",
+      "An ultra-wide tvmonitor with a thick black bezel, photographed from a very low angle, plain warm gray studio background, soft diffused lighting, and fine dust particles visible along the top edge.",
+      "A rear view of a flat-screen tvmonitor with a thin metal stand, protruding connection panel and textured black back shell, set against a plain light gray studio wall with gentle shadows from the side."
+    ]
+  }
+}

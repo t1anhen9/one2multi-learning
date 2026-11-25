@@ -1,0 +1,1202 @@
+{
+  "person": {
+    "label": "person",
+    "prompts": [
+      "A person walking across a vast empty desert dune, viewed from a low angle, harsh noon sunlight, long shadow across rippled sand, clear blue sky with a few thin clouds, no other objects or people.",
+      "A person jogging along the edge of a wide empty beach, gentle waves washing onto wet sand, overcast sky, ocean water and foamy shoreline filling the background, captured with slight motion blur on the legs.",
+      "A person standing alone on an empty asphalt road stretching toward a foggy horizon, misty gray atmosphere, wet road surface reflecting the diffused light, soft dark silhouettes of distant terrain, no vehicles or signs.",
+      "A person sitting on a large flat rock in a snowy field, wearing a thick winter coat and knitted beanie, small snowflakes falling, rolling white snow-covered ground and pale twilight sky behind, soft blue tones.",
+      "A person climbing a steep rocky hillside, viewed from below against a bright blue sky, dried grass and loose stones on the slope, warm golden hour sunlight casting long shadows, dust in the air.",
+      "A person walking through a field of tall wild grass, the grass waist-high and blowing in the wind, bright midday sun overhead, a narrow dirt path leading forward, the background a dense blur of green and yellow vegetation textures.",
+      "A person crossing a shallow clear stream barefoot, carrying shoes in one hand, rippling water around the ankles, the background a soft bokeh of lush green foliage and dappled sunlight, no distinct objects.",
+      "A person standing on a rocky cliff edge overlooking a vast canyon, wind blowing their hair, dramatic layered orange and brown rock formations and a wide sky with towering cumulus clouds, the person seen from behind.",
+      "A person crouching down on an empty concrete sidewalk beside a plain gray wall, tying their shoelace, warm late-afternoon light casting diagonal shadows, the background a clean empty street with no vehicles or pedestrians.",
+      "A person walking along a muddy path through open grassland in light rain, wearing a hooded raincoat, rain streaks visible in the damp air, puddles on the ground reflecting the overcast sky, blurred grassy field extending to the horizon."
+    ]
+  },
+  "bicycle": {
+    "label": "bicycle",
+    "prompts": [
+      "A vintage steel bicycle with a brown leather saddle and chrome handlebars stands upright on a cobblestone alley, its front wheel slightly turned, with weathered brick walls and soft morning fog filling the background.",
+      "A bright red mountain bicycle is propped on its kickstand on a dry dirt trail, surrounded by sparse wild grass and blurred rocky hills under an overcast sky.",
+      "A blue commuter bicycle with a rear rack lies on its side on a smooth asphalt path beside a calm lake, with reeds and distant treetops faintly visible in the haze.",
+      "A silver folding bicycle leans against a plain concrete wall in a narrow empty alley, with a strip of bright blue sky visible high above and sharp diagonal sunlight raking across the ground.",
+      "A matte black road bicycle is photographed from a low front three-quarter angle on a wet asphalt road, with puddles reflecting the gray sky and blurred green hedges lining the edge of the frame.",
+      "A yellow children's bicycle with training wheels stands in the middle of a sandy beach, with gentle waves and smooth sand stretching toward a hazy horizon under golden-hour sunlight.",
+      "A rugged fat-tire bicycle is parked in fresh snow beside a snow-covered log, with bare tree branches and soft white hills in the background under overcast winter light.",
+      "An orange commuter bicycle is chained to a metal fence in front of a textured plaster wall; a soft out-of-focus park with lawn and distant trees fills the background.",
+      "A fixed-gear bicycle with a minimalist frame is photographed from directly above on a cracked concrete plaza, casting a long shadow in late-afternoon sunlight, with only the grainy pavement and scattered dry leaves visible around it.",
+      "A bamboo-framed bicycle leans beside a mossy stone wall on a narrow countryside lane, with a dirt path, wildflowers, and softly blurred rolling hills fading into morning mist."
+    ]
+  },
+  "car": {
+    "label": "car",
+    "prompts": [
+      "A lone red sedan parked on a curving asphalt road stretching through a barren desert landscape, with distant flat-topped mesas and a glowing orange sunset sky, seen from a high aerial viewpoint.",
+      "A low-angle front three-quarter view of a silver hatchback car splashing through a flooded gravel road, sending up white water spray, beneath an overcast sky with blurred dense green foliage in the background, and no occupants visible in the car.",
+      "A side profile of a white SUV car driving along an empty two-lane snowy highway, thick snow falling heavily, snowdrifts covering the roadside, a pale winter sky, and the car's headlights glowing.",
+      "A rear view of a blue station wagon car parked on a concrete driveway in front of a plain white garage door and pale stucco wall, soft afternoon light, with the tailgate closed and no other objects in the scene.",
+      "An overhead view of a yellow compact car parked on a patch of bare dirt surrounded by dry autumn grass and scattered fallen leaves, a narrow dirt trail leading away, warm golden-hour sunlight casting long shadows.",
+      "A black convertible sports car with its top down and empty seats cruising along a winding coastal cliff road, the deep blue ocean stretching to the horizon under a bright midday sun, and the car's wheels slightly blurred from motion.",
+      "A straight-on front view of a mint-green vintage sedan car parked on a wet cobblestone plaza, its chrome grille reflecting soft overcast daylight, rain puddles mirroring the car, and a moss-covered stone wall with ivy in the background.",
+      "A night scene of a dark gray sedan car parked on a wet empty industrial lot, illuminated by a single dim overhead lamp, the asphalt reflecting the car's body lights, and blurred dark concrete buildings in the background.",
+      "A three-quarter action view of a mud-splattered compact car struggling up a steep rocky desert trail, dust and small stones flying from the spinning rear wheels, tall red canyon walls on both sides, intense sunlight, and the car's windows caked with mud.",
+      "A pastel lavender retro car parked among blooming wildflowers in a meadow, seen from a three-quarter angle, with soft morning sunlight, dew on the grass, distant rolling hills under a clear sky, and the car's windows reflecting the sky with no occupants."
+    ]
+  },
+  "motorcycle": {
+    "label": "motorcycle",
+    "prompts": [
+      "A red sport motorcycle with glossy fairings is parked on the gravel shoulder of a winding mountain road, surrounded by layered green hills and scattered wildflowers in the foreground; the overcast sky and soft diffused light create even shadows on the curving asphalt.",
+      "A silver adventure motorcycle with panniers and knobby tires stands upright on its kickstand in the middle of a dry desert plain, with rippled sand dunes and a clear blue sky extending to the horizon; intense sunlight produces a sharp shadow beneath the machine.",
+      "A black cruiser motorcycle with a low seat and chrome exhaust pipes is parked on the cracked concrete apron in front of an abandoned barn with weathered wooden planks and a rusted corrugated metal roof; the late golden-hour light casts long shadows across the dry grass.",
+      "A yellow dual-sport motorcycle rests against a large mossy boulder at the edge of a misty pine forest, with dense tree trunks fading into fog and a soft, even morning light illuminating the motorcycle's rugged bodywork.",
+      "A white cafe racer motorcycle with a sculpted fuel tank and brown leather seat is parked on a cobblestone plaza beside a plain stone wall, with dappled sunlight filtering through overhead leaves onto the ground; the surrounding architecture is reduced to blurred neutral shapes.",
+      "A blue touring motorcycle with saddlebags and a tall windscreen is parked on a scenic coastal overlook, with a jagged cliff and calm ocean water stretching to the horizon under a bright midday sun; salt-sprayed asphalt and thin clouds add texture to the scene.",
+      "A matte green off-road motorcycle is parked on a sandy dune field with sparse dry grass, wind-rippled sand textures, and a pale warm sky; high-angle sunlight creates a crisp shadow on the slope beneath the motorcycle.",
+      "A dark red standard motorcycle is parked on a wet asphalt road in a light rain, with rippled puddles reflecting the overcast sky and a backdrop of blurred autumn trees in orange and brown; the scene has shallow depth-of-field, focusing on the motorcycle and its glossy paint.",
+      "A retro scrambler motorcycle with a round headlight and wire-spoke wheels is parked on a snow-covered gravel path beside a snow-dusted wooden fence, with soft falling snow and a low winter sun casting warm light through bare branches.",
+      "A glossy black sport-touring motorcycle is angled diagonally on a clean concrete rooftop parking area at dusk, with the city skyline blurred into calm bokeh lights in the background and fading blue sky; the motorcycle is fully visible under neutral ambient lighting."
+    ]
+  },
+  "airplane": {
+    "label": "airplane",
+    "prompts": [
+      "A silver commercial jet airliner with twin engines parked alone on a wet empty tarmac at dawn, side view, overcast sky, subtle reflections on the asphalt, no people or ground vehicles.",
+      "A small single-engine propeller airplane in mid-flight above a calm open ocean, underside three-quarter view, bright daylight, scattered cumulus clouds, deep blue water below, no other objects.",
+      "A white passenger airplane climbing steeply over a beige desert landscape, low-angle rear view, clear sunny sky, heat shimmer near the empty runway, no buildings or vehicles.",
+      "A vintage red and cream propeller airplane parked alone on a grassy airfield in light morning mist, front left view, soft sunlight, distant blurred trees as texture, no other objects.",
+      "A modern twin-engine airliner touching down on a snow-covered runway, three-quarter front view, overcast winter light, snowbanks and a low horizon, no vehicles or people.",
+      "A large gray military cargo airplane with four turboprop engines parked on a remote concrete apron at dusk, high side view, empty flat horizon, purple and orange sky, no personnel or equipment.",
+      "A floatplane with pontoons floating on a still mountain lake, side view, forested slopes and a clear sky in the background, reflection in the water, no boats or people.",
+      "A commercial airliner seen from above flying over a solid white cloud layer, top-down view, brilliant sunlight, long shadow of the airplane on the clouds, no other aircraft.",
+      "A sleek private business airplane parked alone on an isolated tarmac at night, illuminated by floodlights, dark sky, wet glistening ground, side view, no people or support vehicles.",
+      "A white airliner in level flight against a clear deep-blue sky, side view with wing and engines visible, bright midday sunlight, thin cirrus streaks, no other aircraft or birds."
+    ]
+  },
+  "bus": {
+    "label": "bus",
+    "prompts": [
+      "A bright red double-decker bus with the number 42 on its front parked on a wide city boulevard, with tall glass office buildings, clear blue sky, and sunlight casting strong shadows on the asphalt, no other traffic, photographed from a low front-side angle.",
+      "A white coach bus driving along a straight empty highway through golden grassy hills and distant rocky mountains, late afternoon sunlight with long shadows, the bus is seen from a distant side view, smooth road surface with lane markings.",
+      "A green city bus standing at a curb on a rainy downtown street, wet asphalt with reflections of the bus's body and the gray sky, blurred brick walls and a sidewalk in the background, water droplets on the bus surface, close-up three-quarter front view.",
+      "A navy blue intercity bus parked on a gravel road at dawn, a fog-covered field stretching behind it, misty trees in the distance, dew on the bus windows, wide-angle front view, the bus body shows subtle dirt streaks.",
+      "A silver luxury bus on a winding mountain road, with dense pine forest on both sides and a snowy peak in the background, overcast sky with soft diffused light, the bus is driving away from the camera, showing its rear and exhaust.",
+      "A lone bus stopped in the middle of a dry desert highway, surrounded by sand dunes and sparse cacti, harsh midday sun with high contrast, heat haze rising from the road surface, side profile view of the bus.",
+      "A modern electric bus with blue and white stripes at an empty terminal station, a large glass canopy overhead, polished concrete floor reflecting the bus, evening blue hour with illuminated station lights, front view with a slight tilt.",
+      "A battered old bus with faded orange paint on a narrow lane between old residential buildings, a brick wall covered with ivy on one side, dappled sunlight falling through tree leaves, close-up rear view with a spare tire mounted on the back.",
+      "A long articulated bus in a torrential downpour on a city highway, water spray from the wheels, the road is flooded, surrounding buildings are blurred wet smudges, the bus's headlights are on, front three-quarter view with raindrop streaks.",
+      "A pastel blue vintage bus parked in front of a large concrete wall covered with subtropical vegetation, bright sunny day, palm leaves casting shadows on the bus, viewed from a slightly elevated angle showing the roof and hood."
+    ]
+  },
+  "train": {
+    "label": "train",
+    "prompts": [
+      "A modern electric passenger train glides along a rain-soaked railway track through open green countryside under a dramatic overcast sky, with rolling hills and wet grass filling the foreground, viewed from a low front-three-quarter angle at moderate distance.",
+      "A vintage steam locomotive hauling a short freight consist curves through a mountain pass at golden hour, with thick pine forest, rocky slopes, and warm sunlight streaming through steam, captured from a distant side view with the entire train visible.",
+      "A high-speed bullet train speeds across a long concrete viaduct over a wide shallow river in misty morning light, with calm water reflecting the train and low fog drifting over surrounding farmland, slightly blurred by its velocity.",
+      "A heavy freight train with a weathered green locomotive and dark tanker wagons climbs through arid desert terrain at midday, with sparse dry shrubs, reddish rock outcrops, and a hazy blue sky, photographed from a high vantage point.",
+      "A diesel freight train with a single locomotive pulling a line of intermodal railcars crosses a flat snowy plain during a light snowfall, with deep snow on the ground, bare birch trees, and soft diffused daylight, seen from a direct side view at close range.",
+      "A single red commuter train stops on tracks surrounded by dense fog in a rural valley at dawn, with dark silhouettes of trees, wet gravel, and mist curling around the wheels, photographed from a front view at close distance.",
+      "An old-fashioned steam train with a rounded black boiler and brass fittings chugs along a coastal track beside a calm turquoise sea, with rocky shoreline, seaside grasses, and a clear late-afternoon sky, captured from a three-quarter rear view.",
+      "A weathered freight train waits on a gravel siding in a rural yard at sunset, surrounded by tall dry grass, old wooden utility poles, and a dramatic orange sky, with a telephoto compressed perspective focusing on the locomotive's front face.",
+      "A modern regional passenger train rounds a bend in a shallow river valley during summer, with wildflowers, boulders, and lush green slopes in the foreground and bright midday sunshine, viewed from a high angle across the tracks.",
+      "A powerful electric locomotive pulling silver passenger carriages passes through a narrow rock cut in mountain foothills in overcast rainy weather, with wet dark rock walls, tall grass, and puddles reflecting the train's lights, photographed from a front-side angle at medium distance."
+    ]
+  },
+  "truck": {
+    "label": "truck",
+    "prompts": [
+      "A weathered red flatbed truck parked on a gravel lot beside an open field, viewed from a three-quarter front angle under overcast skies, with dry grass and a distant tree line in the background.",
+      "A white cargo truck driving along a two-lane asphalt road through a desert landscape, shot from a low side angle at sunset, with long shadows, sand dunes, sparse bushes, and an empty horizon.",
+      "An old green dump truck with a raised bed sitting in a rocky quarry, viewed from behind, with layered rock walls, loose stones, dust haze, and bright midday sunlight.",
+      "A blue box truck parked in front of a plain concrete warehouse wall in a rainy industrial district, photographed from a high angle looking down, with wet pavement reflections and overcast light.",
+      "A silver pickup truck crossing a shallow flooded dirt road in a snowy mountain valley, front three-quarter view, with snow-covered rocks, bare trees, and foggy mountains in the background.",
+      "A dark-colored tractor-trailer truck parked on an empty paved lot under a clear night sky, viewed from a low front angle, with moonlight outlining the trailer and open fields fading into darkness.",
+      "A faded orange cement mixer truck turning on a dirt track beside a grassy hillside, rear-side view, with dust kicked up from the wheels, warm late afternoon light, and wildflowers blurring in the foreground.",
+      "A yellow tow truck parked alongside a rural road with its boom arm raised, front side view, cloudy daylight, open fields, and a distant forest.",
+      "A black military-style truck driving through a muddy trail in dense fog, rear three-quarter view, with rain droplets on the cargo cover, pine trees as dark silhouettes, and wet earth.",
+      "A white refrigerated truck reversing into an open loading bay of a distribution center, rear view, in the late morning, with a clean concrete apron, corrugated metal wall, and blue sky with scattered clouds."
+    ]
+  },
+  "boat": {
+    "label": "boat",
+    "prompts": [
+      "A photorealistic photograph of an unoccupied wooden rowboat floating alone on a glassy mountain lake at dawn, its soft reflection stretching across the calm water, with misty forested slopes and pale orange clouds in the background.",
+      "A bright midday photograph of a single white motorboat drifting on a deep blue open ocean under a clear sunny sky, its hull gently rising on low swells, with only a few high cumulus clouds near the horizon.",
+      "A moody telephoto photograph of a lone sailboat with one white sail heeling on a windswept dark sea under heavy gray clouds, rain sweeping across the distance, and an empty deck with no people visible.",
+      "An overcast photograph of an old red fishing boat resting on wet sand at low tide in a remote coastal inlet, surrounded by smooth pebbles, strands of seaweed, and dark steep cliffs in the background.",
+      "A soft afternoon photograph of an empty narrowboat with a dark green hull and colorful painted trim floating on a calm English canal, framed by grassy banks and overhanging willow branches.",
+      "A dusk photograph of a single blue fishing boat tied to a weathered wooden pier in a quiet harbor, with still water reflecting a violet sky, blurred shore lights glowing faintly in the distance, and no other vessels docked nearby.",
+      "A close-up photograph of an inflatable boat floating alone in a shallow mangrove lagoon, its reflection rippling over tea-colored water, with tangled green mangrove roots and leaves surrounding it in soft dappled sunlight.",
+      "A clear morning photograph of a white sailboat anchored in a secluded rocky cove, with turquoise water in the foreground, rounded granite boulders covered by sparse green scrub on the shore, and gentle mist over the sea.",
+      "A golden-hour photograph of a classic wooden motorboat drifting on a wide river, with warm light glinting on the rippled surface and low grassy banks dotted with wildflowers stretching toward a pink sunset sky.",
+      "A crisp winter photograph of a bright orange kayak, a small one-person boat, floating alone on a glassy alpine lake, with snow-dusted mountain peaks and dark pine forest reflections in the background under cold blue daylight."
+    ]
+  },
+  "traffic light": {
+    "label": "traffic light",
+    "prompts": [
+      "A close-up photograph of a single traffic light mounted on a black metal pole, the dark housing with three round lenses in red, yellow, and green, the red lamp glowing brightly, set against a clear blue sky with thin wispy clouds and a blurred low-rise city skyline in the far distance.",
+      "At night, a lone traffic light hangs above an empty wet asphalt road, its green lamp casting a vivid reflected glow on the rain-slicked surface, with raindrops and out-of-focus dark tree silhouettes surrounding the illuminated signal.",
+      "A vertical traffic light attached to a weather-beaten metal post beside a snow-covered country road, the red lamp lit under falling snow, white fields and distant pine trees forming a quiet winter background.",
+      "A side-angle view of a solar-powered traffic light with a yellow housing standing next to an empty desert highway, its yellow lamp turned on, surrounded by dry rocks, scattered shrubs, and dusty terrain under harsh midday sunlight.",
+      "Looking up from the edge of an empty highway, a horizontal traffic light with three large lenses is suspended on a steel gantry, the red light illuminated, under a flat gray overcast sky.",
+      "A traffic light glowing green in the foreground is seen from a low angle against a bright orange sunset, the dark pole and overhead cables forming strong silhouettes, with a grassy roadside and a mountain ridge far behind.",
+      "On a misty European city corner, a traffic light with a worn dark-green housing stands on a short pole, its amber lamp glowing, with wet cobblestone pavement and a blurred cream-colored building facade in the background.",
+      "A traffic light partially emerges from dense fog, suspended on a cable above a deserted suburban street, the red lamp diffused through the mist, with blurred house fronts and bare tree branches in the background.",
+      "A single traffic light is photographed from the side on a tall gray concrete pole next to a plain sidewalk and a trimmed hedge, the dark housing with no one around, all three lenses visible but unlit, in bright but hazy morning light.",
+      "At a coastal road intersection overlooking a sandy beach, a white-pole traffic light with a red lamp glows in bright tropical sunshine, the asphalt pavement empty and lined with tall grass and palm-like vegetation in the background, with ocean and sky behind."
+    ]
+  },
+  "fire hydrant": {
+    "label": "fire hydrant",
+    "prompts": [
+      "A glossy red cast-iron fire hydrant stands alone on a clean concrete sidewalk in front of a plain beige wall, photographed close-up at eye level in bright midday sunlight with crisp shadows.",
+      "A weathered yellow fire hydrant sits at the edge of a residential lawn, its base partially surrounded by overgrown grass, with a soft-focus green hedge and an overcast grey sky behind it.",
+      "An old silver-painted fire hydrant with rust spots stands alone on a wide cobblestone plaza, wet cobblestones reflecting dull overcast light, captured from a low angle with an out-of-focus brick facade in the background.",
+      "A classic red fire hydrant stands next to a shallow puddle on a dark wet asphalt surface at night in the rain, with soft glowing city light reflections and blurred dark surroundings.",
+      "A green fire hydrant with a light snow cap stands beside a shovelled sidewalk, surrounded by deep fresh snow, under soft winter morning light, with blurred bare tree branch textures overhead.",
+      "A bright red fire hydrant is photographed from a very low angle against a blue sky with wispy clouds, standing at the edge of a lush green park lawn with foreground grass softly blurred.",
+      "An orange fire hydrant with worn paint stands on a dry dirt path at dusk, warm low sunlight raking across its textured metal surface, with a blurred field of dry grass behind it.",
+      "A blue fire hydrant with chipped paint stands against a weathered red brick wall on a narrow concrete alley floor, lit from one side by bright sunlight, with a few weeds growing through a crack near its base.",
+      "A yellow fire hydrant stands in the middle of a wide empty gravel lot surrounded by small stones and a few dandelions, seen from a three-quarter high angle with a hazy line of distant trees under bright overcast light.",
+      "A red fire hydrant beside a concrete curb on a wet residential street during light drizzle is captured with shallow depth of field, the hydrant sharp while background foliage is softly blurred."
+    ]
+  },
+  "stop sign": {
+    "label": "stop sign",
+    "prompts": [
+      "A red octagonal stop sign mounted on a metal pole at a quiet residential intersection, seen from a slight distance with a suburban street and neat green lawns, on a clear sunny afternoon with long shadows.",
+      "Close-up of a weathered red stop sign with chipped paint standing beside a gravel road in a rural area, a misty mountain range and overcast sky in the background, with small wildflowers in the foreground.",
+      "A stop sign partially obscured by overhanging branches of a tree, located on a narrow asphalt road in a foggy forested area, the pale morning light creating soft shadows on the pavement.",
+      "An urban stop sign at a downtown intersection with brick buildings, a cobblestone crosswalk, and a cloudy sky, captured from a low angle looking upward, with a slight motion blur from wind.",
+      "A snow-covered stop sign beside a country road after a winter storm, with deep snow drifts and bare trees under a bright blue sky, the red sign contrasting with the white landscape.",
+      "A backlit stop sign silhouetted against a vibrant sunset sky, located on a rural roadside with dry golden grass and a wooden fence in the background, the sign's surface catching warm light.",
+      "A tilted stop sign on a leaning post at a dirt road junction in a desert landscape, with red rock formations and a clear sky, the sign dusty and sun-bleached.",
+      "A close-up of a stop sign with a darkened, rainy asphalt background, raindrops on the sign surface, an overcast sky and blurred trees in the distance, the red paint glistening.",
+      "A stop sign at the edge of a pedestrian crosswalk in a small suburban area, with a sidewalk and flower bed in foreground, soft morning light, shallow depth of field focusing on the sign.",
+      "An old, faded stop sign with peeling paint near a farm field, with a gravel shoulder and a harvest field with hay bales in the background, shot during golden hour."
+    ]
+  },
+  "parking meter": {
+    "label": "parking meter",
+    "prompts": [
+      "A single parking meter stands on a sunlit concrete sidewalk beside an empty residential road, with a pale red brick wall behind it and soft tree shadows across the pavement, no people, vehicles, or other street furniture in the frame.",
+      "Close-up photograph of a weathered green parking meter with a scratched coin slot and faded white lettering, mounted on a metal post at the edge of a quiet curb, shot at dusk with blurred hedges and a violet sky in the background.",
+      "Low-angle shot of a bright red parking meter against a clear blue sky, standing alone on a deserted coastal walkway with a rough concrete barrier and a distant blurred shoreline behind it.",
+      "An overcast morning view of a silver parking meter on a downtown sidewalk, with a wet asphalt road extending into the background and a blurred glass office building facade rising above, empty of traffic and pedestrians.",
+      "A rain-soaked parking meter at night, illuminated by a warm overhead glow, with water droplets on its metal body and colorful blurred bokeh from shop windows along an empty avenue behind it.",
+      "Side-angle photograph of a heavily dented parking meter covered in peeling graffiti paint, standing on a patch of cracked concrete in a narrow alley with exposed brick walls and a small puddle reflecting the meter.",
+      "High-angle photograph looking down at a black parking meter beside a snow-covered curb on a residential sidewalk, with footprints in the fresh snow and bare tree branches overhead, no vehicles or pedestrians.",
+      "A modern black and orange parking meter with a small digital screen, photographed at eye level on a cobblestone plaza in soft morning light, with blurred park trees and a stone fountain in the background.",
+      "Backlit silhouette of a single parking meter at golden hour on an empty beachfront promenade, with the sun glaring low behind it and long shadows stretching across weathered paving stones toward the ocean.",
+      "Wide shot of a single parking meter standing at the edge of an empty roadside dirt pullout, with tall dry grass, rolling hills, and a partly cloudy sky in the background, photographed in hazy midday light."
+    ]
+  },
+  "bench": {
+    "label": "bench",
+    "prompts": [
+      "A weathered wooden park bench stands alone in a sunny meadow, its paint peeling and slats slightly warped, photographed from a low angle with tall grass and yellow wildflowers in the foreground and a clear blue sky with scattered white clouds overhead.",
+      "An ornate cast-iron bench is set on a cobblestone courtyard in an old European city, ivy climbing a rough stone wall directly behind it, captured in soft overcast morning light with gentle dew glistening on the dark metal.",
+      "A sleek modern concrete bench sits in the center of a minimalist urban plaza, surrounded by geometric paving stones and a large bare wall, photographed in the late afternoon with long dramatic shadows stretching across the ground.",
+      "A rustic wooden bench is placed on a quiet sandy beach facing the ocean, smooth waves gently rolling in the near distance, illuminated by warm golden-hour sunlight that casts a soft glow over the weathered timber.",
+      "A moss-covered stone bench sits partially shaded in a misty forest, surrounded by tall ferns and ancient trees, with fine rain droplets visible in the air and diffused green light filtering through the canopy.",
+      "A classic slatted park bench rests on a lawn covered with fallen autumn leaves, framed by blurred hedges and a single bare tree in the background, bathed in warm afternoon sunlight with crisp, natural shadows.",
+      "A white wooden bench stands alone on a snow-covered field, thick snow accumulating on its seat and armrests, with gentle snowfall and a moody overcast winter sky, while bare tree branches create subtle texture in the distant haze.",
+      "A curved metal bench is positioned on a grassy hilltop overlooking a series of rolling hills and a winding dirt path, captured in bright daylight with a deep blue sky and wispy cirrus clouds far above.",
+      "An intricately carved stone bench is placed in a colorful botanical garden, surrounded by vibrant flower beds and lush green foliage, with a softly blurred greenhouse roof in the background and warm sunlight highlighting the bench's engravings.",
+      "A simple steel-framed bench with wooden slats sits beside a calm inland lake, a thick bed of reeds and cattails along the shore, and the tranquil water reflecting the pinkish-purple colors of twilight, with the last glimmer of daylight fading in the sky."
+    ]
+  },
+  "bird": {
+    "label": "bird",
+    "prompts": [
+      "A single male northern cardinal bird perches on a moss-covered oak branch, seen from a low angle against a soft-focus background of sunlit green foliage in early morning golden light, its vivid red plumage sharply detailed and rendered as a natural photograph.",
+      "A single seagull bird glides low over choppy seawater with its wings spread wide, photographed from a sandy beach with blurred waves and an overcast sky behind it, gray-white feathers showing slight motion blur on the wing tips in a windy coastal atmosphere.",
+      "A single robin bird stands on a patch of frost-covered grass in a snowy meadow, puffed up against the cold, with soft overcast light, bare birch trees and pale snow-covered hills in the background, captured in muted winter colors with photorealistic wildlife detail.",
+      "A single hummingbird bird hovers beside a cluster of pink wildflowers, its wings blurred in rapid motion, isolated against a deep green woodland background in bright midday sunlight, with iridescent green and ruby feathers captured from a close telephoto angle in a sharp photograph.",
+      "A single white egret bird wades in shallow wetland water, reflected in the calm surface, with tall reeds and soft morning mist in the background, gentle sidelight outlining its long neck, and no other creatures present in this natural wildlife photograph.",
+      "A single eagle bird rests on a rugged rocky cliff edge, seen from behind at a three-quarter angle with wings slightly open, against a vast open blue sky and distant mountain ridges under harsh midday sun, detailed dark brown feathers and rocky textures creating an environmental photo.",
+      "A single blue jay bird forages on a sunlit forest floor covered with fallen autumn leaves, surrounded by a leafy background with patches of bare soil and tree trunks, warm afternoon light, blue and white plumage visible in side view with one clear bird in focus and photorealistic texture.",
+      "A single penguin bird stands on a smooth ice floe surrounded by cracked white ice and cold dark water, seen from a low angle in soft polar light, glossy black-and-white feathers and a subtle snow flurry in the air over a minimal arctic background, in a photorealistic wildlife shot.",
+      "A single duck bird swims in a quiet pond, creating gentle ripples, with blurred weeping willow reflections and green bank vegetation in the background, late afternoon golden hour, head slightly turned, water droplets on its feathers, captured as a natural photograph.",
+      "A single owl bird perches on a weathered wooden post in a grassy field at twilight, wings folded, large amber eyes facing the camera, smooth cloudy sky with pink and purple streaks behind it, cool blue ambient light, sharp feathers and soft background separation in a photorealistic photo."
+    ]
+  },
+  "cat": {
+    "label": "cat",
+    "prompts": [
+      "A close-up photo of a ginger tabby cat lying on warm gravel in a quiet backyard at sunset, its fur glowing in golden light, with a softly blurred wooden fence and leafy shrubs behind it.",
+      "A black cat with yellow eyes walking along a sunlit whitewashed stone wall overlooking a bright blue sea, with a clear sky above and the cat in sharp focus against the empty water surface.",
+      "A medium shot of a gray-and-white cat crouched low in tall meadow grass at dawn, with thick morning mist, a soft tree line at the far edge, and dew-covered blades in the foreground.",
+      "A full-body photo of a shorthaired brown cat sitting on wet cobblestones in a narrow alley during light rain, dark overcast sky, reflective stone texture, and a blurred ivy-covered brick wall behind.",
+      "A white fluffy cat curled up on a weathered wooden deck in a snowy backyard, soft blue winter light, with snow-covered ground and bare branches filling the background.",
+      "A calico cat sitting in a shaft of soft window light on a plain wooden sill indoors, the blurred empty wall behind covered by a thin white curtain, with dust motes visible in the air.",
+      "An action shot of a lean orange cat leaping over warm sand on a wide empty beach, ears flattened, with low-angle framing, bright midday sun, blue water and soft foam as the only background elements.",
+      "A desert scene of a sandy-brown cat slinking between rust-colored rocks under harsh noon sunlight, with rippling heat haze, dry cracked earth, and pale sandstone formations in the background.",
+      "A cat with a silvery tabby coat lying on a moss-covered boulder in a dim forest clearing, surrounded by dense ferns and fallen leaves, with scattered patches of green light filtering through the canopy.",
+      "A high-angle photo of a dark chocolate-colored cat crouched on an old wooden plank bridge crossing a narrow stream, with a matte gray sky and dense green foliage on both banks, the cat seen from above."
+    ]
+  },
+  "dog": {
+    "label": "dog",
+    "prompts": [
+      "A single golden retriever sits on a sunlit grassy hill, its ears perked and head turned toward the camera, with a wide blue sky and scattered white clouds behind it in bright natural daylight.",
+      "A single brown short-haired dog runs across a sandy beach beside calm turquoise ocean water, with gentle waves washing over the sand and soft overcast light extending to the horizon.",
+      "A single black-and-white border collie stands alert in a snowy meadow under falling snow, with bare tree branches and rolling white hills in the background in cold, soft light.",
+      "A single shaggy herding dog lies on a dirt path at the edge of a dense green forest, surrounded by ferns and moss-covered ground, with dappled sunlight filtering through the canopy.",
+      "A single greyhound walks down an empty narrow alley between old brick walls, with wet pavement reflecting the overcast sky, the dog seen from a low angle in mid-stride.",
+      "A single small terrier stands in a field of purple wildflowers at golden hour, with the sun low on the horizon casting long shadows and soft glowing light on its fur.",
+      "A single husky sits on a large flat rock beside a misty mountain lake at dawn, with a smooth water surface and fog rolling over the shoreline in moody blue tones.",
+      "A single Labrador retriever walks through an autumn forest path covered with fallen leaves, its nose low to the ground, with tall tree trunks and warm orange sunlight streaming through the mist.",
+      "A single white fluffy dog leaps over a shallow puddle in a rural gravel yard, with a wooden plank fence and green pasture in the background, captured mid-air in bright sunny light.",
+      "A single brindle dog’s head and shoulders emerge from tall green grass, with a blurred hillside under an overcast sky in the background, showing natural textures and even lighting."
+    ]
+  },
+  "horse": {
+    "label": "horse",
+    "prompts": [
+      "A chestnut horse standing in a sunlit grassy meadow with rolling hills and a clear blue sky in the background, captured from a medium distance, side profile, ears forward.",
+      "A black horse grazing on dry golden grass in a vast savanna-like plain at sunset, with warm orange light and a few acacia trees in the blurred background, wide shot.",
+      "A white horse trotting along a sandy beach with gentle waves of blue water in the background and overcast sky, seen from a three-quarter front angle, water and sand textures.",
+      "A brown horse standing on a rocky mountain trail with snow-capped peaks and a clear morning sky in the distance, low-angle view, the horse's mane blowing in the wind.",
+      "A gray horse running freely through a shallow river in a forest clearing, splashing water, with blurred green trees and misty atmosphere, captured from a side view.",
+      "A bay horse resting in a snowy field with falling snowflakes and a white snow-covered landscape, with pine trees softly blurred in the background, close-up of the horse's head and neck.",
+      "A dappled horse walking on a dirt path through an autumn forest with colorful orange and yellow leaves on the ground and a canopy of branches overhead, warm sunlight filtering through, rear three-quarter view.",
+      "A palomino horse standing on a grassy hilltop under a dramatic cloudy sky at twilight, with a distant river valley and soft pink and purple hues, silhouette-like but still visible.",
+      "A dark brown horse lying down in a dry dirt corral with a wooden fence and a rustic barn in the out-of-focus background, noon sun, texture of dust and straw, side view.",
+      "A buckskin horse drinking from a natural spring in a desert landscape with sandstone rocks and sparse brush, midday harsh sunlight, high angle view, clear detail of the horse."
+    ]
+  },
+  "sheep": {
+    "label": "sheep",
+    "prompts": [
+      "A single sheep with thick off-white wool stands in a rolling green meadow under a bright blue sky with scattered clouds, photographed from a low angle at a distance, late morning sunlight casting a soft shadow on the grass.",
+      "Close-up side profile of a sheep with dirty gray wool grazing on dry yellow grass in a wide pasture, golden hour sunlight warm, blurred distant hills and haze in the background, gentle wind ruffling its wool.",
+      "A black-faced sheep with a mud-stained fleece stands on a rocky hillside after rain, overcast sky, dark wet rocks and patches of green moss around, water droplets visible on its wool, photographed from a front three-quarter angle.",
+      "A sheep lies resting on a snow-dusted field in late afternoon, its white wool blending with snow patches, low sun casting long shadows, snowy mountain peaks in the far background, clear cold sky, shot with a telephoto lens.",
+      "A side view of a sheep walking along a dirt path through sparse shrubs in a warm arid valley, late afternoon sunlight, dust on its legs, slight motion blur in its hooves, soft focus on the ground and scattered pebbles.",
+      "A sheep stands in shallow water at the edge of a calm lake, drinking, its reflection visible on the water surface, reeds along the shoreline, soft morning fog, muted colors.",
+      "A sheep stands alone in the center of a green pasture, viewed from directly overhead, with its shadow visible beneath it and the textured meadow stretching in all directions.",
+      "A sheep stands in a field of tall dry grass that partially obscures its legs, front view, overcast skies, muted green-brown tones, visible matted wool texture, shallow depth of field.",
+      "A sheep seen from behind on a sandy riverbank turns its head slightly, smooth stones and shallow water reflecting the late-day sky around it, warm side light, sharp wool texture.",
+      "A young sheep with scruffy, unshorn wool stands in a lush green pasture under dramatic rainstorm clouds, raindrops visible in the air, wet grass, strong wind, wide-angle perspective."
+    ]
+  },
+  "cow": {
+    "label": "cow",
+    "prompts": [
+      "A Holstein cow stands in a lush green meadow with rolling hills and scattered white clouds in the blue sky, photographed at eye level from a medium distance in bright midday sunlight.",
+      "A Hereford cow grazes on dry golden grass in a wide open pasture, with soft morning fog and a distant tree line, captured in warm backlight.",
+      "A brown dairy cow walks along a muddy dirt path beside a weathered wooden fence, with an overcast sky and soft diffused light, seen from a side angle.",
+      "A black cow rests on a snowy field under a clear winter sky, with snow-covered ground and long shadows cast by the low sun, photographed from a three-quarter front view.",
+      "A close-up photograph captures a white-and-brown cow's head and shoulders in a sunlit grassy pasture, with shallow depth of field blurring the green hills and wildflowers behind it.",
+      "A cow stands in a shallow mountain stream with clear water flowing around its legs, a rocky stream bed, and a lush green valley background under overcast light, captured in a full-body side view.",
+      "A copper-brown cow walks away through tall grass in a vast prairie at sunset, seen from behind at a slight angle, with an orange and pink sky and sunlit edges.",
+      "A young cow stands next to a wooden barn wall in a farmyard during soft rain, with muddy ground and muted colors, photographed from a low front angle.",
+      "An adult cow with dark brown and white patches lies in a dry dirt pen with scattered straw, warm afternoon sunshine, and dust particles in the air, seen from a high angle.",
+      "A cow walks across a wet asphalt farm road after a rain shower, with puddles reflecting the sky, green fields on both sides, and dramatic clouds breaking with a shaft of sunlight."
+    ]
+  },
+  "elephant": {
+    "label": "elephant",
+    "prompts": [
+      "A single adult African elephant stands on a dry grassy savanna at golden hour, its full side profile visible, long shadows stretching across the landscape, a few distant acacia trees blurred in the warm haze, dust hanging in the air.",
+      "Close-up photograph of an Asian elephant's head and trunk covered in mud, facing the camera, with lush green rainforest foliage softly blurred in the background, overcast lighting, and water droplets glistening on the skin.",
+      "A young elephant calf drinks from a muddy waterhole, surrounded by reeds and tall grass, with morning mist floating over the water, bright sunlight breaking through the haze, and a reflection of the elephant's head in the calm surface.",
+      "An elderly elephant with deeply wrinkled skin walks directly toward the camera along a dusty red earth path, wide-angle low-angle shot, sparse dry bushes at the edges, a flat cloudy sky overhead, and intense midday sunlight.",
+      "A single elephant seen from behind walks away along a sandy riverbank, dappled shade from overhanging vegetation, warm afternoon light, and ripples in the water at the edge of the bank.",
+      "An elephant stands in a wide river spraying water over its back with its trunk, calm water surface with gentle ripples, riverbank with tall grass and smooth rocks, clear blue sky, and a water-level camera view.",
+      "A solitary elephant forages on a grassy plain at dusk, its dark silhouette backlit by a purple and orange sky, a lone tree silhouetted in the distance, and tiny dust particles glowing in the fading light.",
+      "A male elephant with large tusks rests under a massive baobab tree in the dry season, cracked earth and scattered stones around, harsh midday light creating deep shadows, and a clear blue sky.",
+      "A close-up frontal portrait of an elephant's eye and trunk tip, with the rest of the body softly blurred, a green bush filling the background, shallow depth of field, and soft diffused daylight highlighting the textured skin.",
+      "An elephant charges through tall golden grass during a light rain shower, subtle motion blur on the grass, wet skin glistening, a dark stormy sky, and dramatic rim lighting outlining the elephant's powerful posture."
+    ]
+  },
+  "bear": {
+    "label": "bear",
+    "prompts": [
+      "A wild brown bear foraging in a dense coniferous forest, photographed from a moderate distance at eye level, soft morning light filtering through the trees, mossy ground and ferns in the foreground, the bear's thick fur texture visible, shallow depth of field with blurred tree trunks in the background, no other animals or people.",
+      "A large grizzly bear wading through a shallow mountain stream, side profile, splashing water around its paws, overcast sky reflected in the water, rocky streambed and autumn foliage along the banks, photographed from a low angle, water droplets frozen in motion, the bear's wet fur glistening.",
+      "A polar bear walking across a snowy tundra under a clear blue sky, three-quarter rear view, footprints trailing behind, snow-covered rocks and low ice formations in the distance, bright sunlight creating strong shadows on the snow, telephoto compression, the bear's white coat blending with the environment.",
+      "An American black bear climbing a large tree trunk in a sunlit forest clearing, front view slightly from below, bark texture detailed, green leaves framing the scene, warm afternoon sunlight dappling the bear's black fur, a soft-focus forest floor with scattered leaves below, no other creatures.",
+      "A brown bear standing on its hind legs in a wildflower meadow, looking to the side, front legs slightly raised, golden hour light casting a warm glow, mountain peaks blurred in the distant background, wildflowers and grass in the foreground, the bear's upright posture dominating the frame.",
+      "A bear drinking from a placid alpine lake at dawn, close-up side view, the water surface with gentle ripples around the bear's muzzle, pink and orange sky, silhouetted rocky shoreline and sparse pines in the background, mist rising from the water, detailed wet fur.",
+      "A bear walking along a dirt trail in a dry mountainous region, dust rising from its paws, mid-afternoon sun with high contrast, scattered bushes and rocks, the trail curving into the distance with hills, photographed from behind, the bear's muscular shoulders and shaggy coat emphasized.",
+      "A bear in a snowy pine forest during a light snowfall, the bear's fur dusted with snow, looking directly at the camera with snowflakes in the air, dense blurred tree background, overcast winter light, calm and serene atmosphere, the bear's breath visible as a faint vapor.",
+      "A bear scratching its back against a weathered tree stump in a grassy clearing, side profile, mouth open in a natural expression, late afternoon sunlight casting long shadows, meadows and rolling hills in the background, insects and pollen motes in the air, realistic wildlife photography style.",
+      "A bear swimming across a wide river, only the bear's head and upper back visible above the water surface, ripples radiating outward, opposite bank with dense green forest receding into fog, aerial or high-angle viewpoint, overcast sky, wet fur texture and water droplets detailed."
+    ]
+  },
+  "zebra": {
+    "label": "zebra",
+    "prompts": [
+      "A close-up portrait of a single zebra with its head and neck turned slightly, standing in golden savanna grass at sunrise, with a soft-focus background of warm sky and distant acacia trees.",
+      "A full-body side view of one zebra standing on a dusty dirt road bordered by dry brown grass, late afternoon sunlight casting long shadows across the landscape and hazy mountains in the distance.",
+      "A single zebra bending down to drink from a calm waterhole, its reflection rippling on the surface, under an overcast sky with muddy banks and sparse reeds around the water.",
+      "A single zebra running across a flat grassy plain, captured in mid-stride with slight motion blur, dust kicking up from its hooves, bright midday sunlight and a clear blue sky above.",
+      "One zebra seen from behind as it walks away through tall golden grass, its black-and-white stripes contrasting with the dry savanna, a vast open plain and soft evening light extending to the horizon.",
+      "A single zebra lying down on sandy soil in a semi-arid landscape, resting with its head raised, surrounded by low scattered shrubs, sharp shadows under a hot sunny sky.",
+      "A single zebra standing on a rocky slope during a light rain, its striped coat wet and glistening, with dark moody clouds overhead and shallow puddles on the uneven ground.",
+      "A low-angle photograph of a single zebra grazing on a lush green meadow, dense morning mist rolling behind it, with rugged blue mountains barely visible in the background.",
+      "A single zebra standing on a hilltop at sunset, captured as a backlit silhouette with warm orange and pink sky, the foreground detailed with dry grass blades swaying in the wind.",
+      "A single zebra crossing a shallow stream through reeds, its legs partially submerged, dappled sunlight filtering through leafy branches overhead, with a soft-focus background of dense green vegetation."
+    ]
+  },
+  "giraffe": {
+    "label": "giraffe",
+    "prompts": [
+      "A single adult giraffe stands in a wide open golden savanna at midday, surrounded by tall dry grass and a few scattered acacia bushes in the distant background, under a clear blue sky, captured with a telephoto lens in sharp focus, with no people or other animals.",
+      "A giraffe bends its long neck down to drink from a calm, shallow waterhole at sunset, the warm orange sky reflected in the still water, with soft silhouetted bushes along the horizon, exactly one giraffe in the frame and no other living creatures.",
+      "A close-up photograph of a giraffe's head and neck in soft morning light, showing its large brown eyes, ossicones, and spotted hide in fine detail, with a blurred background of green leaves and sunlit tree canopy, no other animals or people present.",
+      "A giraffe walks slowly across a dry, dusty plain on an overcast day, viewed from a low side angle, with muted gray clouds, packed reddish earth, sparse dry bushes, and fine dust hanging around its hooves, only one giraffe visible.",
+      "A giraffe stands in a lush green river valley at dawn, with wet grass and light mist around its legs, tall trees and a calm river in the softly blurred background, diffused morning light, exactly one giraffe and no other animals.",
+      "A giraffe is seen from behind as it walks away into an open grassland, its long neck, spotted body, and tail centered in the frame, golden afternoon sunlight casting a long shadow on the grass, with distant blue hills and scattered clouds, no people or other animals.",
+      "A giraffe rests on flat sandy ground in a quiet wildlife reserve, with its legs folded under its body and head held upright, the hide pattern in sharp detail, dry logs and sparse green bushes behind it, soft overcast light, only one giraffe in the scene.",
+      "A young giraffe stands in a small clearing surrounded by dense green bushes and small trees, dappled sunlight falling through the leaves onto its spotted coat, camera at eye level with a shallow depth of field, naturalistic and realistic, with no other animals.",
+      "A giraffe in a spacious zoo paddock stands near naturalistic rocks and a large shade tree, photographed through a gap in a wooden railing in bright afternoon light, with dusty ground and a blurred background, exactly one giraffe and no people.",
+      "A giraffe runs across a flat grassland plain during golden hour, legs stretched in mid-stride, warm side lighting and long shadows, slight motion blur on the lower legs, heat shimmer near the ground, a few distant trees and clear warm sky, only one giraffe visible."
+    ]
+  },
+  "backpack": {
+    "label": "backpack",
+    "prompts": [
+      "A worn olive-green backpack sits upright on a gravel roadside verge, captured in a wide shot under an overcast sky, with an empty rural road and low hills in the distant background; the backpack's front pocket, padded straps, and weathered fabric are clearly detailed.",
+      "Close-up of a bright blue nylon backpack lying on wet sand at the edge of an empty beach, with a gentle wave and a blurred ocean horizon behind it in warm afternoon sunlight; the zippers, mesh side pocket, and salt-stained fabric are sharply visible.",
+      "A black leather backpack leans against a bare concrete wall in a narrow alley, photographed from a low angle in cool diffused light; the background is a plain wall and wet asphalt with no other objects, and the backpack's top handle, buckles, and stitching are prominent.",
+      "A red canvas backpack hangs by its top loop from a weathered wooden fence post beside a green meadow, shown in a medium shot with soft morning mist and a blurred tree line behind it; the backpack's side straps and canvas texture are clearly visible.",
+      "A tan canvas backpack lies in a shallow depression in an open snowy field, viewed from a three-quarter top-down angle under flat winter light; the backpack's brass buckles, worn corners, and a few dry grass blades poking through the snow are visible.",
+      "A turquoise backpack is propped upright against a large flat rock on a desert trail, with rippled sand dunes and a clear blue sky filling the background; sharp midday sunlight creates a strong shadow beside the backpack, and its grey zippers and black compression straps stand out.",
+      "A grey waterproof backpack rests on a wooden bridge deck over a calm forest stream, photographed up close from a low side angle; the background is blurred green banks and soft flowing water, while the backpack's reflective strips and roll-top closure are clearly visible.",
+      "A mustard-yellow backpack sits on a wide stone staircase landing, with warm late-afternoon light casting long shadows across the steps; the camera looks along the balustrade at a slight side angle, and the backpack's curved back panel, zipper pulls, and faded edges are clearly visible.",
+      "A camouflage-patterned backpack rests beside a mossy tree trunk in a dense forest, with dappled sunlight filtering through the canopy and scattered leaf litter on the ground; in this near eye-level shot, the backpack's straps and side pocket are slightly covered by a few leaves but the main body remains fully recognizable.",
+      "A faded purple backpack lies flat on a concrete rooftop surface, photographed from a high angle with the open sky and a blurred city skyline in the background; under bright midday sun, the backpack's worn corners, loose threads, and scratched buckle are clearly visible."
+    ]
+  },
+  "umbrella": {
+    "label": "umbrella",
+    "prompts": [
+      "A bright red umbrella lies on a wet concrete sidewalk in front of a plain gray wall, with rain splashing on the pavement and overcast light creating soft reflections.",
+      "A yellow umbrella is half-buried in pale sand on an empty beach, with blurred ocean and a hazy sky filling the background and a few windblown sand ripples around the shaft.",
+      "A closed black umbrella leans against a white plaster wall in a narrow alley, with late afternoon sunlight casting a long shadow across the ground and a patch of blue sky visible above.",
+      "A clear transparent umbrella stands upright on a wet tile terrace in drizzling weather, with delicate raindrops falling around the canopy and softly blurred green foliage on a distant wall.",
+      "A blue umbrella with a wooden curved handle is placed upright on a grassy field under a dramatic cloudy sky, with a soft breeze ruffling the canopy and patches of sunlight moving across the grass.",
+      "A yellow-and-green striped umbrella lies open on a concrete courtyard after a heavy rain, with a large puddle mirroring the grey sky and a dark brick wall forming the backdrop.",
+      "A close-up of a black umbrella resting on a rough stone ledge, its silver tip pointing outward, with heavy rain streaks and dark blurred background creating a moody atmosphere.",
+      "A magenta umbrella is wedged between large rocks on a foggy shoreline, with misty spray from the sea in the background and the canopy fabric flapping slightly in the wind.",
+      "A green umbrella stands in a patch of wild grass in a broad field, viewed from a low angle against a bright blue sky with a few fluffy clouds, its shadow stretching over the ground.",
+      "An orange umbrella with a slightly bent metal frame leans against a bare cement wall in a small courtyard, with soft rainy daylight coming from above and the wet floor reflecting the wall and the umbrella."
+    ]
+  },
+  "handbag": {
+    "label": "handbag",
+    "prompts": [
+      "A black leather handbag resting on a weathered concrete sidewalk beside a sunlit beige wall, photographed in sharp detail from a low three-quarter angle, with a shallow depth of field blurring the empty street into the distance.",
+      "A tan canvas handbag standing upright in dry golden sand near the edge of an ocean beach, with gentle frothy waves in the distant background, captured in bright midday sunlight from a side angle, its shadow stretching across the rippled sand.",
+      "A burgundy leather handbag placed on a flat mossy rock in a misty forest clearing, surrounded by soft green foliage out of focus, photographed from a straight-on top-down view under cool overcast light, with visible stitching on the bag's surface.",
+      "A light beige fabric handbag leaning against a smooth concrete step on an empty rooftop terrace, with the pale blue sky and a blurred distant city skyline behind, captured from a slightly elevated angle in late afternoon warmth.",
+      "A shiny black patent leather handbag with gold hardware placed on a wet cobblestone path after rain, reflecting the soft glow of a streetlamp, photographed at night from a near-ground level view, with raindrops and blurred bokeh lights in the background.",
+      "A dusty rose-colored leather handbag tilted on its side on a smooth slab of warm sandstone in a desert canyon, with layered orange rock formations and a bright blue sky behind, viewed from a three-quarter overhead angle with harsh midday shadows.",
+      "A dark green canvas handbag hanging from a rustic wooden peg on a weathered barn wall, with the afternoon sun casting diagonal light and shadows across the empty wooden planks, photographed straight-on at eye level.",
+      "A white crochet handbag lying on a smooth white concrete floor in a bright minimalist room, with soft daylight from a nearby window creating gentle shadows and a slightly overexposed wall in the background, shot from a low straight-on angle.",
+      "A navy blue leather handbag sitting upright on a flat limestone ledge beside a calm turquoise sea, with the horizon and soft clouds behind, captured during the late golden hour with a long warm shadow and crisp detail on the strap.",
+      "A silver metallic handbag placed on a smooth patch of compact snow in a quiet alpine meadow, with snowy mountain slopes and a pale winter sky in the background, photographed from a medium distance with soft diffused light and shallow depth of field."
+    ]
+  },
+  "tie": {
+    "label": "tie",
+    "prompts": [
+      "A single red silk tie with white polka dots hangs from a wooden coat hanger against a plain pale yellow wall, illuminated by soft morning sunlight from a nearby window.",
+      "A dark green knit tie lies twisted on a weathered concrete sidewalk, with a few scattered autumn leaves and soft evening shadows stretching across the ground.",
+      "A bright orange tie with thin blue stripes is draped over a rustic wooden fence in a sunlit meadow, with blurred grass and wildflowers in the background.",
+      "A deep purple silk tie hangs from a small brass hook on a plain white wooden door, with warm golden light coming from the left and a soft shadow on the door panel.",
+      "A light blue tie with subtle diamond pattern is spread flat on a bed of smooth gray pebbles on a riverbank, with softly rippled water in the blurred distance.",
+      "A charcoal grey wool tie is coiled neatly on a wooden shelf against a plain linen-textured wall, with soft diffused daylight from the right.",
+      "A mustard yellow tie with tiny beige stars lies partially buried in fresh snow near a rustic wooden fence, with a soft overcast sky and gentle snowflakes falling.",
+      "A burgundy paisley tie is draped over a smooth river rock in a shallow stream, with clear water flowing around it and blurred green foliage in the background.",
+      "A pastel pink tie with subtle plaid pattern hangs on a metal clip on a clothesline against a vibrant blue sky with puffy white clouds, gently swaying in a breeze.",
+      "A close-up of a black tie with metallic silver threads is laid on a polished dark stone surface, with dramatic low-angle side lighting creating strong highlights and deep shadows."
+    ]
+  },
+  "suitcase": {
+    "label": "suitcase",
+    "prompts": [
+      "A charcoal-gray hardside suitcase with four spinner wheels stands upright on a rainslicked city sidewalk in front of a bare concrete wall, its retractable handle extended and soft reflections stretching across the wet pavement under overcast evening light.",
+      "An olive-green fabric suitcase lies flat, lid-up, on rippled golden sand dunes at sunset, its zipper and stitching picking up warm light, with a clear gradient sky and long shadows sculpting the empty desert around it.",
+      "A glossy burgundy suitcase with metal corner guards rests at a slight tilt on worn asphalt in an empty parking area, faded yellow lines crossing the surface and bright midday sunlight casting a crisp shadow to one side.",
+      "A compact black hardside suitcase with an orange luggage tag stands in shallow water at the edge of a misty lake, with small ripples and pebbles around its wheels and soft gray-green forested slopes fading into fog behind it.",
+      "A brushed-silver aluminum suitcase leans diagonally against a weathered stone wall in a dry desert canyon, with red rock strata and harsh noon sun, fine dust particles visible in the bright air.",
+      "A beige canvas suitcase with brown leather straps and a worn handle sits in a sunlit field of tall dry grass at golden hour, seed heads softly blurred around its base and rolling hills fading in the distance.",
+      "A bright-yellow polycarbonate suitcase with two large wheels stands upright on a snowy path between low snow-covered mounds, light snowflakes falling through still air and a pale white sky filling the scene.",
+      "A tiny turquoise suitcase is photographed from directly above on a textured concrete floor, with scuff marks, dust, and crystalline highlights on its hard shell under a single harsh directional light.",
+      "A matte dark-green hardside suitcase rests upright on a wide curb overlooking a calm gray ocean, fog obscuring the horizon, with fine sea mist beaded on its surface and wet asphalt fading into the distance.",
+      "A cream-colored soft-sided suitcase with large front pockets is placed in a narrow cobblestone alley in soft morning light, old plaster walls on both sides and a small patch of blue sky above, with gentle shadows filling the textured stone."
+    ]
+  },
+  "frisbee": {
+    "label": "frisbee",
+    "prompts": [
+      "A pristine bright orange frisbee rests on a thick green lawn in a sunny suburban park, with soft-focus trees and a clear blue sky in the background.",
+      "A weathered white frisbee lies half-buried in dry sand on a windswept coastal dune, with blurred rolling sand ridges and a pale overcast sky behind it.",
+      "A yellow frisbee spins gently in mid-air above a wet sandy beach, captured with slight motion blur on its rim, with shallow turquoise water and foam in the blurred distance.",
+      "A dark blue frisbee with scuffed edges sits on a cracked concrete plaza near a plain concrete wall, with warm late-afternoon sunlight casting a long oval shadow.",
+      "A lime-green frisbee is wedged against a rough grey rock at the edge of a large grassy meadow, with dense thicket and low hills under hazy summer light.",
+      "A translucent purple frisbee lies on a snow-covered field, its vivid color contrasting with the white surface, with soft-focus bare branches and a gray winter sky.",
+      "A deep red frisbee floats flat on a calm pond surface near the muddy bank, with reeds and soft reflections on rippling water and muted dawn light.",
+      "A white-and-blue spiral frisbee is suspended above a dry grass clearing with a forest edge blurred behind it, shot at a low angle against afternoon sun flare.",
+      "A faded green frisbee rests on a rooftop gravel surface with a blurred skyline of low buildings behind it, under bright midday sun.",
+      "A neon-yellow frisbee lies upside-down on a dirt path in a park, with scattered dry leaves and a blurred meadow and distant hills under a partly cloudy sky."
+    ]
+  },
+  "skis": {
+    "label": "skis",
+    "prompts": [
+      "A single pair of modern all-mountain skis with orange and black graphics lies side by side on an empty snowy slope at high altitude, with soft powder snow, distant bare mountain peaks, and a clear blue sky in the background.",
+      "One pair of long narrow cross-country skis with red and white accents is propped upright against a weathered log cabin wall, with heavy snow on the roof edge, a few snow-covered pine branches in soft focus, and muted winter daylight behind them.",
+      "A single pair of bright green skis lies half-buried in windblown snow on a mountain ridgeline, with a snowy valley stretching away in soft morning fog and only sky and snow visible in the distance.",
+      "One pair of skis with cracked white and blue paint rests on a frozen lake surface, surrounded by ice cracks and a light dusting of snow, with low winter sunlight and a snow-covered shoreline of bare trees in the background.",
+      "A single pair of skis is shown from a top-down view on a minimalist wooden deck after a light snowfall, their metal edges and bindings clearly visible, with a soft-focus snowy forest and overcast sky forming the background.",
+      "One pair of bright yellow skis leans against a snowdrift beside an empty alpine ridge, with harsh midday sunlight and deep blue shadows in the snow, and a high-altitude panorama of ridges and clouds behind.",
+      "A single pair of older wooden skis with a faded brown finish is placed diagonally across a snow-covered natural rock wall on a mountain terrace, with thin snow flurries, an overcast sky, and blurred rocky slopes in the background.",
+      "One pair of short twin-tip skis with colorful geometric patterns rests directly on wet spring snow in a wide empty field, with partly melted patches, muddy grass near the edges, and dramatic clouds in the sky.",
+      "A single pair of skis stands upright in a shallow snowbank at the edge of a quiet forest clearing, with late-afternoon sunlight filtering through bare tree trunks, long shadows on the snow, and a pale pink sky in the background.",
+      "One pair of well-used racing skis with red and silver details is laid flat on a snowy rooftop terrace overlooking a mountain village at dusk, with warm distant window lights glowing across dark slopes and a deep blue twilight sky above."
+    ]
+  },
+  "snowboard": {
+    "label": "snowboard",
+    "prompts": [
+      "A snowboard with a black-and-orange striped top sheet stands upright in fresh powdery snow, its bindings facing a vast rolling white alpine slope under a clear blue sky with wispy clouds and distant rocky mountain ridges.",
+      "A close-up photo of a snowboard lying face-up on a thin layer of snow over cracked ice, viewed from a low angle, with a soft overcast sky and a blurred white landscape behind it.",
+      "A snowboard with a glossy purple floral print leans against a rough wooden cabin exterior wall in warm afternoon sunlight, with a snowy yard and bare tree branches softly blurred in the background.",
+      "A snowboard is half-buried in deep snow after a fall, standing at a steep angle with its bindings partially filled with snow, and a foggy alpine forest barely visible through mist in the distance.",
+      "A top-down shot of a snowboard with a bright yellow and teal geometric design resting on smooth icy snow, sunlight glinting off the metal edges, with abstract snowy ground and soft blue shadows filling the frame.",
+      "A snowboard with a matte black base and a subtle red logo leans against a natural rock wall covered in frost on a bright winter morning, with dramatic sun flare and a snowy mountain slope behind it.",
+      "A snowboard stands upright embedded in a snowbank beside a snowy gravel road, with low golden-hour sunlight casting long blue shadows across the snow and a hazy mountainous horizon.",
+      "A worn snowboard with a scratched white-and-blue top sheet lies on packed snow at a mid-mountain plateau, viewed from behind the tail, with thick falling snowflakes blurring the background and a few bare treetops barely visible in the mist.",
+      "A snowboard with a faded orange and grey design is propped against a frost-covered wooden fence post in a snowy meadow, with warm morning glow and distant snowy hills under a gradient pink-blue sky.",
+      "A snowboard with a bright green and purple graphic is flying in mid-air above a snowy slope, captured with motion blur and a trail of snow spray beneath it against a sunlit alpine backdrop."
+    ]
+  },
+  "sports ball": {
+    "label": "sports ball",
+    "prompts": [
+      "A sports ball, a black-and-white soccer ball rolling across a rain-soaked grass pitch with slight motion blur, captured from a low side angle, overcast sky, wet turf and shallow puddles reflecting the muted light.",
+      "A sports ball, a bright orange basketball resting on a weathered asphalt basketball court in the late afternoon, viewed from directly above with elongated shadows, a chain-link fence and empty paved area stretching to the background.",
+      "A sports ball, a fuzzy yellow tennis ball sitting on a red clay tennis court, close-up with shallow depth of field, faint white court lines, and a soft-focus net far in the background under warm golden-hour light.",
+      "A sports ball, a white-and-blue volleyball half-buried in dry sand on an empty beach, top-down perspective, blurred waves merging with the horizon under bright midday sun and harsh shadows.",
+      "A sports ball, a white baseball resting on dry grass beside a dirt infield, with reddish-brown dust clinging to its stitching, low sun casting a long shadow, and an empty outfield fading into haze.",
+      "A sports ball, an olive-green American football lying on a snow-covered lawn in front of a plain wooden fence, with snowflakes on its pebbled surface, soft cloudy daylight, and a thin layer of snow on the fence top.",
+      "A sports ball, a scuffed green tennis ball on a cracked concrete sidewalk with an out-of-focus ivy-covered concrete wall behind it, soft morning light, and a strong side shadow.",
+      "A sports ball, a mud-spattered soccer ball in the middle of a rural dirt road, with tassels of dry grass and small wildflowers at the edges, golden-hour sun flare, and a hazy distant tree line.",
+      "A sports ball, a partially submerged basketball floating in calm lake water near a pebbly shore, ripples radiating outward, overcast sky, and blurred reeds at the water's edge.",
+      "A sports ball, a yellow volleyball resting on a grassy lawn with dappled sunlight from overhanging leaves, surrounded by soft-focus green foliage and dark tree trunks in the background, giving a fresh spring atmosphere."
+    ]
+  },
+  "kite": {
+    "label": "kite",
+    "prompts": [
+      "A bright red and yellow diamond kite with a long patterned tail soars high in a clear blue sky, seen from directly below at a steep upward angle, above a wide open field of dry golden grass and scattered wildflowers, bright midday sunlight, sharp detail.",
+      "A large blue delta kite with a white stripe flies close to the camera, slightly tilted in profile, with a blurred background of pale sand dunes and an overcast sky, shot with a telephoto lens, soft natural light.",
+      "A neon-green parafoil kite glides low over a quiet snow-covered meadow, with fresh snowdrifts and a line of bare birch trees in the far background, late afternoon winter light casting long blue shadows, photographed from the side.",
+      "A small orange diamond kite with a cord tail hovers above the middle of a calm lake, its faint reflection rippling on the sun-glittered water, surrounded only by smooth water and a distant treeline, gentle breeze, golden hour lighting.",
+      "A multicolored roller kite with curved cells and trailing ribbons flies against a dramatic cumulus cloud sky above a hillside of green grass and purple heather, viewed from a low angle with the kite off-center to the left, early morning light.",
+      "A weathered canvas kite with patchwork patches and a broken tail hangs limp on a short string attached to a wooden stick stuck upright in the damp sand of an empty beach, with foam from gentle waves in the background, overcast daylight.",
+      "A small red and white box kite with an angular frame climbs in a strong wind over an open grassland plain, with tall grass bending in the foreground and a wall of dark storm clouds approaching, dramatic lighting.",
+      "A pale yellow diamond kite with a spiral tail is seen slightly from above as it drifts over a flat rooftop covered with gravel, with a skyline of low residential buildings and hazy clouds in the distance, midday light.",
+      "A small orange and white diamond kite lies open on a bed of smooth pebbles and dry leaves at the edge of a forest clearing, with soft-focus tree trunks and dappled sunlight behind it, shallow depth of field.",
+      "A white and orange diamond kite with a scalloped tail flies high above a field of unripe green wheat stretching to a low mountain range, the kite partially obscured by a single out-of-focus leaf in the foreground, bright summer afternoon."
+    ]
+  },
+  "baseball bat": {
+    "label": "baseball bat",
+    "prompts": [
+      "A close-up photograph of a single wooden baseball bat lying diagonally on dry red dirt in an empty baseball infield, with green grass and a blurred outfield fence behind it under bright sunny daylight, showing visible wood grain and a slightly dusty surface.",
+      "A weathered aluminum baseball bat leaning against a cracked concrete wall in a deserted industrial yard, overcast sky, patches of moss and loose gravel on the ground, shallow depth of field, realistic wide shot.",
+      "A single maple baseball bat resting on warm golden sand beside a gentle ocean wave at sunset, the barrel partially buried in sand, with water and a soft pink sky in the background, natural coastal lighting.",
+      "A black baseball bat propped upright against a weathered wooden fence on a sunny summer afternoon, its long shadow stretching across dry grass, blue sky with a few white clouds, eye-level view.",
+      "An overhead photograph of a single wooden baseball bat lying on a concrete garage floor beside an old oil stain, bright fluorescent lighting, visible scuffs and wood grain, empty gray walls and a high window in the background.",
+      "A single baseball bat abandoned on a forest path covered with fallen autumn leaves, a few loose leaves resting on the barrel but the bat still clearly visible, soft diffused light coming through the trees, earthy colors, medium shot.",
+      "A low-angle photograph of a single aluminum baseball bat lying on wet asphalt during light rain, rippled puddles reflecting the gray sky, water droplets on the metal surface, empty road environment with blurred buildings in the distance.",
+      "A top-down view of a single white ash baseball bat on a weathered wooden porch floor, with peeling paint and scattered dead leaves, blurred green backyard foliage around the edges, soft morning light.",
+      "A single baseball bat leaning against a large pine tree trunk in a snowy forest, heavy snowflakes falling, its surface lightly dusted with snow, cool blue morning light, wide environmental composition.",
+      "A close-up side view of a vintage wooden baseball bat with a cracked barrel resting on a rough-cut wooden beam inside a rustic cabin, with a blurred window and warm soft window light in the background."
+    ]
+  },
+  "baseball glove": {
+    "label": "baseball glove",
+    "prompts": [
+      "A worn brown leather baseball glove lies flat on dry infield dirt, its palm up and fingers slightly curled, photographed from a low angle with late-afternoon sunlight casting long shadows across an empty grass outfield and hazy horizon.",
+      "A tan baseball glove hangs by its wrist strap from a section of rusted chain-link fence, captured close-up against a soft-focus overcast sky, with the metal links and dewdrops clearly visible on the worn leather surface.",
+      "Close-up of a black and grey baseball glove resting on a cracked concrete sidewalk, photographed from directly above, with sunlight raking across the rough texture and a plain pale wall forming a blurred background.",
+      "A right-handed baseball glove sits upright on a patch of dew-covered grass in the early morning, illuminated by golden side light, with a blurred tree line and misty green field stretching behind it.",
+      "A dusty auburn baseball glove is half-buried in warm sand on a dune, photographed at eye level with wind-rippled sand patterns leading to soft clouds and an empty beige beach, the glove's laces and leather creases sharply detailed.",
+      "A bright red, white, and brown baseball glove is propped against a weathered wooden shed wall, photographed from a slight side angle, with the peeling paint and horizontal boards as the only background and diffused daylight softening all shadows.",
+      "From a high angle, a single worn baseball glove lies in the middle of a gravel parking lot, its cuff slightly raised, with sun-bleached stones, pale dust, and a bright empty blue sky dominating the frame.",
+      "A dark brown baseball glove rests on flat muddy soil beside a narrow rain puddle at dusk, reflected in the still water, with the surrounding field faded into blue twilight and no other visible objects.",
+      "A lightweight youth-sized baseball glove lies on smooth grey rocks at the edge of a shallow stream, photographed with a shallow depth of field, the rippling water and blurred mossy boulders providing a natural background without any other equipment.",
+      "A heavy-duty baseball glove is draped over a split cedar log in a clearing, captured with crisp autumnal sunlight, dry leaves scattered on the ground and tall grass blurred around the edges."
+    ]
+  },
+  "skateboard": {
+    "label": "skateboard",
+    "prompts": [
+      "A single skateboard lies upside down on a weathered concrete patio, exposing its wooden underside and metal wheel assemblies, yellow wheels touching the concrete, late afternoon sunlight casting long shadows across the empty paved ground.",
+      "A single skateboard with a faded red deck and white wheels rests diagonally on cracked empty asphalt in a deserted paved lot, overcast daylight, soft shadows, wide view with the board in the foreground and plain pavement stretching away.",
+      "A single purple skateboard leans vertically against a blank stucco wall in an empty narrow alley, bright sunlight and a sharp cast shadow on the sunlit ground, clear blue sky visible above the wall.",
+      "An overhead view of a single skateboard lying on damp sand on an empty beach, matte camouflage deck and black wheels sunk slightly into the sand, blurred ocean water and pale sky in the distance.",
+      "A single skateboard with a natural wood deck and clear grip tape lies diagonally on a sunny lawn, dew glistening on the wheels and metal parts, out-of-focus shrubbery and soft morning light filling the background.",
+      "A single skateboard with a neon green deck and black wheels is photographed from a low side angle on the wooden planks of an empty pedestrian bridge, soft fog obscuring the distance, muted colors, and the board faintly reflected on the damp wood.",
+      "A single skateboard lies in the center of an empty concrete skatepark bowl, curved graffiti-covered walls surrounding it, bright midday sun creating strong shadows on the smooth masonry, board angled toward the camera.",
+      "A close-up view of a single skateboard resting on a gravel path, one orange wheel and the metal axle in sharp focus, the rest of the board softly blurred, autumn leaves and blurred tree trunks behind it.",
+      "A single skateboard with a white deck and red wheels is propped edge-on against a bare concrete column in an empty indoor parking garage, even artificial lighting, smooth gray floor, and soft shadows around the board.",
+      "A top-down shot of a single skateboard placed on a polished concrete floor in a bright empty exhibition hall, large windows with diffused daylight washing over the board, minimal composition with only the board and glossy floor visible."
+    ]
+  },
+  "surfboard": {
+    "label": "surfboard",
+    "prompts": [
+      "On a bright sunny day, a single yellow-and-white surfboard lies diagonally on dry sand, with gentle waves rolling in the distance, a clear blue sky, and soft shadows from the late-afternoon sun, photographed from a low angle.",
+      "Under an overcast morning sky, a turquoise surfboard rests upright against a smooth driftwood log on a coastal dune, with crashing waves, sea mist, and pale sand stretching behind it.",
+      "From an aerial drone perspective, a long orange surfboard floats on the surface of clear turquoise ocean water near the shore, its nose pointing toward the beach, with ripples, foam, and a sandy seafloor visible beneath.",
+      "At golden hour, a mint-green surfboard lies flat on a smooth granite rock outcrop above the ocean, with waves splashing against the rocks below and warm sunlight casting a long shadow across the stone.",
+      "A white surfboard with navy stripes is half-buried in pristine beach sand, photographed from a close low angle, with blurred sand and sea foam in the foreground and a brilliant sunny sky behind.",
+      "During a moody sunset, a colorful geometric-patterned surfboard lies on wet sand while gentle sea foam washes around its tail, with dramatic clouds and glistening reflections on the water.",
+      "A dark navy surfboard leans against a large natural rock on a cliff overlooking a turquoise bay, with wind-blown beach grass in the foreground and distant sea spray in the air.",
+      "On a sun-bleached wooden pier, a pink surfboard lies flat across the planks, with the deep blue ocean, scattered white clouds, and calm horizon filling the background, shot from a level side angle.",
+      "A matte black surfboard rests upright in wet sand at the edge of a shallow tide pool, with overcast light, soft sea foam, and smooth ripples in the surrounding water and sand.",
+      "A red-and-white surfboard stands nearly vertical, propped by a small mound of sand on a stormy beach, with dark clouds, rolling waves, and blowing sand creating a dramatic coastal scene."
+    ]
+  },
+  "tennis racket": {
+    "label": "tennis racket",
+    "prompts": [
+      "A single tennis racket with a worn leather grip and slightly frayed strings leans upright against a sunlit red brick wall covered with green ivy, close-up three-quarter view, warm afternoon sunlight, soft shadows, realistic photo.",
+      "A lone tennis racket lies flat on an empty outdoor hard court, overhead shot, the racket face pointing upward with a blue and black frame, faded white court lines crossing the blue-green surface, bright midday sun, strong shadows, no other sports equipment in the scene.",
+      "A single tennis racket stands half-buried in dry sand with its handle tilted down, side view at eye level, rippled sand dunes and sparse beach grass in the background, golden hour light, long shadows.",
+      "A tennis racket with a red and white frame lies on rustic weathered wooden deck planks, low-angle close-up with the racket in sharp focus, background of a softly blurred green hedge in early morning light, gentle mist.",
+      "A single tennis racket hangs by its head from a single wooden peg on a plain pale gray plaster wall, soft indoor lighting from the left, subtle wall texture, partial side view, shallow depth of field.",
+      "A tennis racket lies on a rain-soaked asphalt sidewalk, wet surface reflecting the overcast sky, water droplets on the strings and frame, low camera angle, muted colors, puddles around the racket, scattered autumn leaves in the background.",
+      "A single tennis racket rests diagonally on a patch of fresh green grass in a quiet park, morning dew sparkling on the frame, eye-level macro perspective, blurred tree trunks and soft mist filling the background, cool natural light.",
+      "A tennis racket with a glossy black frame and white strings is propped against a bright white concrete wall, dappled sunlight and leafy shadows falling across both wall and racket, three-quarter front view, shallow depth of field.",
+      "A single tennis racket lies on a rocky mountain trail, the textured handle and dirty frame contrasting with small stones and dry soil, overcast daylight, background of blurred boulders and a distant valley, muted earthy tones.",
+      "A tennis racket with an orange and yellow frame is placed diagonally on an empty red clay court, thin white line in front of it, late afternoon sun casting a long shadow, low sideways view, background of soft-focus green hedges and pale sky."
+    ]
+  },
+  "bottle": {
+    "label": "bottle",
+    "prompts": [
+      "A single clear glass bottle half-filled with water stands upright on a patch of dry cracked earth, photographed in warm golden-hour sunlight with a long shadow stretching across the ground and blurred wild grass and an empty horizon behind it.",
+      "A dark green glass beer bottle lies on its side on wet sand at the edge of a shallow ocean wave, photographed under soft overcast light with damp sand texture and a wide open sea and cloudy sky filling the background.",
+      "A transparent plastic water bottle with a blue label and white cap rests on a smooth grey concrete path, photographed at a low angle with dappled sunlight and out-of-focus leafy greenery behind it.",
+      "An empty amber glass bottle with a metallic cap stands on weathered wooden deck planks, photographed in fine rain with droplets on the bottle, while blurred rain-soaked foliage forms the background.",
+      "An opaque white plastic bottle with a flip-top cap lies on a matte white tiled bathroom floor, photographed in bright natural window light with a soft reflection on the glossy tiles and a blurred tiled wall behind it.",
+      "A matte stainless steel water bottle stands upright in a patch of undisturbed snow, photographed in soft winter daylight with a blurred snowy forest treeline and bare tree trunks in the background.",
+      "A red plastic sports bottle with a black pull-top lid rests on a large flat rock beside a calm mountain lake, photographed with a clear blue sky, distant peaks, and subtle water reflections in the background.",
+      "A small amber glass medicine bottle with a white child-resistant cap and a printed paper label sits on a rustic wooden windowsill, photographed with raindrops on the window pane behind it and soft diffused outdoor light creating a gentle glow.",
+      "A matte black aluminum water bottle with a brushed texture stands on a gray woven picnic blanket spread over grass, photographed from a low perspective with blurred park trees and warm late-afternoon sunlight in the background.",
+      "A crushed empty clear plastic bottle with an orange cap and a wrinkled label lies on a gravel road, photographed with dusty low-angle lighting, shallow depth of field, and a blurred rural landscape under an overcast sky."
+    ]
+  },
+  "wine glass": {
+    "label": "wine glass",
+    "prompts": [
+      "A single crystal wine glass filled with pale white wine stands on a rustic wooden windowsill, captured in close-up, with soft morning sunlight and a blurred green garden background.",
+      "One red wine glass half-filled with ruby wine rests on warm sand at sunset, with a blurred ocean wave and orange sky behind it, photographed from a low angle.",
+      "An empty wine glass sits on a whitewashed stone ledge in a Mediterranean village, bright sunlight, deep blue sky, and textured stucco wall in the background.",
+      "A single wine glass containing sparkling water is placed on a polished marble surface, with distant city lights as glowing bokeh at night, shot from a three-quarter angle.",
+      "A wine glass on a moss-covered rock beside a forest stream, dappled sunlight, green leaves softly blurred in the background, captured with a macro lens.",
+      "A wine glass filled with amber liquid rests on a snowy wooden railing, with falling snow and blurred pine trees in the background, in overcast winter light.",
+      "A single wine glass is set on a rooftop ledge overlooking a city skyline at blue hour, blurred tall buildings and glowing windows visible behind it, viewed from a side profile.",
+      "A clear wine glass stands on a wet brick ledge in an alley at night, with neon lights in warm and cool tones creating bokeh, and reflections on the damp surface.",
+      "A wine glass is placed on a patterned tile floor in a sunlit courtyard, with a stone wall and green ivy leaves softly blurred in the background, photographed from a slightly elevated angle.",
+      "A single empty wine glass stands upright on a rippled sand dune, with a clear desert sky in the background, harsh sunlight and strong shadows emphasizing its shape."
+    ]
+  },
+  "cup": {
+    "label": "cup",
+    "prompts": [
+      "A slightly chipped white porcelain cup sits on a mossy tree stump in a misty pine forest at dawn, thick fog blurring the distant trees and a soft golden light glowing from the left, close-up perspective.",
+      "A vibrant red enamel camping cup with a small metal handle rests on a large lichen-covered boulder in a rocky mountain meadow, with dramatic cumulus clouds and a far-away ridgeline in the background, midday sunlight casting a crisp shadow.",
+      "A single clear glass cup is overturned on a flat limestone slab by the edge of a calm turquoise lake, the background dominated by soft-focus warm-colored foliage and a hazy blue sky, gentle water ripples catching the light.",
+      "A disposable paper cup with a dark brown coffee stain sits at the base of a sand dune in a desert, fine sand particles drifting in the wind, with a clear orange sunset sky and long diagonal shadows.",
+      "A weathered ceramic cup with a single blue glazed ring lies half-buried in a patch of dry grass on a windy hillside, the background a blurred patchwork of green fields and an overcast sky.",
+      "A heavy stainless steel cup with a round metal loop rests on a thick slab of rough ice beside a frozen waterfall, the background a curtain of icicles and powdery snow, cold blue twilight illumination.",
+      "A hand-thrown clay cup with a rough exposed-brick texture sits on a wide concrete window sill, with a blurred view of an urban courtyard with red brick walls and green ivy in soft evening sunlight.",
+      "A transparent plastic cup with cyan and white geometric stripes is half-embedded in wet sand on a beach, small foam waves washing around its base, with a bokeh background of shimmering ocean surface and a bright sunny sky.",
+      "A pure white ceramic cup with a broken handle sits on a rugged wooden shelf attached to a barn wall, light streaming through gaps in the planks, with dust motes in the air and a blurred field outside a small window.",
+      "A small espresso cup with a decorative gold rim and a dark interior sits on a stone parapet of a rooftop terrace, with a sweeping view of a city skyline at blue hour, glowing city lights out of focus in the background."
+    ]
+  },
+  "fork": {
+    "label": "fork",
+    "prompts": [
+      "A polished stainless steel fork with four straight tines lies diagonally on a weathered wooden board, illuminated by soft daylight from a window, with a blurred rustic kitchen wall and a faint shadow in the background, the fork being the only object in the scene.",
+      "A black plastic fork stands upright with its prongs pushed into a small mound of dark garden soil, surrounded by blurred green foliage and soft morning sunlight, with the fork as the sole focus and no other man-made objects visible.",
+      "An antique silver fork with an ornate floral handle rests on a flat gray slate stone beside a gently flowing river, with wet pebbles and a misty tree line in the blurred background under overcast daylight.",
+      "A bright orange plastic fork lies half-buried in warm beach sand, with a rolling wave and a pale blue sky behind it, captured in strong late-afternoon sunlight with deep shadows.",
+      "A heavy steel fork with a slightly bent tine rests on a sunlit concrete sidewalk, with a red brick wall and climbing ivy blurred in the background, photographed in midday glare with crisp shadows.",
+      "A wooden-handled fork lies alone on a clean white marble countertop in a bright minimalist kitchen, with a frosted glass window softly blurred in the background, photographed from a high angle in natural light.",
+      "A rugged stainless steel camping fork is placed on a moss-covered log in a woodland clearing, with tall tree trunks shrouded in morning mist behind it and dappled sunlight creating soft highlights on the metal.",
+      "A small pink plastic fork rests across a weathered wooden deck plank, with a lush green hedge and soft out-of-focus flower blossoms in the background, bathed in warm golden hour light.",
+      "A gold-toned fork lies on a dark slate surface in a moody interior, illuminated by a single warm spotlight from the side, casting a long artistic shadow across the textured stone.",
+      "An antique brass fork leans diagonally against a smooth river rock embedded in wet sand, with a calm lake and a soft overcast sky stretching to the horizon in the background."
+    ]
+  },
+  "knife": {
+    "label": "knife",
+    "prompts": [
+      "A chef's knife with a dark wooden handle rests diagonally on a gray granite countertop in a sunlit modern kitchen, with a blurred window showing green trees and soft daylight in the background.",
+      "A folding pocket knife lies open on a moss-covered tree stump in a misty forest clearing, surrounded by scattered leaves and soft morning fog, with tall tree trunks fading into the background.",
+      "A hunting knife with a curved blade and brown leather-wrapped handle sits on a flat dark rock beside a shallow mountain stream, with clear rippling water and rounded pebbles visible in the background.",
+      "A large kitchen knife with a silver blade leans vertically against a white subway-tiled wall, casting a subtle shadow on the tiles, with a clean and bright mood captured from a low angle.",
+      "A heavy cleaver knife with a thick blade rests on a rustic wooden surface in a dimly lit countryside kitchen, framed by a textured plaster wall and warm candle-like lighting from the side.",
+      "A serrated bread knife lies across a plain stainless-steel tray, with a light dusting of flour on the surface and a softly blurred beige kitchen wall behind, photographed from directly overhead.",
+      "A fixed-blade knife with a black rubber grip is driven into a snow-covered tree stump in a quiet winter forest, with snowflakes falling and blurry evergreen branches in the background.",
+      "A survival knife with a partially serrated spine rests on a sandy riverbank, with dry grass tufts and a pebble-strewn shore behind it, captured in bright and harsh midday sunlight.",
+      "A small paring knife with a red plastic handle lies on a dark polished marble countertop in a dimly lit restaurant kitchen, with dramatic overhead lighting and a deep charcoal-colored background.",
+      "A utility knife with a worn tan handle sits on a bare wooden workbench scattered with fine sawdust, with a neutral gray wall behind and soft diffused daylight creating gentle shadows across the scene."
+    ]
+  },
+  "spoon": {
+    "label": "spoon",
+    "prompts": [
+      "A close-up photograph of a polished stainless steel spoon lying diagonally on a rustic wooden kitchen counter, lit by soft window light with a warm blurred kitchen wall in the background, and no other objects present.",
+      "A low-angle macro photo of a silver spoon resting in a patch of green grass near a garden path, with morning dew on the handle, long sunlight shadows, and blurred leafy foliage in the background, with no other objects.",
+      "A realistic photo of an antique brass spoon half-buried in dry sand on a quiet beach, with an overcast sky and soft blue-gray waves in the distance, captured from a low perspective with no other objects.",
+      "A large soup spoon placed on a gray stone slab in a sunny courtyard, with a blurred terracotta wall and climbing plant shadows behind it, photographed in bright natural daylight with no other objects.",
+      "A wooden spoon leaning upright against a textured whitewashed wall on a narrow wooden ledge, with bright midday sunlight creating a soft shadow, and no other objects in the scene.",
+      "An overhead photograph of a black-handled spoon resting on a patterned ceramic tile surface in a dimly lit room, with a shallow depth of field blurring the surrounding floor, and no other objects present.",
+      "A stainless steel spoon partially buried in fresh snow, with frost crystals forming on the handle, soft winter daylight, and blurred snowy yard with bare tree branches in the background, with no other objects.",
+      "A worn pewter spoon lying on a dark slate surface in a dimly lit professional kitchen, with dramatic side lighting, faint steam in the air, and a blurred stainless steel wall behind, with no other objects.",
+      "A lightweight titanium spoon floating in a shallow clear stream, with ripples around it, smooth pebbles beneath the water, warm sunlight reflecting off the surface, and a softly blurred riverbank in the background, with no other objects.",
+      "A matte black spoon resting on folded natural linen fabric on a rustic wooden table, with warm sunset light streaming across the scene and a plain plaster wall behind, with no other objects present."
+    ]
+  },
+  "bowl": {
+    "label": "bowl",
+    "prompts": [
+      "A single glossy white ceramic bowl sits alone on a gray stone kitchen counter near a bright window, with soft daylight casting a gentle shadow to the right and a cleanly blurred pale wall behind.",
+      "A single weathered stainless steel bowl half-buried in dry beach sand near calm turquoise water, with the bowl slightly tilted and soft overcast light highlighting its scratched surface.",
+      "A single matte black ceramic bowl lying on its side on a wet concrete path after rain, with puddles reflecting a gray overcast sky and the bowl's curved interior catching dull light.",
+      "A single weathered blue enamel bowl resting on a sunlit wooden fence rail in a rural field, with soft green grass and blurred treetops behind, bright summer sunlight, and a long shadow across the rail.",
+      "A single red plastic bowl tilted in a sunlit grassy field, partially hidden by a few out-of-focus blades of grass at the lower edge of the frame, with a vivid blue sky and small white clouds in the background.",
+      "A single rustic clay bowl sitting on a dark wooden shelf against a white plaster wall, lit by warm side light, with subtle dust motes in the air and strong shadows inside the bowl.",
+      "A single green ceramic bowl filled with clear water resting on a smooth river rock by a shallow forest stream, with softly blurred mossy rocks and leafy foliage in the background under dappled sunlight.",
+      "A single large copper bowl placed on a stone ledge in a narrow courtyard, with an ivy-covered brick wall behind and bright morning light raking across the wall, casting stretched reflections on the metal.",
+      "A single glass bowl on a white windowsill in warm afternoon sunlight, casting soft caustic highlights on the sill and window frame, with a blurred city skyline visible outside.",
+      "A single tiny ceramic bowl sitting on a rough gravel patch near a low stone wall, viewed from a slight side angle in overcast daylight, with muted autumn leaves scattered around and a shallow depth of field blurring the background."
+    ]
+  },
+  "banana": {
+    "label": "banana",
+    "prompts": [
+      "A single ripe banana lying across weathered wooden deck planks, its yellow skin marked with natural brown speckles, soft morning sunlight casting a long shadow, with a blurred green garden foliage background, shot from a low angle with shallow depth of field.",
+      "One banana half-buried in fine white sand near the water's edge on an empty beach, the ocean surface and pale blue sky blurred behind it, bright midday sunshine, natural reflections on wet sand, realistic beach photography.",
+      "A single green banana resting on a smooth concrete surface in front of a large plain light-gray wall, diffused overcast daylight, slight camera tilt, a few raindrops on its skin, photorealistic.",
+      "A single banana lying on dark wet soil among scattered pebbles and soft green moss, with tropical leaves out of focus in the background, dramatic moody rainforest lighting, light rain, shallow depth of field.",
+      "A single yellow banana on rough asphalt pavement in the late afternoon, sun low in the sky casting a long shadow, blurred dry grassland and distant trees in the background, high-angle street-level view, realistic photograph.",
+      "One banana placed on a large flat gray rock beside a calm mountain stream, water surface reflecting soft clouds, overcast daylight, smooth rock texture in the foreground, soft-focus evergreen forest shoreline in the background.",
+      "A single banana lying on fresh snow in a quiet snowy field, pale blue winter sky and softly falling snowflakes in the background, low golden-hour sunlight, long blue shadows, slight wide-angle perspective.",
+      "A single ripe banana on a narrow brick ledge with a blurred green hedge behind it, warm evening side light, golden skin with a few dark spots, close profile view, realistic outdoor photograph.",
+      "A macro photograph of a single banana curved upward on a matte terracotta tile floor, dramatic raking light from one side emphasizing its texture, plain beige wall fading into shadow in the background, photorealistic.",
+      "A single banana standing upright against the base of a rough tree trunk, surrounded by scattered fallen leaves and patches of green moss, dappled sunlight filtering through a forest canopy, natural muted colors, realistic photography."
+    ]
+  },
+  "apple": {
+    "label": "apple",
+    "prompts": [
+      "A close-up photograph of a single red apple resting on a weathered wooden fence rail, with soft green and golden foliage bokeh in the background and warm afternoon sunlight.",
+      "A top-down view of one green Granny Smith apple lying on wet dark asphalt after a rain shower, with shallow puddles reflecting the overcast sky.",
+      "A side profile of a single yellow apple on a patch of dry autumn grass, warm late-afternoon sunlight casting a long shadow, and a blurred weathered stone wall in the background.",
+      "A low-angle photograph of one ripe red apple still attached to a sparse tree branch against a clear blue sky, with a few green leaves around it and no other fruit visible.",
+      "A single half-rotten brownish apple lying in sandy soil near a wooden post, with sparse dry grass and pebbles around it under harsh midday sunlight.",
+      "A close-up of a single glossy red apple balanced on a smooth grey boulder at the edge of a shallow creek, with soft-focus ripples and rounded pebbles in the background.",
+      "A single small green apple on a weathered concrete windowsill, with raindrops on the surface and a blurred distant city skyline in the background.",
+      "A photograph of a single green-and-red striped apple lying in a patch of snow near bare tree branches, with cold overcast light and a soft winter atmosphere.",
+      "A single red apple placed on a weathered wooden deck in a sunny backyard, with blurred grass and a plain beige wall in the background.",
+      "A single red apple floating in a shallow natural pool of clear water, surrounded by smooth stones and soft-focus greenery in the background."
+    ]
+  },
+  "sandwich": {
+    "label": "sandwich",
+    "prompts": [
+      "A close-up photograph of a classic ham and cheese sandwich with fresh lettuce and tomato, sliced diagonally, resting on parchment paper on a sunlit grassy lawn, with soft-focus trees and a clear blue sky in the background.",
+      "A wide-angle view of a thick club sandwich with turkey, bacon, avocado, and sprouts, held together by a wooden toothpick, sitting on a flat gray rock beside a gently flowing stream, with blurred pebbles and bokeh water in the background.",
+      "A top-down shot of a grilled vegetable sandwich with melted cheese and roasted red peppers, cut in half and placed on an open paper wrapper on warm golden sand, with a blurred ocean shoreline and a soft overcast sky in the background.",
+      "A low-angle photograph of a gourmet BLT sandwich on artisan sourdough bread, stacked with crispy bacon and ripe tomato, sitting on a clean concrete windowsill with a softly blurred city skyline and hazy morning light in the background.",
+      "An eye-level photo of a peanut butter and jelly sandwich on soft white bread, wrapped in clear plastic, resting on wax paper on a plain kitchen counter, with a softly blurred neutral tiled wall and warm afternoon sunlight in the background.",
+      "A candid street-style shot of a deli-style Italian sub sandwich with salami, pepperoni, provolone, and pepperoncini, wrapped in white deli paper, resting on a rustic wooden crate on a brick-paved street in dappled shade, with a blurred brick wall and green foliage in the background.",
+      "A forest-floor photograph of a hearty grilled cheese sandwich with a golden-brown crust, cut into triangles, resting on a paper napkin on a patch of mossy ground, with sunbeams filtering through leaves and a soft-focus woodland backdrop.",
+      "A close-up photograph of a smoked turkey and swiss sandwich on a buttered croissant, placed on a small ceramic plate atop a weathered wooden barrel, in a blurred outdoor courtyard with warm string lights and a lush green hedge in the background.",
+      "A high-angle view of a cold cut turkey and cheese sandwich with lettuce and mayo, wrapped in clear plastic, lying on a red and white picnic blanket spread over clover in a sunny meadow, with rolling green hills and dramatic white clouds in the background.",
+      "A winter scene showing a roast beef sandwich with horseradish sauce on a crusty baguette, cut diagonally and laid on a snow-covered wooden fence rail, in a snowy field with bare trees and pale winter sunlight in the background."
+    ]
+  },
+  "orange": {
+    "label": "orange",
+    "prompts": [
+      "A macro close-up of a single ripe orange with dimpled, glossy orange peel, resting on a weathered wooden fence railing, with a blurred green pasture and a bright blue sky in the background, golden hour sunlight casting a long shadow.",
+      "One fresh navel orange sits in the middle of an empty sandy beach, gentle ocean waves blurred in the background, soft overcast daylight creating a subtle reflection on the wet sand near the fruit.",
+      "A top-down view of a single orange on a rough concrete terrace floor with faint water stains, surrounded by bare concrete and a sunlit white stone wall in the background, sharp daylight and soft shadows.",
+      "A single orange lies on a patch of dry brown grass at the edge of a dirt trail, with a soft-focus dense forest background, late afternoon sunlight filtering through distant trees, the fruit's textured skin clearly visible.",
+      "One orange is balanced on a smooth gray rock beside a calm mountain lake, with the blurred reflection of pine trees on the water surface and misty mountain ridges in the distance, cool overcast light.",
+      "A low-angle shot of a single orange hanging from a leafy branch, backlit by a bright hazy sky, shallow depth of field accentuating the fruit's round shape, with green leaves and twigs around it.",
+      "An orange rests on a weathered wooden deck near a plain white stone wall, with empty blurred background and warm side lighting, the fruit's orange color contrasting with the neutral wood grain.",
+      "A single orange lying on a sun-baked asphalt road with fine cracks, a blurred green median strip and clear blue sky in the background, harsh overhead sunlight producing a crisp shadow beside the fruit.",
+      "One orange sits on a corrugated metal sheet leaning against a rough plaster wall, with a gravel ground and dry weeds in the background, bright daylight and moderate shadows emphasizing the fruit's round form.",
+      "A slightly overripe orange with soft spots and muted color rests on a bed of smooth pebbles, with a blurred riverbank and slow-moving water in the background, evening twilight casting a warm blue glow."
+    ]
+  },
+  "broccoli": {
+    "label": "broccoli",
+    "prompts": [
+      "A single fresh broccoli head with tightly packed dark green florets and a pale green stalk lying on damp dark soil in a vegetable garden, photographed in extreme close-up, soft overcast light, with blurred green leaf texture and earth in the background, no other objects visible.",
+      "One whole broccoli head with a thick stem and dense green crown casts a soft shadow on a smooth gray concrete surface outdoors, captured from directly above against a plain pale concrete background, bright natural daylight, no other objects present.",
+      "A single broccoli plant with one compact green head grows alone in an open farm field, low camera angle looking slightly upward, dark soil and small pebbles around the base, clear blue sky with light clouds behind, warm afternoon sunlight, no other plants or objects nearby.",
+      "A raw broccoli head rests on a weathered wooden crate outdoors, with a few pieces of straw scattered around it on the wood, side view, golden hour sunlight casting long shadows, a dark blurred barn wall in the background, no other objects included.",
+      "A single broccoli head sits directly on a spotless white marble countertop, plain light gray wall behind, soft diffused window light from the left, medium shot, shallow depth of field, no other items in view.",
+      "One broccoli head sits on a bed of crushed ice on a stainless steel tray, background is a blurred white tiled wall, cool ambient market-style lighting, water droplets on the florets, no other objects visible.",
+      "A fresh broccoli head with glistening water droplets lies on a piece of burlap fabric spread over rough wooden boards, low side angle, rainy muted lighting, dark plain background, no other objects.",
+      "A single broccoli head rests on a large flat gray rock beside a calm stream, blurred water surface and soft forest greenery in the background, overcast daylight, medium shot, no other objects present.",
+      "A single broccoli head placed on a piece of brown kraft paper on a wooden floor, photographed from a 45-degree angle, bright directional sunlight with strong shadows, empty concrete wall background, no other objects.",
+      "One broccoli head rests on wet cobblestones in an empty narrow alley at dusk, blue hour lighting with a soft glow, blurred old stone wall and mist in the background, no other objects visible."
+    ]
+  },
+  "carrot": {
+    "label": "carrot",
+    "prompts": [
+      "A single fresh carrot partly buried in dark garden soil, its green leafy crown still attached, photographed close-up in a sunlit vegetable patch with blurred green leaves and soft earth in the background.",
+      "One long orange carrot with dirt specks resting diagonally on a weathered wooden windowsill outdoors, captured under overcast daylight with a blurred rustic brick wall and pale sky behind it.",
+      "A single carrot standing upright in loose moist soil, viewed from a low angle against a bright blue sky and soft out-of-focus tree line, midday sunlight creating a sharp realistic farming scene.",
+      "A macro shot of one carrot lying on a rough concrete path, surrounded by fine dust and small pebbles, warm golden hour sunlight casting a long shadow across the ground, with blurred grass and tree trunks in the background.",
+      "One whole carrot partially submerged in shallow clear water near a sandy riverbank, sun sparkles forming on the water surface, wet sand and rounded pebbles visible around it, shot in bright natural daylight.",
+      "A single clean orange carrot placed on a plain ceramic kitchen counter, soft diffused window light falling across its surface, minimal white tile backsplash and empty neutral background in the frame.",
+      "One slender carrot half-buried in dry cracked earth, with a small mound of soil beside it, wide shot of an empty open field under a warm afternoon sky, dusty texture and vivid natural colors.",
+      "A single organic carrot with twisted roots and leafy green top resting on natural burlap fabric on the ground, shot straight-on with a softly blurred beige wall and gentle indoor lighting.",
+      "One carrot lying on wet black asphalt after a rain shower, its surface slightly glossy with water droplets, low camera angle showing the wet road texture and overcast sky reflections in puddles.",
+      "A top-down photograph of one large carrot placed on pale sand, fine sand grains and a few tiny pebbles scattered around, bright sunlight and clear blue sky filling the edges of the frame."
+    ]
+  },
+  "hot dog": {
+    "label": "hot dog",
+    "prompts": [
+      "A single hot dog in a soft white bun with a squiggle of yellow mustard, resting on a plain paper plate on a green picnic blanket in a sunny park, with blurred trees and a bright blue sky in the background.",
+      "At an outdoor evening fair, one hot dog with red onions and a drizzle of ketchup sits in a fluted cardboard serving tray on a weathered wooden railing, with colorful blurred carnival lights and a dark night sky behind it.",
+      "A close-up photo of a single hot dog wrapped in white butcher paper, placed on a wide concrete windowsill in a light rain, with a blurred wet city street, shiny asphalt, and soft neon reflections in the background.",
+      "One hot dog in a steamed bun sits on a paper tray on a snow-covered stone ledge in a snowy park, with bare birch trees, falling snow, and soft white winter light filling the background.",
+      "A single hot dog with bright yellow mustard and pickle relish lies on an open paper wrapper on dry sand near the shore, with gentle ocean waves, soft foam, and a hazy midday beach backdrop.",
+      "One hot dog on a brown paper tray on a rustic wooden tabletop outside a small desert roadside stand, with warm late-afternoon sunlight, cactus silhouettes, and a distant empty highway in the background.",
+      "A top-down view of a single hot dog with sauerkraut on a cardboard plate in the center of a blue and white checkered picnic blanket, surrounded by green grass and tiny wildflowers under soft daylight.",
+      "A single hot dog on a paper napkin on a low stone wall in an autumn park, covered with scattered fallen leaves, with golden trees and a winding walking path blurred in the background.",
+      "One hot dog, lightly charred and split at the end, lies diagonally on a plain white ceramic plate on a stainless steel countertop, with a clean light-gray wall and soft window light behind it.",
+      "A single hot dog with a smear of spicy brown mustard, served in a white paper boat on a metal shelf in front of a blurred empty food market, with hanging bare bulbs and warm morning light in the background."
+    ]
+  },
+  "pizza": {
+    "label": "pizza",
+    "prompts": [
+      "A whole pepperoni pizza with bubbling cheese and crispy pepperoni edges, sitting on a wooden cutting board placed on a smooth gray concrete countertop, with a soft-focus pale brick wall in the background, illuminated by warm directional light.",
+      "An overhead shot of a margherita pizza on a large ceramic plate centered on a dark slate surface, surrounded by gentle shadows, with a clean, softly blurred light gray background, photorealistic.",
+      "A thick-crust vegetarian pizza with zucchini and tomatoes resting on an open cardboard pizza box lying on green grass in a sunny park, with blurred trees and a blue sky in the distance.",
+      "A close-up side view of a slice of pepperoni pizza tilted upward, resting on a sheet of parchment paper on a rustic wooden board, placed on a cobblestone path outdoors, with soft overcast daylight and a blurred stone wall behind.",
+      "A whole Hawaiian pizza on a shiny metal baking tray, set on a white marble countertop, with a matte black kitchen wall behind, bright even lighting and a crisp focus on the melted cheese and ham pieces.",
+      "A rustic sourdough pizza on a wooden pizza peel leaning against a rough-hewn timber wall, with a shallow depth of field highlighting the pizza and turning the timber planks into blurred texture, shot at eye level.",
+      "An aerial perspective of a barbecue chicken pizza with red onions and cilantro, placed on a black steel cooling rack on a stone slab, with a blurred beige linen fabric background and soft diffused lighting.",
+      "A pizza with prosciutto and arugula on a long wooden board, placed on a bed of fresh green leaves lying on sandy ground at a beach, with the blurred blue ocean and overcast sky in the background.",
+      "A cheese pizza with golden-brown blistered crust on a round pizza stone, set on a low flat rock by a stream, with softly blurred water and mossy stones in the background, natural daylight.",
+      "A full pizza with spicy salami and olives on a piece of butcher paper spread over a dark metal surface, with a clean concrete wall behind and a single hard spotlight creating dramatic shadows."
+    ]
+  },
+  "donut": {
+    "label": "donut",
+    "prompts": [
+      "A close-up photo of a single glazed donut with rainbow sprinkles resting on parchment paper on a stainless steel counter, with a softly blurred artisan bakery shelf in the background and warm side lighting.",
+      "A low-angle photo of a powdered sugar donut lying on a red-and-white checkered cloth spread on lush green grass, with bright morning sunlight filtering through distant trees.",
+      "A photo of a single chocolate-frosted donut sitting on a paper napkin on a dark granite countertop, with a blurred modern café interior behind it, lit by soft daylight from a window.",
+      "A photo of a cinnamon-sugar donut resting on a small cardboard bakery box lid on a weathered wooden windowsill, with rain-streaked window panes and a blurred view of city buildings outside in overcast light.",
+      "A 45-degree-angle photo of an iced donut with glossy vanilla frosting placed on a white ceramic plate on a marble surface, with shallow depth of field and soft golden light from blurred bakery shelves in the background.",
+      "A photo of a plain glazed donut sitting on a small piece of brown paper on warm beach sand, with the blue ocean and soft waves blurred in the background under bright, sunny skies.",
+      "A photo of a jelly-filled donut dusted with powdered sugar resting on a metal cooling rack in a bright, empty kitchen, with a clean white wall and a softly blurred window providing natural daylight.",
+      "A photo of a dark chocolate donut with crushed nuts sitting on a wooden serving board placed on a stone ledge in a courtyard, with green ivy and a blurred stone wall in the background.",
+      "A photo of a maple-glazed donut lying on a leaf-strewn dirt path in an autumn park, with fallen leaves and softly blurred tree trunks in the background under diffused overcast light.",
+      "A photo of a frosted donut with rainbow sprinkles resting on a small cardboard tray on the ground near a shallow puddle reflecting the gray sky, with a blurred empty pedestrian area and a red brick wall in the background."
+    ]
+  },
+  "cake": {
+    "label": "cake",
+    "prompts": [
+      "A single whole round vanilla cake with smooth white buttercream frosting and a fresh strawberry on top sits on a small glass cake stand inside a wooden bakery display case, with blurred shelves and warm ambient lighting in the background.",
+      "A close-up photograph of a slice of homemade spice cake with cream cheese frosting and visible walnut pieces, served on a plain white square ceramic plate resting on a white marble kitchen counter, with a softly blurred pale gray wall and gentle daylight in the background.",
+      "An overhead shot of a whole chocolate birthday cake with glossy dark ganache and a single lit golden candle on top, placed on a large wooden cutting board that sits on a woven picnic blanket spread over green grass, with scattered sunlight filtering through tree leaves and soft green bokeh in the background.",
+      "A tall three-tier wedding cake with white fondant and delicate sugar flowers around each tier, standing on a polished silver cake stand, photographed against a plain ivory studio wall, with soft diffused studio lighting and a gentle shadow cast behind the cake.",
+      "A thick wedge of red velvet cake with cream cheese frosting and red cake crumbs, resting on a small white saucer placed on a dark wooden shelf, with blurred warm fairy lights and a charcoal brick wall in the background, shallow depth of field.",
+      "A whole Bundt cake with pale lemon glaze dripping down its sides, displayed on a tall footed cake pedestal at the center of a dark stone kitchen island, with a sunlit window and a blurred white kitchen cabinet in the background.",
+      "A whole rustic plum cake baked in a black cast-iron skillet, set on a flat wooden crate on the grass in a sunny orchard, with blurred green foliage in the background, golden hour sidelight highlighting the cake's uneven rustic top.",
+      "A single dark chocolate layer cake with a cracked rustic ganache surface, placed on a plain ceramic cake stand against a dark charcoal wall, lit by a single warm spotlight from the left, with deep shadows and a moody atmosphere.",
+      "A slice of classic vanilla layer cake with yellow sponge and chocolate frosting, left on a small ceramic plate on a white windowsill, with raindrops on the glass and blurred autumn leaves in soft golden light outside.",
+      "A whole naked cake with alternating layers of sponge and whipped cream, topped with fresh figs and blackberries, sitting on a marble pedestal on a white stone countertop, with a clean beige wall and soft overcast daylight from a large window in the background."
+    ]
+  },
+  "chair": {
+    "label": "chair",
+    "prompts": [
+      "A single weathered wooden chair standing alone on a sandy beach at sunset, with gentle ocean waves and a clear orange sky in the background, captured from a low three-quarter angle.",
+      "One white plastic chair sitting on a lush green lawn near a dense forest edge, the background softly blurred into abstract green and brown vegetation textures, photographed from a side view in midday sunlight.",
+      "A single brown leather armchair placed in a bright, empty room with a plain white wall and light wooden floorboards, soft daylight streaming from a window on the left, creating subtle shadows, viewed from the front.",
+      "A black mesh office chair on a concrete rooftop with a dramatic overcast sky and distant city skyline silhouettes, the chair facing left, captured from a high-angle perspective.",
+      "A wooden rocking chair on a snow-covered wooden porch, overlooking a white snowy field and bare tree branches in the distance, cold blue daylight, photographed from a close low angle.",
+      "A red metal chair standing against a rough brick wall in a narrow empty alley, with a patch of sky visible far above, shot from a slightly tilted low angle under bright afternoon light.",
+      "A canvas folding chair set on a sand dune in a vast desert, with rolling sand ridges and a hazy beige sky, warm sunlight and long shadows, captured from a distance with the chair as the sole focal point.",
+      "A sculptural rattan chair with curved arms placed in a corner of a bright concrete room, a large soft shadow falling across the wall and floor, natural daylight from a skylight, seen from a three-quarter view.",
+      "A vintage metal chair in a dimly lit empty warehouse with a bare concrete floor, a single overhead light creating a dramatic spotlight, viewed from above with the chair slightly off-center.",
+      "A rustic wooden chair with bark-like texture placed in a misty forest clearing, surrounded by soft green foliage and tree trunks, fog diffusing the light, captured from a close-up low angle."
+    ]
+  },
+  "couch": {
+    "label": "couch",
+    "prompts": [
+      "A large beige fabric couch with a rounded back sits centered in a sunlit minimalist room, facing a plain white wall with a wide window to its left revealing blurred green garden foliage and soft daylight pooling on the light hardwood floor.",
+      "An overhead view of a dark gray couch with three cushions placed against a bare concrete wall in a dim industrial loft, with a single overhead pendant light creating a pool of warm light on the polished concrete floor.",
+      "A navy blue leather couch photographed from a low front angle on an open tiled patio at golden hour, with timber decking in the foreground and a soft-focus background of sand dunes and sea horizon.",
+      "A cream-colored couch with wooden armrests sits diagonally in a cozy cabin interior, seen through a high-angle wide shot; rustic wooden wall planks, a large window with blurred pine forest, and warm afternoon light on the planked floor fill the scene.",
+      "A close-up side view of an olive green couch with a worn corduroy texture, placed on a smooth cement floor in front of a plain pale gray wall with a soft shadow cast from a nearby high window.",
+      "A white slipcovered couch in a bright beachfront room, photographed from a 45-degree front side angle, with sheer curtains glowing in sunlight and a backdrop of a blurred white wall and pale wooden floor.",
+      "A compact mustard yellow couch sits against a rustic brick wall inside an empty loft space, evening sunlight rakes across its textured upholstery, and dusty wooden floorboards stretch toward a blurred sliding glass door in the background.",
+      "A charcoal gray modular couch with an L-shaped section photographed from a high corner angle in a spacious, unfurnished white studio, with soft diffused daylight from skylights casting gentle gradients across the floor.",
+      "A tan leather couch is placed in a quiet courtyard under dappled shade from large tree leaves, captured in front view with white plaster walls behind, warm raking sunlight, and scattered fallen leaves on the stone floor.",
+      "A pale pink couch with rolled arms stands alone in a narrow, empty attic room with a slanted white ceiling and exposed wooden beams, one small dormer window illuminating the scene with soft overcast light."
+    ]
+  },
+  "potted plant": {
+    "label": "potted plant",
+    "prompts": [
+      "A photograph of a healthy potted plant with large split monstera leaves in a white ceramic pot placed on a sunlit wooden windowsill, with a softly blurred beige wall and warm window light in the background.",
+      "A tall potted plant with slender pointed leaves in a terracotta clay pot standing on a polished stone floor in the corner of an empty minimalist room, with pale gray walls and soft natural side lighting.",
+      "A small potted succulent with plump green leaves in a shallow gray concrete pot resting on a weathered wooden step, with a blurred sunlit courtyard and stone pavement behind it.",
+      "A close-up photograph of a potted plant with trailing vines cascading from a hanging woven basket against a plain white wall, with clean empty floor and soft even daylight.",
+      "A potted fern with bright green fronds in a dark plastic pot sitting on a gravel path beside a low stone wall, with a blurred natural backdrop of trees and shrubs in soft morning light.",
+      "A top-down photograph of a round potted plant with rosette-shaped leaves in a patterned ceramic pot placed on a plain concrete floor, with one long soft shadow stretching across the empty background.",
+      "An oversized potted plant with silvery green olive-like leaves in a tall metal planter standing on a polished concrete veranda, with an open view of softly blurred hills and an evening sky behind it.",
+      "A potted plant with large tropical leaves in a woven basket container sitting on a shallow wooden crate against an empty warm terracotta wall, with dappled sunlight and leaf shadows on the surface.",
+      "A rain-splashed potted plant with small glossy green leaves in a glazed blue pot on a wet stone doorstep, with a blurred gray background of an empty cobblestone lane and an overcast sky.",
+      "A potted plant with spiky aloe leaves in a white rectangular planter on an otherwise empty wooden deck, with low sunset light casting a long shadow and a softly blurred wooden fence and sky in the background."
+    ]
+  },
+  "bed": {
+    "label": "bed",
+    "prompts": [
+      "A neatly made wooden-framed double bed with a white quilt and two light gray pillows in a bright, sunlit bedroom with plain white walls and a large muted window showing blurred leafy greenery outside; the bed is viewed from the foot at eye level, with crisp natural daylight, soft shadows, and a polished hardwood floor.",
+      "A rustic wrought-iron bed with a moss-green duvet and a rumpled white sheet, set against a bare exposed-brick wall in an aged farmhouse bedroom; photographed from a low side angle in warm late-afternoon light, with a worn wooden plank floor and slight dust motes in the air.",
+      "An extra-large king bed with a low oak platform frame, dressed in all-white linen bedding, positioned in a bright minimalist bedroom with matte white walls and a floor-to-ceiling window showing only a soft blue sky; viewed from above at a 45-degree angle, with soft diffused daylight and gentle shadows across the mattress.",
+      "A vintage brass bed with a scalloped headboard, an off-white patchwork quilt, and a single sleeping pillow, occupying a cozy attic bedroom corner with a sloped wooden ceiling and a small round window; viewed from the side with shallow depth of field, moody window light from the right, and a dusty wooden floor.",
+      "A modern low-profile bed covered with a charcoal gray textured throw and a folded beige blanket, in a compact studio apartment; the bed sits against a plain cement wall with a large abstract gray shadow cast from an unseen window, shot straight-on from a medium distance in overcast daylight.",
+      "An unmade queen bed with a blonde wood headboard, tangled white sheets, and a mustard-yellow blanket, photographed from the side at a medium distance with the whole bed in frame; the background is a sage-green wall with vertical shadows from window blinds, and the light is bright but diffused.",
+      "A white-upholstered bed with a curved headboard, fluffy white comforter, and a neutral taupe throw, placed in a sun-soaked hotel bedroom with warm beige walls and a blurred beige curtain backdrop, captured from a high corner angle with natural light and soft shadows.",
+      "A compact single bed with a gray metal frame, navy blue duvet, and a small rectangular pillow, placed against a light gray wall in a clean spare room; the photo is taken from an elevated eye-level view with bright overhead lighting and a bare concrete floor.",
+      "A low tatami-style bed with a thin mattress, light beige sheets, and a woven texture blanket, nestled on a bare wooden floor in a Japanese-style room with a shoji screen; soft natural light filters through the screen, and the bed is viewed from a low corner angle.",
+      "A weathered cabin bed made of thick dark logs with a plaid red-and-black blanket and a plain burlap pillow, placed in a rustic log cabin bedroom with wooden walls and a small diagonal window; viewed from the foot of the bed in soft warm evening glow, with a patch of snow visible outside the window."
+    ]
+  },
+  "dining table": {
+    "label": "dining table",
+    "prompts": [
+      "A solitary rectangular dining table made of light pine stands on bare wooden floorboards in a bright, empty dining room, photographed straight-on from a low angle with a white wall and a tall window behind it.",
+      "A circular dark oak dining table with a smooth polished top occupies the center of a softly lit empty alcove, viewed from a high corner angle, with a warm pendant light and textured plaster wall in the background.",
+      "A weathered teak dining table sits on a stone patio beside a low stucco wall, with blurred sand and ocean beyond, captured from a three-quarter view in late afternoon sunlight.",
+      "A large old farmhouse dining table with visible grain and scuff marks fills the foreground of a rustic room with rough plaster walls and a small dusty window, shot from a slight overhead angle with soft daylight entering from the left.",
+      "A compact white dining table with tapered legs is placed against a pale gray wall in a minimalist dining area, seen from a side angle with even lighting and a faint shadow cast on the wall.",
+      "A glass-topped dining table with a brushed metal base catches bright morning sun in a sunroom corner, with large windows, sheer curtains, and blurred green foliage outside, photographed from a low close viewpoint.",
+      "A massive reclaimed wood dining table stands in an otherwise empty loft under a single industrial pendant light, viewed from a steep top-down angle with long shadows raking across the concrete floor.",
+      "A rustic dining table covered with a linen tablecloth and no other items occupies a softly blurred indoor space with warm beige walls and a tall narrow window, captured at eye level in dim golden-hour light.",
+      "A dark wooden dining table with a reflective surface stands on a wet stone terrace after a rain shower, photographed from a low side angle with overcast light and a damp plaster wall behind it.",
+      "A carved dark-wood dining table fills a dim historic dining room, photographed from a corner perspective with only a narrow beam of window light crossing the tabletop and deep shadows over the empty room."
+    ]
+  },
+  "toilet": {
+    "label": "toilet",
+    "prompts": [
+      "A white two-piece toilet with a closed lid and a chrome flush button on the side of the tank, viewed from a low front angle in a small empty bathroom, with plain beige wall tiles, light gray floor tiles, and bright even ceiling light casting a soft shadow beneath the bowl.",
+      "A wall-hung white toilet with a narrow tank and open seat, photographed from a side profile against a rough textured concrete wall and a dark slate tile floor, warm afternoon sunlight from a high frosted window creating a long diagonal shadow across the wall.",
+      "A white toilet in an otherwise empty open public restroom with glossy white subway tiles on the walls and a polished concrete floor, seen from behind and to the left with the lid up, lit by cool fluorescent ceiling panels, with faint reflections on the slightly damp floor.",
+      "A pale ivory vintage toilet with a tall tank, a pull-chain flush handle, and a dark wooden seat, photographed from a three-quarter front view in an old bathroom with pastel green painted walls and black-and-white checkered floor tiles, soft diffuse daylight from a small obscured window and subtle film grain.",
+      "A modern matte-black toilet with a slim integrated tank and closed lid, centered in a minimalist room with large-format gray wall panels and matte black floor tiles, cool dim ambient lighting, a visible shadow under the fixture, and the camera at waist height.",
+      "A top-down view of a white toilet with the lid open and the seat raised, showing the porcelain rim and water in the bowl, surrounded by hexagonal white floor tiles, bright even light from a skylight above, and the toilet casting a soft shadow to one side.",
+      "A close-up low-angle photograph of an off-white porcelain toilet with a rounded bowl and a high tank, set against rustic exposed brick and a weathered wooden floor, warm tungsten light, soft shadows, and a slightly dusty porcelain surface.",
+      "A compact light-gray corner toilet with a triangular tank and open seat, photographed at eye level in a bright Scandinavian-style bathroom with white painted horizontal wood panels and a pale oak floor, clean and empty, soft natural daylight creating an airy minimalist atmosphere.",
+      "A white toilet centered at the far end of a narrow empty bathroom, viewed in one-point perspective with tiled walls on both sides and a pale stone floor, cool blue-gray light, the toilet fully visible and casting a faint shadow.",
+      "A photograph with slight motion blur of a white toilet with the seat down, taken from a high side angle in a dim bathroom with gray textured plaster walls and a raw concrete floor, moody side lighting, with subtle focus on the toilet tank."
+    ]
+  },
+  "tv": {
+    "label": "tv",
+    "prompts": [
+      "A wall-mounted flat-screen TV in a brightly lit empty living room with a plain white wall and light oak hardwood floor, the TV displays a smooth blue gradient, seen from directly in front at eye level.",
+      "A large curved-screen TV mounted on a dark slate accent wall in a dimly lit empty home theater room with no furniture, the screen glowing with abstract orange and pink light, captured from a low angle.",
+      "An old bulky CRT television sitting on a bare concrete floor in a sparsely furnished industrial basement, illuminated by a single shaft of daylight from a small window, the screen reflecting a warm light patch.",
+      "A modern slim TV mounted high on a rough white plaster wall in an otherwise empty art gallery with spotlights overhead, the screen turned off and dark, viewed from slightly below.",
+      "A television on a minimalist wooden stand against a sage green wall in a quiet lounge with soft daylight from a frosted window and no other furniture, the TV showing a static gray noise pattern.",
+      "An angled view of a flat-screen TV mounted on a warm exposed brick wall in a renovated loft, late afternoon sunlight casting shadows across the empty wooden floor, the screen switched off.",
+      "A compact TV placed on the floor of a small empty log cabin interior with wooden walls and a patterned rug, the screen displaying abstract blurred green and blue shapes, shot from a three-quarter angle at close range.",
+      "A television in a pale blue room with a blurred rainy window in the background, the TV is the only clear focal point, its screen turned off with a subtle reflection of soft window light.",
+      "A wall-mounted TV in a narrow empty corridor with plain beige walls and a glossy ceramic tile floor, bright ceiling lights creating a reflection on the screen, captured straight-on in a symmetrical composition.",
+      "An old television resting on a wooden crate in a sunlit workshop with a corrugated metal wall, the screen showing colorful test pattern bars, photographed in natural side lighting."
+    ]
+  },
+  "laptop": {
+    "label": "laptop",
+    "prompts": [
+      "A silver laptop with its lid slightly open, sitting alone on a minimalist wooden desk in a bright home office, large window with softly blurred green trees and white sky behind, warm natural sunlight, empty desk surface, photorealistic photography.",
+      "A closed black laptop lying on a polished concrete floor in a sunlit industrial loft, exposed brick wall and massive factory window casting diagonal shadows across the room, matte black surface in crisp focus, no other objects.",
+      "A rugged gray laptop open on a worn wooden workbench in a dim workshop, illuminated by a single overhead lamp, scattered wood shavings and dust around it, dark walls and blurred timber texture in the background, shallow depth of field.",
+      "A white laptop closed on a clean white marble countertop in a bright modern kitchen, frosted glass cabinet doors and pendant lights softly blurred in the background, cool daylight, empty countertop expanse, realistic photo.",
+      "An old thick laptop with a scuffed gray lid resting on a rustic wooden windowsill, rain-streaked window panes behind it, blurred garden bokeh in muted overcast light, damp atmosphere, no other objects visible.",
+      "A laptop viewed from the back, its screen facing away and displaying a simple blue abstract wallpaper, placed on a glossy black desk against a plain white wall in a modern office, dramatic soft side lighting, empty desk.",
+      "A silver laptop half-open on a light wooden floor in a cozy minimalist bedroom, plain white wall and a window with sheer curtains in the background, warm golden hour light from the window, the room otherwise empty.",
+      "A matte black laptop open at a 90-degree angle on a smooth flat stone outdoors, bright sunny day, clear blue sky and blurred mountain ridges in the background, sharp sunlight and strong shadows, only the laptop on the stone.",
+      "A metallic gold laptop closed on a moss-covered rock in a forest clearing, sunbeams filtering through green leaves, blurred natural woodland background with ferns and tree trunks, dappled light and scattered fallen leaves.",
+      "A pink laptop open on a soft pastel rug in a bright minimalist room, plain warm white wall and a large window with white linen curtains, soft indirect natural light, gentle shadows, the room contains no furniture besides the laptop."
+    ]
+  },
+  "mouse": {
+    "label": "mouse",
+    "prompts": [
+      "Macro photograph of a glossy black computer mouse with a red scroll wheel and white side buttons resting on a plain gray cloth mouse pad, centered on an otherwise empty light oak desk, with a softly blurred white wall illuminated by warm daylight from a window out of frame, shot from a three-quarter angle.",
+      "Top-down photograph of a matte white wireless computer mouse placed alone on a rough concrete floor in an empty, vehicle-free parking garage, with bare concrete pillars and fluorescent ceiling lights blurred in the background, the mouse casting a soft shadow.",
+      "Low-angle photograph of a dark gray ergonomic computer mouse with a textured thumb rest and a short braided cable, sitting on a dark walnut desk surface, with a plain beige wall and warm afternoon sunlight casting a long mouse shadow across the wood.",
+      "Outdoor photograph of a bright red rubber-coated computer mouse partially tucked under a few green leaves, resting on a wide wooden deck railing in a sunny backyard, with blurred green shrubs and a pale blue sky in the background, captured from a low side angle under warm morning sunlight.",
+      "Close-up photograph of a blue computer mouse with textured rubber grips and a dusty glossy surface, sitting on a plain cream-colored fabric desk pad, with a softly blurred linen curtain and cool morning light streaming from an unseen window in the background, mouse facing left.",
+      "Side-view photograph of a sleek silver computer mouse with a black scroll wheel on a bare glossy white kitchen countertop, with an out-of-focus plain ceramic tile backsplash and cool diffused light.",
+      "Wide shot of a white computer mouse with a black scroll wheel and a coiled cable lying alone on a wide wooden work surface in a bare, dimly lit workshop with an exposed brick wall and a single overhead lamp; the mouse is small in the frame but clearly visible at the center.",
+      "Top-down close-up of a military green computer mouse with a raised honeycomb-textured shell and a red DPI button, placed alone on a dark slate tile floor in an empty warehouse, with a bare concrete wall and a single shaft of light from a high window in the background.",
+      "Photograph of a pink computer mouse with a braided white cable and a glossy finish, lying on its side on a clean white ceramic tile floor in a bright empty room corner, framed diagonally from a high angle, with two pale gray walls and soft indirect daylight in the background.",
+      "Moodily lit photograph of a matte black computer mouse on a deserted rain-soaked concrete sidewalk, with wet asphalt and shallow puddles reflecting a gray sky; the dark building facade behind is softly blurred by a slight camera shake, while the mouse stays in sharp focus, captured from a close high-angle view in light rain."
+    ]
+  },
+  "remote": {
+    "label": "remote",
+    "prompts": [
+      "A close-up photograph of a matte black remote control with worn white lettering lying on a smooth polished concrete floor beside a faintly textured white wall, lit by warm afternoon sunlight that casts a soft shadow to the left.",
+      "A white glossy remote control with rounded corners and a small red power button resting diagonally on weathered gray wooden deck planks, with out-of-focus green garden foliage filling the upper background.",
+      "An overhead photo of a slim silver remote control placed in the center of a sunlit sandy beach, fine dry sand surrounding the device and a calm pale blue ocean surface and overcast sky visible in the background.",
+      "A dark gray remote control with large soft-touch buttons leaning upright against a bare concrete wall on a lightly textured ceramic tile floor, illuminated by cool directional indoor light from the right producing a long distinct shadow.",
+      "A cream-colored remote control with a prominent circular directional pad lying face-up on a plush white carpet, photographed from a low angle with gentle daylight from a window and an empty bright wall behind it.",
+      "A rugged black remote control with scratched edges and slightly yellowed buttons resting on a rustic stone window sill, with blurred rain-streaked glass and a muted sky visible through the window.",
+      "A side-view close-up of a bright orange remote control with non-slip rubber sides lying on damp dark asphalt after rain, with shallow reflective puddles and a softly blurred concrete wall in the distance.",
+      "A compact beige remote control with a small display window lying on clean white porcelain tiles in a bright, empty hallway, with one wall in soft shadow and a patch of sunlight falling across the floor.",
+      "A top-down photograph of a dark blue remote control with white dome-shaped buttons placed on the edge of an empty rustic wooden shelf, with a plain plaster wall and soft daylight filling the background.",
+      "A macro photograph of a gray remote control partly nestled in a patch of dry autumn leaves on the ground, with the background a soft blend of soil and bare tree trunks under diffused daylight."
+    ]
+  },
+  "keyboard": {
+    "label": "keyboard",
+    "prompts": [
+      "A white ergonomic split keyboard with rounded keycaps resting on a light oak desk beside a sunny window, the window showing a bright blue sky and soft green tree leaves, a blurred plain wall in the background, and a gentle shadow of the keyboard stretching across the wooden surface.",
+      "A compact black mechanical keyboard with rainbow backlit keys placed on a brushed steel desk in a dim room, the background consisting entirely of a dark matte wall and a hazy reflection of the keyboard on the glossy desk surface, no other objects present.",
+      "A full-size beige keyboard with large print legends lying directly on a polished concrete floor in an empty garage, bright fluorescent ceiling light creating hard shadows, with a plain light gray wall and a blurred metal garage door in the background.",
+      "A vintage keyboard with cream-colored round keycaps sitting on a piece of plain navy blue fabric spread over a table, soft afternoon light from an unseen window illuminating the keys, and a smooth plaster wall as the only background element.",
+      "A sleek silver wireless keyboard placed on a minimalist white table facing a plain white wall, the wall decorated only with the sharp shadow of a window frame cast by sunlight, creating a geometric pattern behind the keyboard.",
+      "A ruggedized black keyboard with faded legends and a few slightly yellowed keycaps resting on a heavy wooden workbench with visible wood grain, a blurred plain concrete wall and a small window showing an overcast sky in the background.",
+      "A low-angle perspective view of an RGB gaming keyboard with translucent keycaps sitting on a black glass desk at night, the keyboard's glow reflecting on the glass surface, and the background showing a dark curtain with faint out-of-focus city lights through a window.",
+      "A keyboard shielded by a clear plastic dust cover placed on a pale beige desk in a bright empty office, the background composed of plain white partition walls and a large window revealing a cloudless blue sky, with no other office supplies in sight.",
+      "A close-up photograph of a mechanical keyboard with a brushed aluminum housing and dark beige keycaps, placed on a rough textured concrete tabletop, the background a warm off-white wall lit by soft indoor tungsten lighting, with some keycaps catching a slight glare.",
+      "A yellow waterproof keyboard with chunky rubberized keys lying on smooth gray pebbles beside a shallow puddle of water outdoors, the background showing blurred sandy ground, sparse green grass blades, and soft diffuse light from an overcast sky."
+    ]
+  },
+  "cell phone": {
+    "label": "cell phone",
+    "prompts": [
+      "A modern cell phone with a cracked screen lying face up on a gray concrete sidewalk, blurred green grass and leafy trees in the background, bright midday sunlight, strong shadows, no people nearby.",
+      "A black cell phone with a dark blue protective case resting face down on a wooden boardwalk railing, overlooking an overcast beach with calm waves and wet sand, soft diffused light and misty air.",
+      "A silver cell phone partially buried in dry autumn leaves on the forest floor beside a rough tree trunk, low-angle close-up, warm golden-hour rays filtering through bare branches, rich brown and orange leaf textures.",
+      "An old worn cell phone with significant scratches on the screen lying on a weathered wooden windowsill, glass panes reflecting raindrops, blurred view of gray rooftops and a rainy sky outside.",
+      "A white cell phone standing upright against a smooth river rock on a sandy riverbank, blurred gentle water surface with soft reflections behind, warm late-afternoon light, pebbles and wet sand in the foreground.",
+      "A cell phone in a bright red silicone case lying face up on a smooth concrete floor beside the shallow end of an empty swimming pool, clear turquoise water filling the lower part of the frame, brilliant indoor pool lighting.",
+      "A turquoise cell phone half-buried in rippled desert sand, rolling sand dunes and a clear blue sky in the background, intense midday sun, fine dust motes in the air, strong warm shadows.",
+      "A rugged black cell phone with a thick protective case lying on a flat granite boulder in a mountain meadow, blurred green valley and snow-capped peaks in the far background, golden afternoon light, tiny wildflowers around the rock.",
+      "A gold cell phone face down on wet asphalt during light rain at night, ripples in shallow puddles, blurred distant streetlights and dark building silhouettes, reflective wet pavement textures.",
+      "A pink cell phone with a decorative sticker lying on a polished white tile floor in a bright empty room, tall window casting a sharp diagonal sunlight pattern across the wall and floor, plain minimalist interior with no furniture."
+    ]
+  },
+  "microwave": {
+    "label": "microwave",
+    "prompts": [
+      "A stainless steel countertop microwave with a brushed finish and a digital display sits on a white quartz kitchen counter, centered against a softly blurred light gray tile backsplash and a plain wall, with natural daylight entering from the left and no other appliances visible.",
+      "A black compact microwave with a glossy front panel and a recessed handle is photographed from a low angle on a dark wooden butcher-block counter in a dim kitchen, with a plain charcoal wall behind it, moody side lighting, and soft shadows.",
+      "A white microwave with a silver push-button control panel sits on a stainless steel shelf against a warm beige wall, captured from a slight three-quarter angle in bright, even daylight, with a smooth white countertop below and an empty floor in the lower frame.",
+      "A retro mint-green microwave with cream accents and round mechanical knobs is centered on a pale yellow countertop in front of a glossy white backsplash, photographed straight-on at eye level, with warm afternoon sunlight casting a soft shadow to the right.",
+      "A large stainless steel microwave with a heavy-duty vertical handle rests on a metal prep table in an empty industrial kitchen, with a bare concrete wall, exposed ceiling ductwork, and cold overhead fluorescent light visible in the background.",
+      "A dark gray microwave with smudged fingerprints and a reflective glass door is placed close to the camera on a laminate countertop, shot from a high angle looking down, with a white upper cabinet and a plain wall softly blurred behind it.",
+      "A beige microwave with worn paint and a slightly dented corner rests on a rustic wooden shelf against a textured stone wall, lit by warm tungsten light from the side, creating an old farmhouse atmosphere.",
+      "A minimalist black microwave with a touch control panel and a hidden display is mounted under an upper kitchen cabinet, shown from a close three-quarter angle with a plain gray wall and a glossy quartz countertop below, under soft diffused daylight.",
+      "A compact white microwave with a clear glass door and a glowing interior is captured from the side while the door is slightly open, revealing an empty glass turntable, set on a small rolling cart in front of a plain blue wall in the evening.",
+      "A modern silver microwave with a long horizontal handle is placed on a polished concrete counter near a frosted window, photographed from behind at a low angle so the top and back panel are visible, with bright daylight and soft shadows."
+    ]
+  },
+  "oven": {
+    "label": "oven",
+    "prompts": [
+      "A stainless steel built-in wall oven with a glossy black glass door set into a plain white kitchen cabinet wall, illuminated by warm overhead recessed lighting, with cream wall tiles and an empty granite countertop below, photographed straight-on at close range.",
+      "A freestanding white electric oven standing alone on a tiled floor in a bright empty laundry room, with a white painted cinderblock wall and a small window letting in soft daylight that casts long shadows across the floor, photographed from a three-quarter angle.",
+      "A large professional gas range oven with six burners and silver control knobs, placed against a rough brick wall in an open commercial kitchen, lit by dramatic industrial pendant lights, with the oven door open showing a dark empty interior, photographed at eye level.",
+      "A rustic outdoor wood-fired oven built into a stone and stucco enclosure in a sunny courtyard, with a warm beige wall behind it and blurred green foliage softening the background, photographed from a slight distance with the wide oven opening as the main focal point.",
+      "A vintage retro turquoise oven with curved edges and a chrome handle, standing alone in a small diner-style room with a black-and-white checkerboard floor and pale aqua walls, viewed at a three-quarter angle under flat overhead fluorescent lighting.",
+      "A black built-in single electric oven with a chrome handle mounted beneath an upper kitchen cabinet in a modern apartment, with a dark slate tile backsplash and soft reflected window light on the glass oven door, captured close-up straight-on in natural side lighting.",
+      "A heavy-duty double-rack commercial oven in a stainless steel bakery kitchen, surrounded by plain steel walls and a bare concrete floor, with warm interior light glowing through two rectangular oven windows, photographed with a wide-angle lens from a low viewpoint.",
+      "A compact matte black wall oven integrated into a rustic wooden cabinet facade in a private kitchen, with a beige stone wall and exposed wooden ceiling beams, lit by a strong beam of sunlight falling diagonally across the scene, photographed from a low angle.",
+      "A silver industrial pizza oven with a large arched mouth and a soft fire glow inside, set into an exposed concrete wall in an outdoor pizzeria, with warm string lights blurred in the background, photographed at dusk with a light smoky atmosphere and no food visible.",
+      "A large cream-colored range oven with a glass door and black handle standing against a clean brick wall in a sunlit farmhouse kitchen, with aged wooden floorboards and a plain window casting bright natural light onto the oven, photographed straight-on from a medium distance."
+    ]
+  },
+  "toaster": {
+    "label": "toaster",
+    "prompts": [
+      "An uncovered brushed stainless steel two-slot toaster sits centered on a white quartz countertop, in front of a smooth pale gray tiled wall with no visible objects; soft daylight creates a crisp shadow to the right of the toaster.",
+      "A matte black four-slice toaster with chrome lever and rotary dial sits on a warm oak countertop in front of a plain cream-painted wall; the photo is taken from a low three-quarter angle and warm indoor lighting brings out the brushed texture of the metal.",
+      "A retro pastel-green rounded toaster is the only object on a polished concrete countertop, with a seamless white wall behind it and gentle ambient light producing a soft gradient on the wall and a faint reflection on the counter surface.",
+      "A compact white toaster sits alone on an empty open wooden shelf against a plain beige wall, photographed from a slightly high angle so its top slots and front dial are visible; the background is a smooth plaster wall with soft shadows.",
+      "A large professional stainless-steel toaster with wide two-slot capacity and a black plastic front panel is placed on a speckled laminate countertop in front of a sunlit plain wall; bright window light gives the scene a slightly overexposed background.",
+      "An antique chrome toaster with embossed vertical ridges sits on a wooden butcher-block countertop in front of a rough natural stone wall; warm afternoon sun casts long diagonal shadows and highlights the metal's polished curves.",
+      "A modern matte-slate toaster with copper trim is photographed in close-up on a dark granite countertop; behind it is an empty matte black backsplash panel, and a thin strip of reflected light runs along the toaster's glossy side.",
+      "A pastel-white and gold toaster sits alone on a light marble countertop in a bright, airy room; the camera is positioned directly above at a high angle, capturing the two slots and rounded silhouette against a plain off-white wall.",
+      "A rugged olive-green toaster with visible metal screws and a thick fabric power cord that loops over its lower front corner sits on a bare concrete countertop in an industrial loft; the background is a raw concrete wall with subtle staining and the lighting is cool and directional.",
+      "A small bright-red toaster is placed on a built-in stone countertop on a shaded outdoor patio; behind it is a plain white stucco wall with soft palm-leaf shadows, and the background is reduced to blurred tropical greenery texture."
+    ]
+  },
+  "sink": {
+    "label": "sink",
+    "prompts": [
+      "A stainless steel sink with a single deep basin and a high-arc faucet is set into a dark stone countertop in a bright kitchen, with a clean white subway tile backsplash, seen from a three-quarter angle in natural daylight; the countertop is empty except for the sink.",
+      "A round white ceramic pedestal sink with a chrome faucet stands in the corner of a small bathroom, directly facing a pale gray wall with fine water stains, lit by soft overhead light; no other fixtures are visible.",
+      "An overhead view shows a rectangular white farmhouse sink installed in a rustic wooden countertop, with a gooseneck black faucet, water drops in the ceramic basin, and a rough plaster wall receding into soft shadow.",
+      "An industrial gray concrete utility sink is mounted on a cinderblock wall in an unfinished basement, with a metal ribbed drain basin, exposed steel pipe beneath, and harsh fluorescent lighting casting a cool glare across the wet concrete floor.",
+      "A gleaming silver sink built into a white quartz countertop in a minimal Scandinavian kitchen is photographed from the front with a wide-angle lens, and a large window behind it reveals blurred green tree canopies under a rainy sky; no objects sit on the countertop.",
+      "A vintage porcelain sink with a cross-handle faucet is photographed close-up from a low side angle, its chipped enamel surface and rusted drain visible, placed against a backdrop of faded blue wall tiles.",
+      "A modern shallow rectangular sink made of matte black stone sits on a polished concrete bathroom vanity, with a thin wall-mounted faucet and warm indirect lighting from a concealed ceiling cove.",
+      "An outdoor utility sink made of galvanized steel stands against a sun-baked plaster wall beside a narrow garden path, with climbing ivy as a blurred green texture, late afternoon sunlight casting long shadows across the ground.",
+      "A commercial stainless steel sink with a tall pre-rinse spray nozzle and a deep rounded basin is mounted against a blank white tiled wall in an otherwise empty restaurant kitchen, with bright white lighting and soft reflections on the metal surface, and only the sink and tiled wall filling the frame.",
+      "A white wall-mounted corner sink in a bright public restroom, with a sleek basin, a single-handle faucet, and glossy beige wall tiles behind it, is captured at eye level with only the sink and tiled wall in the frame, the background softened by a slight camera pan while the sink stays centered and sharp."
+    ]
+  },
+  "refrigerator": {
+    "label": "refrigerator",
+    "prompts": [
+      "A white refrigerator with a bottom freezer stands alone against a plain off-white wall in a bright empty room with polished concrete floor, lit by sunlight from a nearby window, captured from a front angle with soft shadows and no other furniture or objects present.",
+      "A stainless steel refrigerator with side-by-side doors is photographed in a dim garage with exposed dark brick walls and a stained concrete floor, lit by a single overhead bulb, seen from a high angle with no other objects or vehicles visible.",
+      "An old yellow refrigerator with rounded corners is placed at the end of a narrow hallway with pale blue walls and beige linoleum flooring, captured straight-on with a shallow depth of field that blurs the wall behind it and no other items around.",
+      "A matte black refrigerator stands outdoors on dry grass beside a weathered wooden fence under a cloudy sky, photographed from a three-quarter angle with soft diffused daylight and no other man-made objects in the scene.",
+      "A silver refrigerator is shown from a low viewpoint in an empty industrial room with a large corrugated metal roller door in the background and a smooth gray concrete floor, illuminated by cool fluorescent light, with no other equipment or objects visible.",
+      "A cream-colored refrigerator with a top freezer door slightly ajar revealing empty interior shelves is positioned in a small empty laundry room with white tiled walls and a gray stone floor, photographed from the front with even lighting.",
+      "A tall freestanding refrigerator in a minimalist room with warm beige walls and light oak flooring is photographed from a sharp diagonal so both the front and one side are visible, creating natural reflections on the polished wood floor and no other objects in the frame.",
+      "A red retro refrigerator with a chrome handle sits in an empty diner-style room with a black-and-white checkered floor and white tile walls, captured at eye level with soft ambient light and no tables, chairs, or decorations present.",
+      "A modern refrigerator with a brushed dark gray finish is placed in an empty warehouse with corrugated metal walls and a clean sealed concrete floor, photographed from a high angle with the appliance reflecting on the glossy surface and no other objects anywhere.",
+      "A white refrigerator stands in a narrow empty corridor with pale green walls, a single window at the far end, and wooden floorboards, photographed with a wide-angle lens from a front-left side, the appliance filling most of the frame with no other items visible."
+    ]
+  },
+  "book": {
+    "label": "book",
+    "prompts": [
+      "A single closed hardcover book with a dark green leather cover and gold corner edges lies on weathered wooden planks of an empty garden deck, with a blurred background of white fence slats and soft green plant leaves, photographed in warm late afternoon sunlight.",
+      "A worn paperback book with a faded orange cover lies half-buried in the sand of a quiet dune, with soft overcast sky and a blurred line of distant sand ripples, captured in shallow depth of field, emphasizing the sandy texture.",
+      "A single red clothbound book stands upright on a flat moss-covered rock in a misty evergreen forest, with soft diffuse light and blurred tree trunks fading into the background.",
+      "A thick academic book with a blue hardcover lies closed on a smooth concrete plaza, with sharp early morning daylight, long shadows, and empty asphalt ground stretching to a blurred horizon of low buildings under a clear sky.",
+      "An open book with yellowed pages rests on a lush green lawn, its cover tilted upward, scattered dewdrops glistening, with a blurred background of dense grass and white clover flowers, taken at ground level in soft morning light.",
+      "A single book with a black cover lies on a fresh snow surface, partially covered by a thin layer of snow on its upper edge, with falling snowflakes and a blurred white winter landscape and gray sky in the background.",
+      "A book with a gray fabric cover lies on wet cobblestones after a rain shower, its surface reflecting the sky, with shallow puddles around it and a blurred backdrop of old building facades and wet pavement, no other objects.",
+      "Close-up shot of a single book with a brown leather spine and torn edges lying on a smooth wooden floor, beside a patch of soft sunlight cast through a nearby window, with a plain plaster wall as the blurred background.",
+      "A book with a modern off-white cover stands propped against a stone wall at a narrow alley entrance, illuminated by a shaft of sunlight, with the background showing a blurry empty alley and a patch of blue sky above.",
+      "A single book with a glossy blue cover lies in a field of tall golden grass during sunset, with the backlit grass glowing and the sky painted in warm orange and pink tones, captured in shallow focus from a low angle."
+    ]
+  },
+  "clock": {
+    "label": "clock",
+    "prompts": [
+      "A large white analog wall clock with black numerals hangs on a smooth beige plaster wall in a brightly lit, completely empty room, capturing realistic shadows and a slightly wide-angle perspective.",
+      "An ornate vintage golden clock with intricate engravings is mounted on a weathered red brick exterior wall, with climbing ivy leaves and a clear blue sky above, photographed from a low angle with warm afternoon sunlight.",
+      "A close-up photo of a black digital alarm clock with glowing red numbers resting on a rustic wooden shelf, with a plain white wall softly blurred behind it and gentle morning light casting a sharp shadow.",
+      "A modern minimalistic clock with a thin black frame and white face is fixed on a raw concrete wall in an industrial loft, with a large industrial window revealing a blurred cityscape in the distance and soft overcast light.",
+      "A vintage street clock mounted on a slender metal pole stands at an empty cobblestone intersection, with a red brick building and leafy tree branches visible behind it, and moody twilight illumination.",
+      "An antique wooden grandfather clock with a carved cabinet and a visible brass pendulum stands alone in a dimly lit vintage hallway with deep green walls and a worn wooden floor, illuminated by warm sconce light.",
+      "A circular white clock with a blue bezel hangs on a dark wooden wall in a cozy cabin-like room, with a window showing snow-covered trees outside, shot in sharp focus with natural winter light.",
+      "A massive clock face with roman numerals on a stone tower is viewed from a distant low angle, surrounded by a cloudy evening sky and the empty square below, with soft haze around the edges.",
+      "A silver analog alarm clock with a hammer and bell on top sits on a rough-hewn stone ledge in a quiet outdoor garden, with soft-focus green foliage behind it, bathed in golden hour sunlight.",
+      "A simple white kitchen clock with visible minute marks hangs above an empty granite countertop in a modern kitchen, with a plain tiled backsplash and a blurred window with daylight behind, captured in realistic detail."
+    ]
+  },
+  "vase": {
+    "label": "vase",
+    "prompts": [
+      "A tall ceramic vase with a narrow neck and blue floral pattern stands on a wooden sideboard against a softly lit white wall in a bright living room, with warm daylight casting a gentle shadow.",
+      "A low-angle view of a rustic terracotta vase with a matte finish rests on an old stone step outside a weathered wooden door, bathed in warm afternoon sunlight, with a blurred garden of green foliage behind it.",
+      "A straight-on close-up of a clear glass vase filled with fresh sunflowers sits on a wooden windowsill, with soft morning light streaming through the window and a blurred meadow visible in the distance outside.",
+      "A high-angle view of a tall, slender dark bronze vase stands on a polished concrete floor in an empty industrial loft, with a large factory window casting a sharp diagonal shadow across the bare wall.",
+      "A three-quarter view of a white porcelain vase with a crackle glaze is displayed on a plain pedestal in a minimalist exhibition hall, with a single spotlight creating a soft halo against a neutral gray wall.",
+      "A distant view of a small bright blue ceramic vase sits on a smooth rock beside a tranquil mountain lake, with overcast sky and distant peaks reflected in the calm water.",
+      "A side view of a vintage silver vase with intricate engravings stands upright on a rippled sand dune in a vast desert, with a cloudless blue sky and rolling dunes stretching to the horizon.",
+      "An overhead view of a minimalist matte black vase stands on a marble mantelpiece over a fireplace, with a dim, cozy background and a warm ambient glow from an unseen light source.",
+      "A worm's-eye view of a handmade pottery vase with an uneven organic shape rests on a mossy stone in a sunlit forest clearing, with soft green bokeh from the surrounding foliage.",
+      "An eye-level shot from a slight angle shows a colorful enameled vase centered on an open tiled courtyard floor, with plain stucco walls and a bright blue sky above, while strong overhead sunlight creates crisp shadows."
+    ]
+  },
+  "scissors": {
+    "label": "scissors",
+    "prompts": [
+      "A close-up photograph of a pair of silver scissors resting on a weathered wooden worktop in a sunlit workshop, with fine sawdust scattered around, soft shadows from a window, and a blurred wooden wall in the background.",
+      "A top-down photograph of orange-handled sewing scissors placed on a piece of blue fabric on a clean white desk, with a few loose threads and a blurred cream-colored wall in the background.",
+      "A photograph of heavy-duty scissors with black handles lying on a cracked concrete floor in a garage, lit by harsh overhead fluorescent light, with a dark oil stain beside them and a corrugated metal wall behind.",
+      "An angled photograph of vintage scissors with brass handles resting on a stack of aged newspapers on a wooden desk, illuminated by warm afternoon sunlight, with a plain plaster wall and dust motes in the background.",
+      "A close-up photograph of small embroidery scissors with curved blades lying on a linen cloth beside a wooden spool of red thread on a rustic wooden surface, with soft daylight and a blurred window frame in the background.",
+      "A photograph of stainless steel scissors leaning against a wooden window frame on a stone sill, with rain droplets on the glass behind them and the outdoor view blurred into soft gray and green shapes.",
+      "A top-down photograph of kitchen scissors with orange handles on a white marble countertop, with a few drops of water and a dusting of flour, the background showing a plain tiled backsplash.",
+      "A photograph of children's safety scissors with blue handles placed on a sheet of colorful construction paper at a low angle, with a plain bright classroom wall and soft indirect lighting in the background.",
+      "A photograph of rusted scissors half-buried in dry sandy soil at the edge of a gravel path, with late afternoon sunlight casting long shadows, dried grass blades, and a blurred earthy hillside in the background.",
+      "A side-view photograph of large tailor's shears with gray handles lying on a dark wooden floor next to a strip of chalked fabric, with warm tungsten lamplight and a blurred exposed brick wall in the background."
+    ]
+  },
+  "teddy bear": {
+    "label": "teddy bear",
+    "prompts": [
+      "A worn brown teddy bear sits upright on a sunlit wooden deck, facing the camera with its stitched arms resting on its round belly, a blurred green garden and open sky in the background, golden hour lighting, sharp focus, photorealistic.",
+      "A cream-colored plush teddy bear with floppy limbs lies half-buried in dry beach sand near the waterline, its face turned slightly to the left, with gentle waves, wet sand, and a soft overcast sky filling the background, photorealistic, natural coastal light.",
+      "A small white teddy bear is propped upright against a bare plaster wall on a polished concrete floor, lit by a single warm window light from the side, casting a long soft shadow, shallow depth of field, photorealistic, minimalist indoor scene.",
+      "A fluffy brown teddy bear with a red bow around its neck sits in the center of a snowy backyard, snowflakes landing on its fur, with a blurred white snow-covered ground and bare tree branches in the background, cold winter daylight, photorealistic.",
+      "A faded beige teddy bear lies on its back among dense green ferns on a forest floor, one ear folded, with soft dappled sunlight filtering through leaves, the background completely filled with out-of-focus foliage textures, photorealistic.",
+      "An oversized light brown teddy bear is seen from a low angle standing propped against a weathered wooden fence in an open field, with an empty dirt path, tall dry grass, and a hazy blue sky in the background, bright midday sunlight, photorealistic.",
+      "A dark chocolate brown teddy bear with tufted fur sits on wet cobblestones beside a shallow rain puddle, reflections of the bear and cloudy sky visible on the water surface, after a light rain, soft overcast light, photorealistic.",
+      "A dusty antique teddy bear with button eyes and jointed limbs is placed on the sand of a desert dune, seen from a high angle in profile, with rippled sand stretching to a distant horizon and a bright clear sky, late afternoon sunlight, long shadows, photorealistic.",
+      "A pastel-pink teddy bear with long plush fur sits on a patch of clover in a sunlit park, viewed from slightly behind its shoulder, with a blurred background of short grass and soft bokeh air, gentle morning light, photorealistic.",
+      "A small scuffed teddy bear with mismatched stitched patches rests on the wet sand at the edge of a calm lake, its back to a vast water surface and distant treeline under a dramatic sunset sky with orange and purple clouds, photorealistic, warm dusk light."
+    ]
+  },
+  "hair drier": {
+    "label": "hair drier",
+    "prompts": [
+      "A compact white hair drier lies on its side on a light oak wooden shelf against a softly blurred warm beige wall, photographed in bright natural daylight from a three-quarter angle with gentle shadows and shallow depth of field.",
+      "Close-up photograph of a matte black hair drier standing upright on a dark slate surface in a dimly lit room, lit by a single warm side light, with the background dissolving into soft black shadows.",
+      "A bright yellow hair drier hangs from a small metal hook on a textured white plaster wall, photographed straight-on with even ambient lighting and a clear view of its barrel and control buttons.",
+      "A vintage chrome hair drier with a rounded barrel rests on a crumpled linen cloth on a pale oak wooden plank, with soft window light from the left and a blurred neutral curtain behind it.",
+      "On a bright tiled bathroom wall, a pastel pink hair drier lies on a floating white shelf, with steam haze and cool blue lighting obscuring the upper corner, captured from a low angle.",
+      "A navy-blue heavy-duty hair drier with a wide nozzle sits on a wooden work surface in a sunlit workshop, with sawdust particles in the air and a deeply blurred industrial window behind it.",
+      "A coral-orange hair drier with a concentrator nozzle is placed on a smooth concrete floor near a pale blue wall, captured from directly above with strong overhead diffuse light and a soft shadow pooling underneath.",
+      "A mint-green travel hair drier is nestled in a folded waffle-weave towel on a bamboo shelf, its base partially hidden by the towel, photographed close-up at a slight angle, with warm ambient light and a cream-colored wall softly blurred behind it.",
+      "A cherry-red hair drier rests on a wide indoor window sill; through the rain-speckled glass, the garden outside is completely blurred into soft green and gray shapes, with cool daylight illuminating the whole scene.",
+      "A modern white hair drier lying on a polished concrete floor is photographed with slight camera panning motion blur, making the background streaky while the central body remains identifiable; the setting is an empty beige corridor with soft fluorescent light."
+    ]
+  },
+  "toothbrush": {
+    "label": "toothbrush",
+    "prompts": [
+      "A close-up macro photo of a blue-bristled toothbrush lying diagonally across textured white bathroom tiles, with soft daylight from a small frosted window in the upper background, shallow depth of field, and no other objects visible.",
+      "An overhead view of a green-handled toothbrush resting on a rustic wooden bathroom shelf, warm morning sunlight casting long shadows across the wood grain, blurred beige wall behind, with the toothbrush as the only object in focus.",
+      "A side-angle photograph of an orange toothbrush standing upright in a simple transparent holder on a marble countertop, with blurred bathroom wall tiles and soft LED vanity lighting in the background, and no other items present.",
+      "A low-angle close-up of a red-and-white toothbrush lying on a wet concrete surface outdoors, raindrops visible on the handle, blurred green leaf textures in the background, overcast natural lighting, and the toothbrush sharply detailed.",
+      "A 45-degree view of a yellow toothbrush with white bristles placed on a folded face towel on a bathroom countertop, bright diffused daylight creating soft shadows, with no other objects visible.",
+      "A dynamic photograph of a toothbrush with a purple handle moving across a bright tiled bathroom wall, slight motion blur in the bristles, the handle remaining sharp at the center, cool fluorescent lighting, and the background softly out of focus.",
+      "A toothbrush with a translucent blue handle lying on a sunlit windowsill, strong backlight creating a gentle flare, blurred scenery outside the window, and the toothbrush clearly visible in the foreground.",
+      "A worn, slightly faded purple toothbrush resting on a patch of dry sand near a beach, blurred ocean surface and sky in the background, bright midday sun, with sandy texture on the handle and no other items.",
+      "A close-up of a bamboo-handled toothbrush with black bristles placed on a dark slate stone surface, moody low-key lighting, fine mist droplets in the air, neutral gray background, and the toothbrush centered.",
+      "A top-down angled view of a pink toothbrush on a clean white bath mat in a bright modern bathroom, softly blurred pastel wall and natural side light, with the toothbrush fully visible and no other objects in the frame."
+    ]
+  }
+}

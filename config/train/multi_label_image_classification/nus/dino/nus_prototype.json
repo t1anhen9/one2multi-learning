@@ -1,0 +1,59 @@
+{
+    "model": {
+        "name": "prototype",
+        "encoder": "facebook/dino-vits8",
+        "task": "multi_label_image_classification",
+        "encoder_type": "dino",
+        "pooling": "cls"
+    },
+    "dataset": {
+        "name": "nus_wid",
+        "num_labels": 81,
+        "scale_size": 256,
+        "crop_size": 224,
+        "workers": 8,
+        "transform_type": "NONE",
+        "transform_type_list": [
+            "default",
+            "NONE"
+        ],
+        "train": {
+            "data_root": "data",
+            "background": true,
+            "class_to_idx": "config/datasets/nus_wid.json",
+            "batch_size": 81,
+            "shots": 1,
+            "shots_list": [
+                1,
+                5,
+                10
+            ]
+        },
+        "val": {
+            "data_root": "/home/tianheng/datasets/",
+            "val_batch_size": 32,
+            "max_label_length": 6
+        },
+        "test": {
+            "data_root": "/home/tianheng/datasets/",
+            "test_batch_size": 32,
+            "max_label_length": 5
+        }
+    },
+    "wandb": {
+        "project": "O2M",
+        "enabled": false
+    },
+    "train": {
+        "epoch": 1,
+        "gpu": 1
+    },
+    "val": {
+        "normalize": true,
+        "prototype": "mean",
+        "top_p": 0.5,
+        "temperature": 0.1,
+        "top_k": 6
+    },
+    "test": {}
+}
