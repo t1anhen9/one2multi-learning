@@ -8,8 +8,6 @@ numpy
 scipy
 Pillow
 pandas
-scikit-learn
-metric-learn
 opencv-contrib-python
 pycocotools
 pydensecrf

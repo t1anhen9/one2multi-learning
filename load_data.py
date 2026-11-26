@@ -8,7 +8,6 @@ from dataloaders.voc2007_20 import Voc07Dataset
 from dataloaders.vg500_dataset import VGDataset
 from dataloaders.coco80_dataset import Coco80Dataset
 from dataloaders.nus81 import NusWideDataset
-from dataloaders.opv6 import OpenImageV6
 import warnings
 from tqdm import tqdm
 import json

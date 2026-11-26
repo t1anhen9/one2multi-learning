@@ -283,39 +283,18 @@ class NusWideDataset(data.Dataset):
 
 
 if __name__ == "__main__":
-
-    transform = transforms.Compose(
-        [
-            transforms.Resize((448, 448)),
-            transforms.ToTensor(),  # Convert PIL.Image to a tensor
-            transforms.Normalize(
-                mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]
-            ),  # Normalize
-        ]
-    )
-
-    train_dataset = NusWideDataset("./", "train", transform)
-    val_dataset = NusWideDataset("./", "val", transform)
-
-    train_dataloader = data.DataLoader(
-        train_dataset, batch_size=20, shuffle=True, num_workers=2
-    )
-
-    val_dataloader = data.DataLoader(
-        val_dataset, batch_size=20, shuffle=True, num_workers=2
-    )
-
-    # train_dataset = NusWideDataset("./images", 'train', inp_name='data/nuswide/nuswide_glove_word2vec.pkl')
-    # val_dataset = NusWideDataset("./images", 'val', inp_name='data/nuswide/nuswide_glove_word2vec.pkl')
-    num_classes = 81
-    for i, (images, labels) in enumerate(train_dataloader):
-        print(f"Batch {i+1}:")
-        print(images)
-        print(labels)
-        break  # Print only the first batch as an example
-
-    for i, (images, labels) in enumerate(val_dataloader):
-        print(f"Batch {i+1}:")
-        print(images)
-        print(labels)
-        break  # Print only the first batch as an example
+    import argparse
+    from pathlib import Path
+    parser = argparse.ArgumentParser(description="Prepare NUS-WIDE manifests from nus_wid_data.csv.")
+    parser.add_argument("--root", required=True, help="Directory containing nus_wid_data.csv")
+    args = parser.parse_args()
+    data_root = Path(args.root)
+    source = data_root / "nus_wid_data.csv"
+    outputs = [data_root / f"{split}_processed_images.csv" for split in ("train", "val")]
+    if not source.is_file():
+        parser.error(f"Source CSV not found: {source}")
+    if any(path.exists() for path in outputs):
+        parser.error("Output manifests already exist. Use a separate preparation directory.")
+    for split, output in zip(("train", "val"), outputs):
+        rows = read_object_labels_csv(source, split, object_categories_map, object_categories, output)
+        print(f"Saved {len(rows)} entries to {output}")

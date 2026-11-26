@@ -18,7 +18,7 @@ The encoder remains frozen. No additional classification head, box regressor, or
 
 This is a source-only release preparation directory. Original datasets, synthetic training images, experiment logs, cached masks, and model weights are **not included**. Exact reproduction also requires the processed evaluation manifests and local COCO partition definitions described below. Do not substitute official COCO test data for these annotated local partitions.
 
-Some configuration files retain machine-specific dataset paths. Update them before running. Legacy configurations and helper scripts remain in the tree, but the commands below use the prototype baseline evaluated in the paper.
+Some configuration files retain machine-specific dataset paths. Update them before running. This release contains the prototype baseline and its SSP detection comparison. Exploratory LDA/RCA and Open Images configurations are excluded.
 
 ## Environment
 
@@ -34,8 +34,6 @@ numpy
 scipy
 Pillow
 pandas
-scikit-learn
-metric-learn
 opencv-contrib-python
 pycocotools
 pydensecrf
@@ -70,6 +68,7 @@ trainers/             Prototype-based task implementations
 utils/                Encoders, AMC, evaluation, and logging
 prompt_results/       Saved category-wise generation prompts
 tests/                Regression tests
+scripts/              Dataset preparation utilities
 main_mlic.py          MLIC entry point
 main_od.py            OD entry point
 main_ss.py            SS entry point
@@ -234,10 +233,31 @@ The entry-point tests cover joint 1/5/10-shot outputs, per-shot validation selec
 
 - Exact processed manifests, local COCO partitions, synthetic images, and model weights are not bundled here.
 - Dependency lists and a server-version reference are included, but clean installation on a new machine has not yet been validated.
-- `main_*_all.sh` files contain manually selected or commented-out experiments. They do not all launch the complete benchmark.
-- The existing source tree also contains exploratory LDA/RCA and Open Images code/configurations. These are not the four-task prototype baseline reported here.
 - API credentials have been removed from the release configurations. A repository-wide security and dependency review is still advisable before public release.
 
 `.gitignore` excludes common credential files, `config/private/`, local JSON configurations ending in `.local.json`, datasets, weights, logs, and caches. It does not protect credentials inserted into already tracked files such as `config/prompt/*.json`. Keep those `api_key` values empty and use a separate private configuration. Ignore rules also do not remove files from existing Git history.
 
 Existing datasets and pretrained models remain subject to their respective terms. They are not redistributed by this source-only directory. This snapshot does not yet include a project license or a finalized paper citation.
+
+## Full task sweeps
+
+The `main_mlic_all.sh`, `main_od_all.sh`, `main_ss_all.sh`, and `main_is_all.sh` launch all corresponding dataset/family configurations sequentially. OD includes both AMC and SSP. Each underlying launcher evaluates its configured encoder/background sweep and joint 1/5/10-shot settings. Full sweeps can be expensive.
+
+Preview before running:
+
+```bash
+bash main_mlic_all.sh --dry-run
+bash main_od_all.sh --dry-run
+```
+
+Omit `--dry-run` to execute the listed experiments. Completion markers in the task launchers may skip previously completed configurations.
+
+## NUS-WIDE manifest preparation
+
+`scripts/prepare_nuswide.py` preserves the existing CSV preprocessing utility. It expects `nus_wid_data.csv` with image paths in the first column, string-encoded category-name lists in the second, and `train`/`val` split names in the third. It is not a downloader or a converter from arbitrary raw NUS-WIDE annotations. It refuses to overwrite existing manifests.
+
+```bash
+python scripts/prepare_nuswide.py --root /path/to/nus_wide
+```
+
+Use the benchmark's exact manifests for reproducing the reported results. A newly prepared source CSV may define a different split.

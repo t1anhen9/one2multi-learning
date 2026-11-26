@@ -38,14 +38,9 @@ METHOD_LABEL=$(jq -r '.val.method // "image"' "$CONFIG")
 echo "[$TASK_LABEL][$DATASET_LABEL] Batch start | model=$MODEL_LABEL | method=$METHOD_LABEL | config=$CONFIG | global=$GLOBAL"
 
 mapfile -t encoders < <(jq -r '.encoder_list[]' "$GLOBAL")
-if [[ "$(jq -r '.model.name' "$CONFIG")" == "prototype" ]]; then
-    shots_list=("1-5-10")
-    DONE_DIR="cache/bash_experiment_done/mlic_1_5_10"
-else
-    jq -e '.shots_list | type == "array" and length > 0' "$GLOBAL" >/dev/null
-    mapfile -t shots_list < <(jq -r '.shots_list[]' "$GLOBAL")
-    DONE_DIR="cache/bash_experiment_done"
-fi
+[[ "$MODEL_LABEL" == "prototype" ]] || { echo "Only the prototype baseline is supported." >&2; exit 1; }
+shots_list=("1-5-10")
+DONE_DIR="cache/bash_experiment_done/mlic_1_5_10"
 mapfile -t backgrounds < <(jq -r '.background_list[]' "$GLOBAL")
 
 mkdir -p "$DONE_DIR"
@@ -55,9 +50,6 @@ config_hash="${config_hash%% *}"
 
 for shots in "${shots_list[@]}"; do
     shot_args=()
-    if [[ "$shots" != "1-5-10" ]]; then
-        shot_args=(--shots "$shots")
-    fi
     for background in "${backgrounds[@]}"; do
         for encoder in "${encoders[@]}"; do
             key=$(
