@@ -4,6 +4,23 @@ Learning from a few category-labeled single-object images to perform multiple vi
 
 This repository contains the benchmark evaluation code and a unified baseline for **multi-label image classification (MLIC), object detection (OD), semantic segmentation (SS), and instance segmentation (IS)**. The baseline separates class-agnostic localization from category recognition.
 
+## Paper and dataset
+
+- **Paper:** The arXiv link and BibTeX citation will be added when available.
+- **Synthetic training dataset:** [hengtian/one2multi-training on Hugging Face](https://huggingface.co/datasets/hengtian/one2multi-training).
+
+The dataset contains **13,620 synthetic images** at 1024 x 1024 resolution. Each category has ten contextual-background images and ten plain-background images. Only category labels are supplied for learning, without bounding boxes or segmentation masks.
+
+| Category vocabulary | Categories | Contextual | Plain | Total |
+|---|---:|---:|---:|---:|
+| VOC | 20 | 200 | 200 | 400 |
+| COCO | 80 | 800 | 800 | 1,600 |
+| NUS-WIDE | 81 | 810 | 810 | 1,620 |
+| VG-500 | 500 | 5,000 | 5,000 | 10,000 |
+| **Total** | — | **6,810** | **6,810** | **13,620** |
+
+The release includes category mappings, image-generation prompts and recorded metadata, nested 1/5/10-shot sample manifests, and image checksums. Generation seeds are recorded for 7,467 images and missing for 6,153 images. Missing seeds are not reconstructed. See the dataset card for provenance, quality checks, limitations, and licensing status. Original benchmark images and pretrained model weights are not included.
+
 ## Method overview
 
 1. Use a publicly available self-supervised DINO or MAE ViT as a frozen encoder. The current experiments do not perform additional base-set pretraining.
@@ -16,7 +33,7 @@ The encoder remains frozen. No additional classification head, box regressor, or
 
 ## Release status
 
-This is a source-only release preparation directory. Original datasets, synthetic training images, experiment logs, cached masks, and model weights are **not included**. Exact reproduction also requires the processed evaluation manifests and local COCO partition definitions described below. Do not substitute official COCO test data for these annotated local partitions.
+This is a source-only code repository. Synthetic training images are hosted separately in the Hugging Face dataset repository linked above. Original datasets, experiment logs, cached masks, and model weights are **not included** in this code repository. Exact reproduction also requires the processed evaluation manifests and local COCO partition definitions described below. Do not substitute official COCO test data for these annotated local partitions.
 
 Some configuration files retain machine-specific dataset paths. Update them before running. This release contains the prototype baseline and its SSP detection comparison. Exploratory LDA/RCA and Open Images configurations are excluded.
 
@@ -83,7 +100,30 @@ The directory name `config/train/objection_detection/` is retained exactly as us
 
 ### Single-object training images
 
-Provide ten images per category for each background condition you intend to evaluate:
+Download the original synthetic training collection used in the experiments instead of regenerating images when reproducing the reported results:
+
+```bash
+hf download hengtian/one2multi-training \
+  --repo-type dataset \
+  --local-dir /path/to/one2multi-training
+```
+
+Use `hf auth login` first if authentication is required. The download contains all eight vocabulary/background configurations. The dataset repository uses descriptive folder names that differ from the code's historical names:
+
+| Dataset repository directory | Directory expected by this code |
+|---|---|
+| `data/voc/contextual` | `data/voc/with_background` |
+| `data/voc/plain` | `data/voc/without_background` |
+| `data/coco/contextual` | `data/coco/with_background` |
+| `data/coco/plain` | `data/coco/without_background` |
+| `data/nus-wide/contextual` | `data/nus_wid/with_background` |
+| `data/nus-wide/plain` | `data/nus_wid/without_background` |
+| `data/vg500/contextual` | `data/vg/with_background` |
+| `data/vg500/plain` | `data/vg/without_background` |
+
+Arrange copies or symbolic links using the code-side names above, preserving the category folders and numeric filenames. Set `dataset.train.data_root` to the resulting parent `data/` directory. Downloading the snapshot alone does not perform this layout conversion.
+
+The resulting training layout should contain ten images per category for each background condition you intend to evaluate:
 
 ```text
 data/
@@ -231,7 +271,7 @@ The entry-point tests cover joint 1/5/10-shot outputs, per-shot validation selec
 
 ## Known release-preparation limitations
 
-- Exact processed manifests, local COCO partitions, synthetic images, and model weights are not bundled here.
+- Exact processed evaluation manifests, local COCO partitions, and model weights are not bundled here. Synthetic training images and few-shot manifests are distributed separately through the linked Hugging Face dataset repository.
 - Dependency lists and a server-version reference are included, but clean installation on a new machine has not yet been validated.
 - API credentials have been removed from the release configurations. A repository-wide security and dependency review is still advisable before public release.
 
