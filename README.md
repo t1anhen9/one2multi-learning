@@ -1,12 +1,16 @@
 # one2multi learning
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.35696-b31b1b.svg)](https://arxiv.org/abs/2611.35696)
+[![Dataset](https://img.shields.io/badge/Dataset-Hugging%20Face-FFD21E?logo=huggingface)](https://huggingface.co/datasets/hengtian/one2multi-training)
+
 Learning from a few category-labeled single-object images to perform multiple visual tasks in multi-object scenes.
 
 This repository contains the benchmark evaluation code and a unified baseline for **multi-label image classification (MLIC), object detection (OD), semantic segmentation (SS), and instance segmentation (IS)**. The baseline separates class-agnostic localization from category recognition.
 
 ## Paper and dataset
 
-- **Paper:** The arXiv link and BibTeX citation will be added when available.
+- **Paper:** [One2multi Learning](https://arxiv.org/abs/2611.35696) ([PDF](https://arxiv.org/pdf/2611.35696)), arXiv preprint, 2026.
+- **Authors:** Heng Tian, Dequan Gong, Tingyi Chen, Shaobo Ma, Su Liu, Fubo Zhang.
 - **Synthetic training dataset:** [hengtian/one2multi-training on Hugging Face](https://huggingface.co/datasets/hengtian/one2multi-training).
 
 The dataset contains **13,620 synthetic images** at 1024 x 1024 resolution. Each category has ten contextual-background images and ten plain-background images. Only category labels are supplied for learning, without bounding boxes or segmentation masks.
@@ -277,7 +281,7 @@ The entry-point tests cover joint 1/5/10-shot outputs, per-shot validation selec
 
 `.gitignore` excludes common credential files, `config/private/`, local JSON configurations ending in `.local.json`, datasets, weights, logs, and caches. It does not protect credentials inserted into already tracked files such as `config/prompt/*.json`. Keep those `api_key` values empty and use a separate private configuration. Ignore rules also do not remove files from existing Git history.
 
-Existing datasets and pretrained models remain subject to their respective terms. They are not redistributed by this source-only directory. This snapshot does not yet include a project license or a finalized paper citation.
+Existing datasets and pretrained models remain subject to their respective terms. They are not redistributed by this source-only directory. This snapshot does not yet include a project license. The paper citation is provided below.
 
 ## Full task sweeps
 
@@ -301,3 +305,19 @@ python scripts/prepare_nuswide.py --root /path/to/nus_wide
 ```
 
 Use the benchmark's exact manifests for reproducing the reported results. A newly prepared source CSV may define a different split.
+
+## Citation
+
+If you use the benchmark, synthetic training data, or baseline implementation in your research, please cite:
+
+```bibtex
+@misc{tian2026one2multi,
+  title         = {One2multi Learning},
+  author        = {Heng Tian and Dequan Gong and Tingyi Chen and Shaobo Ma and Su Liu and Fubo Zhang},
+  year          = {2026},
+  eprint        = {2611.35696},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2611.35696}
+}
+```
